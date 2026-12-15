@@ -44,3 +44,6 @@ next-env.d.ts
 /public/cv/
 *.pdf
 *.docx
+
+# browser test artifacts
+/.playwright-mcp/
