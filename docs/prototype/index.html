@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" data-pal="blueprint">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio prototype: homepage top</title>
+<meta name="claude:search" content="A prototype of the top of a software developer portfolio homepage: a large two-line headline on a full-width coloured band with a faint technical grid that lights up under the cursor, and real screenshots of a contract management web app that tilt flat as you scroll, with small cards that play out a contract being read.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --font:"IBM Plex Sans",system-ui,sans-serif;
+  --bg:#FFFFFF; --ink:#0B1220; --ink-2:#475467; --ink-3:#667085; --line:#E6E9EF; --line-2:#D0D5DD;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --shadow:0 1px 0 rgba(11,18,32,.04),0 4px 10px rgba(11,18,32,.06),0 30px 70px -16px rgba(11,25,60,.35);
+}
+/* palettes */
+html[data-pal="blueprint"]{--hero:#0F2D52;--hero-ink:#F3F7FC;--hero-ink-2:#B9C9DE;--hero-line:rgba(186,210,240,.10);--glow:rgba(142,193,255,.55);--accent:#8EC1FF;--accent-on-white:#1F5BB8;--b1:#FFFFFF;--b1-ink:#0F2D52;--b2-line:rgba(255,255,255,.28);--pill:rgba(255,255,255,.08);--live:#5BD69A}
+html[data-pal="teal"]{--hero:#0B3C44;--hero-ink:#F1F7F8;--hero-ink-2:#B4CDD1;--hero-line:rgba(170,225,230,.10);--glow:rgba(111,211,208,.55);--accent:#6FD3D0;--accent-on-white:#0F7174;--b1:#FFFFFF;--b1-ink:#0B3C44;--b2-line:rgba(255,255,255,.28);--pill:rgba(255,255,255,.08);--live:#7BE0A8}
+html[data-pal="green"]{--hero:#0F3A2C;--hero-ink:#F2F7F4;--hero-ink-2:#B6CDC2;--hero-line:rgba(180,225,200,.10);--glow:rgba(127,214,166,.5);--accent:#7FD6A6;--accent-on-white:#17704A;--b1:#FFFFFF;--b1-ink:#0F3A2C;--b2-line:rgba(255,255,255,.28);--pill:rgba(255,255,255,.08);--live:#7FD6A6}
+html[data-pal="cobalt"]{--hero:#FFFFFF;--hero-ink:#0B1220;--hero-ink-2:#475467;--hero-line:#E9EDF3;--glow:rgba(47,91,234,.55);--accent:#2F5BEA;--accent-on-white:#2F5BEA;--b1:#2F5BEA;--b1-ink:#FFFFFF;--b2-line:#D0D5DD;--pill:#F4F6FA;--live:#12A150}
+html[data-pal="graphite"]{--hero:#131518;--hero-ink:#F3F4F6;--hero-ink-2:#A6ADB8;--hero-line:rgba(255,255,255,.07);--glow:rgba(92,149,255,.6);--accent:#6EA2FF;--accent-on-white:#2F62D8;--b1:#FFFFFF;--b1-ink:#131518;--b2-line:rgba(255,255,255,.24);--pill:rgba(255,255,255,.06);--live:#5BD69A}
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+figure{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:30;color:var(--hero-ink);transition:background-color .25s,color .25s,box-shadow .25s}
+.top.over{background:color-mix(in srgb,var(--hero) 82%,transparent);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);box-shadow:0 1px 0 var(--b2-line)}
+.top.solid{background:rgba(255,255,255,.86);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.mark{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:12px;font-weight:700;background:currentColor}
+.mark span{color:var(--hero)}
+.top.solid .mark span{color:#fff}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{font-size:15px;text-decoration:none;padding:8px 12px;border-radius:8px;opacity:.82;transition:opacity .15s,background-color .15s}
+.nav a:hover{opacity:1;background:color-mix(in srgb,currentColor 9%,transparent)}
+.nav .cv{opacity:1;margin-left:10px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:999px;padding:7px 16px}
+
+/* hero band */
+.hero{position:relative;background:var(--hero);color:var(--hero-ink);padding-top:150px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:220px;background:linear-gradient(to bottom,transparent,var(--hero) 85%);pointer-events:none;z-index:4}
+.grid,.grid-hot{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--hero-line) 1px,transparent 1px),linear-gradient(90deg,var(--hero-line) 1px,transparent 1px);background-size:56px 56px;background-position:-1px -1px}
+.grid{-webkit-mask-image:linear-gradient(to bottom,#000 30%,rgba(0,0,0,.35) 70%,#000);mask-image:linear-gradient(to bottom,#000 30%,rgba(0,0,0,.35) 70%,#000)}
+.grid-hot{background-image:linear-gradient(var(--glow) 1px,transparent 1px),linear-gradient(90deg,var(--glow) 1px,transparent 1px);
+  -webkit-mask-image:radial-gradient(240px circle at var(--mx,-999px) var(--my,-999px),#000,transparent 70%);mask-image:radial-gradient(240px circle at var(--mx,-999px) var(--my,-999px),#000,transparent 70%);opacity:.9}
+.hero-text{position:relative;max-width:1140px}
+.status{display:inline-flex;align-items:center;gap:10px;margin:0 0 30px;padding:6px 14px 6px 10px;border-radius:999px;background:var(--pill);border:1px solid var(--b2-line);font-size:14px;color:var(--hero-ink-2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--live);position:relative;flex:none}
+.dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1.5px solid var(--live);opacity:0}
+h1{margin:0;font-size:clamp(38px,5vw,68px);line-height:1.04;font-weight:600;letter-spacing:-.035em}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln>span{display:inline-block}
+.lede{margin:26px 0 0;max-width:58ch;font-size:19px;color:var(--hero-ink-2)}
+.lede b{color:var(--hero-ink);font-weight:500}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;font:500 16px var(--font);text-decoration:none;transition:transform .15s var(--ease),box-shadow .2s,background-color .2s}
+.btn:active{transform:scale(.97)}
+.b1{background:var(--b1);color:var(--b1-ink)}
+.b1:hover{box-shadow:0 8px 24px -8px color-mix(in srgb,var(--b1) 70%,transparent)}
+.b1 svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+.b1:hover svg{transform:translateY(3px)}
+.b2{border:1px solid var(--b2-line);color:var(--hero-ink)}
+.b2:hover{background:var(--pill)}
+
+/* stage */
+.stage{position:relative;margin-top:80px;height:640px;perspective:1800px}
+.tilt{position:absolute;inset:0;transform-origin:50% 0;transform:rotateX(var(--rx,0deg)) scale(var(--sc,1));will-change:transform}
+.frame{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.browser{left:50%;width:1080px;margin-left:-540px;top:0}
+.chrome{height:40px;display:flex;align-items:center;padding:0 14px;border-bottom:1px solid var(--line);background:#FAFBFC}
+.chrome i{width:10px;height:10px;border-radius:50%;background:#DDE2E8;margin-right:6px}
+.url{margin:0 auto;padding:0 18px;height:24px;border-radius:6px;background:#EFF2F6;font-size:12.5px;color:var(--ink-3);display:flex;align-items:center;gap:6px;transform:translateX(-27px)}
+.url svg{width:11px;height:11px}
+.ai{width:420px;left:calc(50% - 640px);top:290px;border-radius:14px}
+.phone{width:210px;right:calc(50% - 630px);top:250px;border-radius:32px;padding:7px;background:#0E1217}
+.phone img{border-radius:26px}
+
+/* live sequence */
+.feed{position:absolute;right:calc(50% - 500px);top:70px;width:330px;display:grid;gap:10px;z-index:5;list-style:none;margin:0;padding:0}
+.card{display:flex;gap:12px;padding:14px 16px;background:#fff;border-radius:14px;box-shadow:0 1px 0 rgba(11,18,32,.04),0 12px 32px -10px rgba(11,25,60,.32);border:1px solid rgba(11,18,32,.06);font-size:14px;line-height:1.45;color:var(--ink-2)}
+.card b{display:block;color:var(--ink);font-weight:600;font-size:14.5px}
+.card q{display:block;margin-top:6px;padding-left:10px;border-left:2px solid var(--accent-on-white);font-style:italic}
+.ic{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent-on-white) 10%,#fff);color:var(--accent-on-white)}
+.ic svg{width:16px;height:16px}
+
+@media (prefers-reduced-motion:no-preference){
+  .dot::after{animation:ping 2.4s ease-out infinite}
+  @keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.8);opacity:0}}
+  .in-fade{opacity:0;animation:fade .9s var(--ease) forwards}
+  h1 .ln>span{transform:translateY(105%);animation:up 1s var(--ease) forwards}
+  h1 .ln:nth-child(2)>span{animation-delay:.12s}
+  .browser,.ai,.phone{opacity:0;animation:pop 1.2s var(--ease) forwards}
+  .browser{transform:translateY(60px);animation-delay:.35s}
+  .ai{transform:translate(-40px,40px);animation-delay:.8s}
+  .phone{transform:translate(40px,40px);animation-delay:.95s}
+  @keyframes up{to{transform:none}}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes pop{to{opacity:1;transform:none}}
+  .feed .card{opacity:0;transform:translateY(14px) scale(.97);transition:opacity .5s var(--ease),transform .6s var(--ease)}
+  .feed .card.on{opacity:1;transform:none}
+}
+
+
+/* custom cursor: fine pointers only, added by script */
+.cur-on,.cur-on *{cursor:none!important}
+.cur-dot,.cur-ring,.cur-ripple{position:fixed;left:0;top:0;pointer-events:none;z-index:100;color:var(--cur,#fff)}
+.cur-dot,.cur-ring{opacity:0;transition:opacity .2s,color .2s}
+.cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
+.cur-dot{width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:currentColor;transition:opacity .2s,color .2s,scale .2s var(--ease)}
+.cur-ring{width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1.5px solid currentColor;transition:opacity .2s,color .2s,width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background-color .3s,border-radius .35s var(--ease),border-width .2s}
+.cur-ring svg{position:absolute;inset:-1.5px;width:calc(100% + 3px);height:calc(100% + 3px);overflow:visible;transition:opacity .25s,rotate .45s var(--ease)}
+.cur-ring line{stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.cur-ring.hot{width:58px;height:58px;margin:-29px 0 0 -29px;background:color-mix(in srgb,currentColor 14%,transparent)}
+.cur-ring.hot svg{rotate:45deg;opacity:0}
+.cur-ring.hot+.cur-dot,.cur-ring.text+.cur-dot{scale:0}
+.cur-ring.shot{width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:16px}
+.cur-ring.shot svg{rotate:45deg}
+.cur-ring.text{width:2.5px;height:var(--th,28px);margin:calc(var(--th,28px)/-2) 0 0 -1px;border-radius:2px;border-width:0;background:currentColor}
+.cur-ring.text svg{opacity:0}
+.cur-ring.down{width:24px;height:24px;margin:-12px 0 0 -12px}
+.cur-ripple{width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1.5px solid currentColor;animation:ripple .55s var(--ease) forwards}
+@keyframes ripple{from{opacity:.8;scale:.4}to{opacity:0;scale:2.2}}
+.cur-out .cur-dot,.cur-out .cur-ring{opacity:0}
+
+/* magnetic buttons and parallax */
+.btn{transition:transform .35s var(--ease),box-shadow .2s,background-color .2s}
+.ai{translate:calc(var(--px,0)*16px) calc(var(--py,0)*12px + var(--sy,0)*-70px);transition:translate .5s var(--ease)}
+.phone{translate:calc(var(--px,0)*22px) calc(var(--py,0)*14px + var(--sy,0)*-110px);transition:translate .5s var(--ease)}
+.browser{translate:calc(var(--px,0)*-6px) calc(var(--py,0)*-4px);transition:translate .6s var(--ease)}
+.feed{translate:calc(var(--px,0)*10px) calc(var(--py,0)*8px + var(--sy,0)*-40px);transition:translate .5s var(--ease)}
+.nav a:not(.cv){position:relative}
+.nav a:not(.cv)::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.nav a:not(.cv):hover::after{transform:scaleX(1);transform-origin:left}
+@media (prefers-reduced-motion:reduce){.ai,.phone,.browser,.feed{translate:none}}
+@media (max-width:1100px){.ai,.phone,.browser,.feed{translate:none}}
+
+/* prototype switcher */
+.sw{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:4px;padding:4px;background:#0B1220;border-radius:999px;font:13px system-ui;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sw button{border:0;background:transparent;color:#C7CED8;padding:7px 13px;border-radius:999px;cursor:pointer}
+.sw button[aria-pressed="true"]{background:#fff;color:#0B1220}
+
+@media (max-width:1100px){
+  .stage{height:auto;margin-top:56px;padding:0 32px 48px;perspective:none}
+  .tilt{position:relative;transform:none}
+  .frame{position:relative;left:auto;right:auto;top:auto}
+  .browser{width:100%;margin-left:0}
+  .ai,.phone{display:none}
+  .feed{position:relative;right:auto;top:auto;width:auto;max-width:420px;margin:-60px 0 0 auto}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .nav a:not(.cv){display:none}
+  .hero{padding-top:112px}
+  .status{border-radius:14px;align-items:flex-start}.dot{margin-top:7px}
+  h1 .ln{display:inline}
+  h1 .ln>span{display:inline;transform:none;animation:none}
+  .lede{font-size:17px}
+  .actions .btn{flex:1 1 100%}
+  .stage{padding:0 20px 40px;display:grid;justify-items:center}
+  .browser{display:none}
+  .phone{display:block;width:250px;border-radius:34px;padding:8px}
+  .phone img{border-radius:27px}
+  .feed{margin:20px 0 0;width:100%}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true"><span>DC</span></span>Donato Corbacio</a>
+    <nav class="nav" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" lang="it" hreflang="it">Italiano</a><a class="cv" href="#">Download CV</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="t">
+  <div class="grid" aria-hidden="true"></div><div class="grid-hot" aria-hidden="true"></div>
+  <div class="wrap hero-text">
+    <p class="status in-fade"><span class="dot" aria-hidden="true"></span>Open to developer roles and collaborations</p>
+    <h1 id="t"><span class="ln"><span>I build backend software in Java</span></span> <span class="ln"><span>and AI features in Python.</span></span></h1>
+    <p class="lede in-fade" style="animation-delay:.35s">I'm Donato Corbacio, software developer. I design APIs, data and security with Spring Boot, and I put machine learning and local language models into software people use. <b>BCM, my contract manager, does both, and it runs online.</b></p>
+    <div class="actions in-fade" style="animation-delay:.45s">
+      <a class="btn b1" href="#work">See how BCM works<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+      <a class="btn b2" href="#">Open the live demo</a>
+    </div>
+  </div>
+  <div class="stage" aria-label="Screens from BCM">
+    <div class="tilt" id="tilt">
+      <figure class="frame browser">
+        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span class="url"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="5.5" width="7" height="5" rx="1"/><path d="M4 5.5V4a2 2 0 0 1 4 0v1.5"/></svg>bcm.donatocorbacio.dev</span></div>
+        <img src="img/bcm-home.png" width="1440" height="900" alt="BCM home: today's tasks, such as a changed IBAN to verify and a contract to cancel within six days, and a timeline of upcoming deadlines.">
+      </figure>
+      <figure class="frame ai"><img src="img/bcm-ai-panel.png" width="1724" height="1410" alt="BCM reading a contract PDF: dates and renewal proposed by the local AI, each with the sentence it comes from, waiting for confirmation."></figure>
+      <figure class="frame phone"><img src="img/bcm-mobile-home.png" width="390" height="844" alt="BCM home on a phone."></figure>
+    </div>
+    <ol class="feed" id="feed" aria-label="What happens when a contract is uploaded">
+      <li class="card"><span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 1.5H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V5.5z"/><path d="M9 1.5v4h4"/></svg></span><span><b>Contract uploaded</b>A consulting engagement PDF, scanned for malware before it is read.</span></li>
+      <li class="card"><span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5l1.6 3.6 3.9.4-2.9 2.6.8 3.9L8 10l-3.4 2 .8-3.9L2.5 5.5l3.9-.4z"/></svg></span><span><b>Local AI proposes the end date</b><q>The engagement runs from 10 February 2026 to 10 February 2028.</q></span></li>
+      <li class="card"><span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span><span><b>A person checks the sentence</b>Only an administrator can save it to the contract.</span></li>
+    </ol>
+  </div>
+</section>
+</main>
+<div class="cur-ring" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="-14" x2="50" y2="-4"/><line x1="104" y1="50" x2="114" y2="50"/><line x1="50" y1="104" x2="50" y2="114"/><line x1="-14" y1="50" x2="-4" y2="50"/></svg></div><div class="cur-dot" aria-hidden="true"></div>
+<script>
+{
+  const root=document.documentElement, top=document.getElementById('top'), hero=document.querySelector('.hero'), tilt=document.getElementById('tilt');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const setP=p=>{root.dataset.pal=p;document.querySelectorAll('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p))};
+  setP(new URLSearchParams(location.search).get('pal')||'blueprint');
+  document.querySelectorAll('.sw button').forEach(b=>b.addEventListener('click',()=>setP(b.dataset.p)));
+
+  let ticking=false;
+  const onScroll=()=>{
+    const past=scrollY>hero.offsetHeight-380;top.classList.toggle('solid',past);top.classList.toggle('over',!past&&scrollY>8);
+    if(!reduce&&innerWidth>1100){const t=Math.min(scrollY/420,1);tilt.style.setProperty('--rx',(16*(1-t)).toFixed(2)+'deg');tilt.style.setProperty('--sc',(0.94+0.06*t).toFixed(3));document.querySelector('.stage').style.setProperty('--sy',Math.min(scrollY/900,1).toFixed(3))}
+    ticking=false;
+  };
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  addEventListener('resize',onScroll);
+  onScroll();
+
+  if(!reduce){
+    hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});
+    hero.addEventListener('pointerleave',()=>hero.style.setProperty('--mx','-999px'));
+  }
+
+
+  // custom cursor, magnetic buttons, pointer parallax: mouse and pen only, never with reduced motion
+  if(!reduce&&matchMedia('(hover: hover) and (pointer: fine)').matches){
+    const dot=document.querySelector('.cur-dot'),ring=document.querySelector('.cur-ring');
+    let x=-100,y=-100,rx=x,ry=y,started=false,mode='';
+    root.classList.add('cur-on');
+    const setMode=m=>{if(m===mode)return;ring.classList.remove('hot','shot','text');if(m)ring.classList.add(m);mode=m};
+    addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;dot.style.transform=`translate(${x}px,${y}px)`;
+      if(!started){rx=x;ry=y;started=true}
+      const el=e.target;
+      if(el.closest('a,button'))setMode('hot');
+      else if(el.closest('.frame'))setMode('shot');
+      else if(el.closest('h1,.lede,.card b,.card q')){setMode('text');ring.style.setProperty('--th',Math.round(parseFloat(getComputedStyle(el).fontSize)*1.1)+'px')}
+      else setMode('');
+      const light=root.dataset.pal==='cobalt'||!!el.closest('.frame,.card');
+      root.style.setProperty('--cur',light?'var(--accent-on-white)':'var(--accent)');
+      root.classList.remove('cur-out')},{passive:true});
+    document.addEventListener('pointerleave',()=>root.classList.add('cur-out'));
+    addEventListener('pointerdown',()=>{ring.classList.add('down');
+      const r=document.createElement('div');r.className='cur-ripple';r.setAttribute('aria-hidden','true');r.style.transform=`translate(${x}px,${y}px)`;document.body.appendChild(r);r.addEventListener('animationend',()=>r.remove())});
+    addEventListener('pointerup',()=>ring.classList.remove('down'));
+    const loop=()=>{
+      const k=mode==='text'?.35:.2;rx+=(x-rx)*k;ry+=(y-ry)*k;
+      const dx=x-rx,dy=y-ry,d=Math.hypot(dx,dy);
+      let tf=`translate(${rx.toFixed(1)}px,${ry.toFixed(1)}px)`;
+      if(!mode&&d>1){const st=Math.min(d/140,.28);tf+=` rotate(${Math.atan2(dy,dx)}rad) scale(${1+st},${1-st})`}
+      ring.style.transform=tf;requestAnimationFrame(loop)};
+    loop();
+
+    document.querySelectorAll('.btn').forEach(b=>{
+      b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();const dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2;b.style.transform=`translate(${dx*.22}px,${dy*.35}px)`});
+      b.addEventListener('pointerleave',()=>b.style.transform='');
+    });
+
+    const stage=document.querySelector('.stage');
+    hero.addEventListener('pointermove',e=>{stage.style.setProperty('--px',(e.clientX/innerWidth*2-1).toFixed(3));stage.style.setProperty('--py',(e.clientY/innerHeight*2-1).toFixed(3))});
+    hero.addEventListener('pointerleave',()=>{stage.style.setProperty('--px',0);stage.style.setProperty('--py',0)});
+  }
+
+  const cards=[...document.querySelectorAll('#feed .card')];
+  if(reduce){cards.forEach(c=>c.classList.add('on'))}
+  else{
+    let i=0,timer=null;
+    const step=()=>{
+      if(i<cards.length){cards[i].classList.add('on');i++;timer=setTimeout(step,i===cards.length?4200:1500)}
+      else{cards.forEach(c=>c.classList.remove('on'));i=0;timer=setTimeout(step,900)}
+    };
+    const io=new IntersectionObserver(es=>{clearTimeout(timer);if(es[0].isIntersecting)timer=setTimeout(step,i?600:1700)});
+    io.observe(document.getElementById('feed'));
+  }
+}
+</script>
+</body>
+</html>
