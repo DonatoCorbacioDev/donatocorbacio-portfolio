@@ -14,9 +14,10 @@ A personal portfolio that helps Donato Corbacio get software development roles a
 
 ## Positioning
 
-- Title: **Software Developer | Java, Spring Boot & Applied AI**
+- Title: **Software Developer | Java, Python & Applied AI**
 - Availability line: "Open to software development roles and professional collaborations."
-- Main focus: Java and Spring Boot (backend). Complementary: Python, ML, applied AI. Being consolidated: React, TypeScript, Next.js.
+- Two pillars with equal weight: backend with Java and Spring Boot; applied AI with Python (machine learning, generative AI). Being consolidated: React, TypeScript, Next.js.
+- The mechatronics years are a short mention, never the focus.
 
 ## Pages (MVP)
 

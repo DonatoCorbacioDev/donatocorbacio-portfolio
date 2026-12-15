@@ -40,8 +40,8 @@ export type Link = {
 export const person = {
   name: "Donato Corbacio",
   headline: {
-    en: "Software Developer | Java, Spring Boot & Applied AI",
-    it: "Software Developer | Java, Spring Boot & Applied AI",
+    en: "Software Developer | Java, Python & Applied AI",
+    it: "Software Developer | Java, Python & Applied AI",
   } satisfies Localized,
   location: "Monopoli (Bari), Italy",
   availability: {

@@ -4,7 +4,7 @@ Paste this brief into Claude Design. The goal is mockups only: the site will be 
 
 ## Who and what
 
-Personal portfolio of **Donato Corbacio**, Software Developer (Java, Spring Boot & Applied AI), based in Monopoli (Bari), Italy. Domain: donatocorbacio.dev.
+Personal portfolio of **Donato Corbacio**, Software Developer (Java, Python & Applied AI), based in Monopoli (Bari), Italy. Domain: donatocorbacio.dev.
 
 Background: eight years as a mechatronics technician (electronic and software diagnostics), then a Computer Science degree, internships at Accenture (full stack) and Links Management & Technology (machine learning). Main project: **BCM 2.0**, a multi-tenant contract management web application with local AI, live at bcm.donatocorbacio.dev.
 
@@ -45,7 +45,7 @@ All three: WCAG AA contrast, visible focus states, responsive (mobile first), li
 
 ## Real copy to use
 
-- Title: "Software Developer | Java, Spring Boot & Applied AI"
+- Title: "Software Developer | Java, Python & Applied AI"
 - Availability: "Open to software development roles and professional collaborations."
 - BCM one-liner: "A multi-tenant web application that helps small companies track contracts, notice deadlines, supplier invoices and IBAN changes."
 

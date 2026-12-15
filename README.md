@@ -1,6 +1,6 @@
 # donatocorbacio.dev
 
-Personal portfolio of Donato Corbacio, Software Developer (Java, Spring Boot & Applied AI).
+Personal portfolio of Donato Corbacio, Software Developer (Java, Python & Applied AI).
 
 Work in progress. The MVP scope is described in [docs/SPEC.md](docs/SPEC.md).
 
