@@ -60,7 +60,7 @@ export default function Header({ dict, lang, path = "" }: Props) {
     { href: path ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (
-    <a href={`/${other}/${path}`} hrefLang={other} lang={other} aria-label={dict.languageSwitch.ariaLabel}>
+    <a href={`/${other}/${path}`} hrefLang={other} lang={other}>
       {dict.languageSwitch.label}
     </a>
   );

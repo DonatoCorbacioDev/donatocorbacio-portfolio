@@ -14,7 +14,6 @@ const en = {
   },
   languageSwitch: {
     label: "Italiano",
-    ariaLabel: "Read this page in Italian",
   },
   cv: "Download CV",
 };
@@ -34,7 +33,6 @@ const it: Dictionary = {
   },
   languageSwitch: {
     label: "English",
-    ariaLabel: "Leggi questa pagina in inglese",
   },
   cv: "Scarica il CV",
 };

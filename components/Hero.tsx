@@ -42,7 +42,7 @@ export default function Hero({ lang }: { lang: Locale }) {
           <a className="btn b2" href={site.liveDemo}>{t(hero.demo, lang)}</a>
         </div>
       </div>
-      <div className="stage" aria-label={t(hero.stageLabel, lang)}>
+      <div className="stage" role="group" aria-label={t(hero.stageLabel, lang)}>
         <div className="tilt" id="tilt">
           <figure className="frame browser">
             <BrowserChrome />
