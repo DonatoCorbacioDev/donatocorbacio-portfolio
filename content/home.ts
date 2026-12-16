@@ -170,15 +170,15 @@ export const pillars = {
       icon: "server" as const,
       title: L("Backend with Java", "Backend con Java"),
       text: L(
-        "REST APIs with Spring Boot, careful security, consistent relational data, and the deployment that keeps it all running.",
-        "API REST con Spring Boot, sicurezza curata, dati relazionali coerenti e il deploy che tiene tutto in funzione.",
+        "REST APIs with Spring Boot, careful security, automated tests, and the deployment that keeps it all running.",
+        "API REST con Spring Boot, sicurezza curata, test automatici e il deploy che tiene tutto in funzione.",
       ),
       evidence: [
         {
           name: L("BCM", "BCM"),
           text: L(
-            "A Spring Boot API with JWT, roles, rate limits and data kept separate between companies, on MySQL with versioned migrations. I also wrote the front end, in React and Next.js.",
-            "Un'API Spring Boot con JWT, ruoli, limiti di richieste e dati separati tra un'azienda e l'altra, su MySQL con migrazioni versionate. Ho scritto anche il front end, in React e Next.js.",
+            "A Spring Boot API with JWT, roles, rate limits and data kept separate between companies, on MySQL with versioned migrations and tests that run against a real database with Testcontainers. I also wrote the front end, in React and Next.js.",
+            "Un'API Spring Boot con JWT, ruoli, limiti di richieste e dati separati tra un'azienda e l'altra, su MySQL con migrazioni versionate e test che girano su un database vero grazie a Testcontainers. Ho scritto anche il front end, in React e Next.js.",
           ),
         },
         {
@@ -187,8 +187,8 @@ export const pillars = {
         },
       ],
       tech: L(
-        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis and Docker, plus React, Next.js and TypeScript on the front end",
-        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis e Docker, più React, Next.js e TypeScript per il front end",
+        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Testcontainers and Docker, plus React, Next.js and TypeScript on the front end",
+        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Testcontainers e Docker, più React, Next.js e TypeScript per il front end",
       ),
     },
     {
@@ -292,8 +292,8 @@ export const about = {
   photoAlt: L("Donato Corbacio", "Donato Corbacio"),
   paragraphs: [
     L(
-      "I live in Monopoli, near Bari. I graduated in computer science in Bari, then went deeper into Python and generative AI.",
-      "Vivo a Monopoli, vicino a Bari. Mi sono laureato in Informatica a Bari, poi ho approfondito Python e l'AI generativa.",
+      "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme. I live in Monopoli.",
+      "Sono laureato in Informatica e Tecnologie per la Produzione del Software all'Università di Bari. Dopo la laurea ho scelto di specializzarmi in Python e AI generativa con un percorso IFTS. Vivo a Monopoli.",
     ),
     L(
       "Before software I spent eight years as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.",
@@ -302,7 +302,7 @@ export const about = {
   ],
   timelineLabel: L("Work and study", "Lavoro e studio"),
   now: L("now", "oggi"),
-  kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), study: L("Study", "Studio") },
+  kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), internship: L("Internship", "Tirocinio"), study: L("Study", "Studio") },
   bcm: {
     title: L("BCM", "BCM"),
     text: L("From the first line of code to going live, now finished and open to try in a public demo.", "Dalla prima riga di codice alla messa online, oggi completo e provabile in una demo pubblica."),

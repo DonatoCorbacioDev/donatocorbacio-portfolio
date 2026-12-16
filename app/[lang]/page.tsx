@@ -36,7 +36,7 @@ const PillarIcon = ({ kind }: { kind: "server" | "nodes" }) =>
 function timeline(lang: Locale) {
   const now = t(about.now, lang);
   const work = experiences.filter((e) => e.verified).map((e) => ({
-    id: e.id, period: e.period, title: t(e.role, lang), kind: `${t(about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
+    id: e.id, period: e.period, title: t(e.role, lang), kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
   }));
   const study = education.filter((e) => e.verified && e.id !== "diploma" && e.period).map((e) => ({
     id: e.id, period: e.period as Period, title: t(e.title, lang), kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
