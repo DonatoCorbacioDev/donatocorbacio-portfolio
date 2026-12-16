@@ -32,6 +32,13 @@ export const intro = {
     { k: L("Stack", "Tecnologie"), v: L("Java, Spring Boot, MySQL, Redis, Next.js, React, Python, Ollama, Docker", "Java, Spring Boot, MySQL, Redis, Next.js, React, Python, Ollama, Docker") },
     { k: L("Status", "Stato"), v: L("Online and free up to 15 contracts, with no paying customers yet", "Online e gratuito fino a 15 contratti, ancora senza clienti paganti") },
   ],
+  codeLabel: L("Code", "Codice"),
+  repos: [
+    { name: L("Backend", "Backend"), repo: "bcm-v2-backend" },
+    { name: L("Frontend", "Frontend"), repo: "bcm-v2-frontend" },
+    { name: L("AI and research", "AI e ricerca"), repo: "bcm-v2-ml" },
+    { name: L("Production", "Produzione"), repo: "bcm-v2-docker" },
+  ],
 };
 
 export const toc = {

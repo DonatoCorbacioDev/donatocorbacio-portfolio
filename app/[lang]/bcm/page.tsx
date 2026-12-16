@@ -101,6 +101,14 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
                   <dd>{t(f.v, lang)}</dd>
                 </div>
               ))}
+              <div className="facts-code">
+                <dt>{t(intro.codeLabel, lang)}</dt>
+                <dd className="repos">
+                  {intro.repos.map((r) => (
+                    <a key={r.repo} href={`${site.github}/${r.repo}`}>{t(r.name, lang)}</a>
+                  ))}
+                </dd>
+              </div>
             </dl>
           </div>
         </section>
