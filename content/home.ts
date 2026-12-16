@@ -32,28 +32,28 @@ export const hero = {
   feed: [
     { title: L("Contract uploaded", "Contratto caricato"), text: L("A consulting engagement PDF, scanned for malware before it is read.", "Il PDF di un incarico di consulenza, controllato dall'antivirus prima di essere letto.") },
     { title: L("Local AI proposes the end date", "L'AI locale propone la scadenza"), quote: L("The engagement runs from 10 February 2026 to 10 February 2028.", "The engagement runs from 10 February 2026 to 10 February 2028.") },
-    { title: L("A person checks the sentence", "Una persona controlla la frase"), text: L("Only an administrator can save it to the contract.", "Solo un amministratore può salvarla nel contratto.") },
+    { title: L("The administrator approves", "L'amministratore approva"), text: L("Nothing reaches the contract without their go-ahead.", "Nulla entra nel contratto senza il suo via libera.") },
   ],
 };
 
 export const tour = {
-  title: L("BCM, a contract manager for small companies", "BCM, un gestionale dei contratti per piccole aziende"),
+  title: L("BCM remembers the deadlines for you", "BCM ricorda le scadenze al posto tuo"),
   intro: L(
-    "It keeps contracts, deadlines and supplier invoices in one place, and tells you what needs doing today. I built it alone, from the database to the server it runs on.",
-    "Tiene in un unico posto contratti, scadenze e fatture dei fornitori, e ti dice cosa fare oggi. L'ho costruito da solo, dal database al server su cui gira.",
+    "Contracts and supplier invoices for small companies, in one place. Every morning it shows what needs doing. I built it alone, from the database to the server.",
+    "Contratti e fatture dei fornitori di una piccola azienda, in un unico posto. Ogni mattina mostra cosa c'è da fare. L'ho costruito da solo, dal database al server.",
   ),
   tabsLabel: L("BCM screens", "Schermate di BCM"),
   tabs: [
     {
       id: "home",
-      title: L("Today's work", "Il lavoro di oggi"),
-      text: L("A changed IBAN to verify, a contract to cancel within six days, the deadlines ahead.", "Un IBAN cambiato da verificare, un contratto da disdire entro sei giorni, le scadenze in arrivo."),
+      title: L("Home", "Home"),
+      text: L("Urgent items at the top, then every deadline in date order.", "In cima le urgenze, sotto tutte le scadenze in ordine di data."),
       alt: L("BCM home: today's tasks and a timeline of upcoming deadlines.", "Home di BCM: le attività di oggi e la linea delle prossime scadenze."),
     },
     {
       id: "contracts",
       title: L("Contracts", "Contratti"),
-      text: L("Search and filter every contract, with the last day to cancel next to the deadline.", "Cerca e filtra ogni contratto, con l'ultimo giorno per disdire accanto alla scadenza."),
+      text: L("Search and filter them all, with the last day to cancel shown next to each one.", "Cerca e filtra tutti i contratti; accanto a ognuno, l'ultimo giorno utile per disdire."),
       alt: L("Contracts list with status, owner and next deadline, including the last day to cancel.", "Elenco dei contratti con stato, responsabile e prossima scadenza, compreso l'ultimo giorno per disdire."),
     },
     {
@@ -65,8 +65,8 @@ export const tour = {
     {
       id: "ai",
       title: L("Reading a contract", "Lettura di un contratto"),
-      text: L("A local AI proposes dates and renewal terms, each with its sentence. A person confirms.", "Un'AI locale propone date e condizioni di rinnovo, ognuna con la sua frase. Una persona conferma."),
-      alt: L("Terms read from a contract PDF, each proposed value shown with the sentence it comes from.", "Condizioni lette dal PDF di un contratto, ogni valore proposto mostrato con la frase da cui viene."),
+      text: L("A local model suggests dates and renewal terms, quoting the clause behind each one, and waits for approval.", "Un modello locale suggerisce date e rinnovo, citando la clausola che li giustifica, e attende l'approvazione."),
+      alt: L("Terms read from a contract PDF, each suggested value next to its source clause.", "Condizioni lette dal PDF di un contratto, ogni valore suggerito accanto alla clausola di origine."),
     },
   ],
   note: L("Demo data from a fictional company. The demo resets every night.", "Dati di prova di un'azienda inventata. La demo si azzera ogni notte."),
@@ -78,8 +78,8 @@ export const tour = {
       {
         name: "Store sales forecasting",
         text: L(
-          "A retail forecasting pipeline, from the model to an API in Docker, with experiment tracking and CI.",
-          "Una pipeline di previsione delle vendite, dal modello a un'API in Docker, con tracciamento degli esperimenti e CI.",
+          "Sales forecasts for retail stores: AutoML models tracked in MLflow, served by FastAPI, packaged in Docker with CI.",
+          "Previsioni di vendita per negozi: modelli AutoML tracciati con MLflow, serviti da FastAPI, pacchettizzati in Docker con CI.",
         ),
         tech: "Python, AutoML, MLflow, FastAPI, Docker",
         href: "https://github.com/DonatoCorbacioDev/store-sales-project",
@@ -87,8 +87,8 @@ export const tour = {
       {
         name: "Business Contracts Manager",
         text: L(
-          "My bachelor's thesis: the first version of the contract manager, a Spring Boot API with an Angular front end.",
-          "La mia tesi di laurea: la prima versione del gestionale dei contratti, un'API Spring Boot con front end Angular.",
+          "My bachelor's thesis and the first version of BCM: a Spring Boot API with an Angular front end.",
+          "La mia tesi di laurea e la prima versione di BCM: un'API Spring Boot con front end Angular.",
         ),
         tech: "Java, Spring Boot, MySQL, Angular",
         href: "https://github.com/DonatoCorbacioDev/business-contracts-manager",
@@ -142,9 +142,9 @@ export const trace = {
       label: L("Upload a contract", "Carica un contratto"),
       steps: [
         { at: L("Browser to API", "Dal browser all'API"), hops: ["browser", "caddy", "api"], text: L("You upload a contract PDF.", "Carichi il PDF di un contratto.") },
-        { at: L("API", "API"), hops: ["api"], text: L("The API checks its size and type first.", "Prima l'API controlla dimensione e tipo del file.") },
-        { at: L("ClamAV", "ClamAV"), hops: ["api", "clamav", "api"], text: L("ClamAV scans every file before it is read or stored.", "ClamAV controlla ogni file prima che venga letto o salvato.") },
-        { at: L("Files and MySQL", "File e MySQL"), hops: ["api", "files", "api", "mysql", "api"], text: L("Only a clean file is stored, and linked to its contract in the database.", "Solo un file pulito viene salvato e collegato al suo contratto nel database.") },
+        { at: L("API", "API"), hops: ["api"], text: L("The API checks size and type straight away.", "L'API ne controlla subito dimensione e tipo.") },
+        { at: L("ClamAV", "ClamAV"), hops: ["api", "clamav", "api"], text: L("ClamAV scans it before anything reads or stores it.", "ClamAV lo analizza prima che venga letto o salvato.") },
+        { at: L("Files and MySQL", "File e MySQL"), hops: ["api", "files", "api", "mysql", "api"], text: L("If it is clean, it is archived and linked to its contract in the database.", "Se è pulito, viene archiviato e collegato al suo contratto nel database.") },
       ],
     },
     {
@@ -152,10 +152,10 @@ export const trace = {
       label: L("Read the terms", "Leggi le condizioni"),
       steps: [
         { at: L("Files", "File"), hops: ["api", "files", "api"], text: L("The API reads the text of the stored PDF, with OCR for scanned pages.", "L'API legge il testo del PDF salvato, con l'OCR per le pagine scansionate.") },
-        { at: L("Ollama", "Ollama"), hops: ["api", "ollama", "api"], text: L("A local model on the same server proposes renewal, notice period and dates, each with the sentence it comes from.", "Un modello locale sullo stesso server propone rinnovo, preavviso e date, ognuno con la frase da cui viene.") },
-        { at: L("API", "API"), hops: ["api"], text: L("Fixed rules read the same text. The sentence must be in the PDF, the value in the sentence, and model and rules must agree. If not, nothing is proposed.", "Regole fisse leggono lo stesso testo. La frase deve essere nel PDF, il valore nella frase, e modello e regole devono essere d'accordo. Altrimenti non si propone nulla.") },
-        { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("You see each proposal next to its sentence.", "Vedi ogni proposta accanto alla sua frase.") },
-        { at: L("MySQL", "MySQL"), hops: ["browser", "caddy", "api", "mysql"], text: L("It is saved to the contract only when a person confirms it.", "Viene salvata nel contratto solo quando una persona la conferma.") },
+        { at: L("Ollama", "Ollama"), hops: ["api", "ollama", "api"], text: L("A model running on the same server suggests renewal, notice period and dates, quoting the clause for each.", "Un modello in esecuzione sullo stesso server suggerisce rinnovo, preavviso e date, citando la clausola di ciascuno.") },
+        { at: L("API", "API"), hops: ["api"], text: L("Fixed rules read the same text. The quote must exist in the PDF and contain the value, and rules and model must agree. Otherwise the field stays empty.", "Regole fisse leggono lo stesso testo. La citazione deve esistere nel PDF e contenere il valore, e regole e modello devono coincidere. Altrimenti il campo resta vuoto.") },
+        { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("The suggestions appear on screen, each with its quote.", "I suggerimenti compaiono a schermo, ognuno con la sua citazione.") },
+        { at: L("MySQL", "MySQL"), hops: ["browser", "caddy", "api", "mysql"], text: L("Saving happens only after someone confirms.", "Il salvataggio avviene solo dopo una conferma umana.") },
       ],
     },
   ] satisfies { id: string; label: Localized; steps: TraceStep[] }[],
@@ -163,15 +163,15 @@ export const trace = {
 
 export const pillars = {
   title: L("Two things I work on", "Le due cose di cui mi occupo"),
-  intro: L("Most of my work sits where they meet: a solid backend, with AI that a person can check.", "Gran parte del mio lavoro sta dove si incontrano: un backend solido, con un'AI che una persona può controllare."),
+  intro: L("I often use them together: the backend keeps the data safe, the AI saves time for the people using it.", "Spesso le uso insieme: il backend custodisce i dati, l'AI fa risparmiare tempo a chi li usa."),
   evidenceTitle: L("Where you can see it", "Dove puoi vederlo"),
   items: [
     {
       icon: "server" as const,
       title: L("Backend with Java", "Backend con Java"),
       text: L(
-        "REST APIs with Spring Boot, security that holds up, relational data that stays consistent, and the server it all runs on.",
-        "API REST con Spring Boot, sicurezza che regge, dati relazionali coerenti e il server su cui tutto gira.",
+        "REST APIs with Spring Boot, careful security, consistent relational data, and the deployment that keeps it all running.",
+        "API REST con Spring Boot, sicurezza curata, dati relazionali coerenti e il deploy che tiene tutto in funzione.",
       ),
       evidence: [
         {
@@ -194,13 +194,13 @@ export const pillars = {
     {
       icon: "nodes" as const,
       title: L("Applied AI with Python", "AI applicata con Python"),
-      text: L("Machine learning and local language models, measured honestly and built into software people use.", "Machine learning e modelli linguistici locali, misurati con onestà e integrati in software che le persone usano."),
+      text: L("Machine learning and local language models, tested on real data and then built into a product.", "Machine learning e modelli linguistici locali, provati su dati reali e poi portati in un prodotto."),
       evidence: [
         {
           name: L("BCM", "BCM"),
           text: L(
-            "Contract terms read by a local model and checked by fixed rules, measured in Python notebooks on real contracts kept out of development.",
-            "Condizioni dei contratti lette da un modello locale e controllate da regole fisse, misurate in notebook Python su contratti reali tenuti fuori dallo sviluppo.",
+            "The contract reading now in production was chosen in Python notebooks, on real contracts never seen during development.",
+            "La lettura dei contratti oggi in produzione è stata scelta in notebook Python, su contratti reali mai visti durante lo sviluppo.",
           ),
         },
         {
@@ -209,7 +209,7 @@ export const pillars = {
         },
         {
           name: L("Store sales forecasting", "Previsione delle vendite"),
-          text: L("A public project, from the model to an API in Docker, with experiment tracking and CI.", "Un progetto pubblico, dal modello a un'API in Docker, con tracciamento degli esperimenti e CI."),
+          text: L("A public forecasting pipeline, from raw data to an API. It is linked above, with the code.", "Una pipeline pubblica di previsione, dai dati grezzi all'API. La trovi più in alto, con il codice."),
         },
       ],
       tech: L("Python, scikit-learn, LightGBM, AutoGluon, FastAPI, MLflow, Ollama", "Python, scikit-learn, LightGBM, AutoGluon, FastAPI, MLflow, Ollama"),
@@ -222,12 +222,12 @@ export const about = {
   photoAlt: L("Donato Corbacio", "Donato Corbacio"),
   paragraphs: [
     L(
-      "I'm a software developer from Monopoli, near Bari. I studied computer science at the University of Bari, then went deeper into Python and generative AI.",
-      "Sono uno sviluppatore software di Monopoli, vicino a Bari. Ho studiato informatica all'Università di Bari, poi ho approfondito Python e l'AI generativa.",
+      "I live in Monopoli, near Bari. I graduated in computer science in Bari, then went deeper into Python and generative AI.",
+      "Vivo a Monopoli, vicino a Bari. Mi sono laureato in Informatica a Bari, poi ho approfondito Python e l'AI generativa.",
     ),
     L(
-      "Before software I spent eight years as a mechatronics technician, working directly with customers. I know how a technical business runs day to day, and finding the cause of a fault before replacing parts is still how I approach a bug.",
-      "Prima del software ho lavorato otto anni come tecnico meccatronico, a contatto diretto con i clienti. So come funziona ogni giorno un'azienda tecnica, e trovare la causa di un guasto prima di sostituire i pezzi è ancora il mio modo di affrontare un bug.",
+      "Before software I spent eight years as a mechatronics technician, dealing with customers every day. Two habits come from there: understanding how a technical business really works, and finding the cause of a fault before replacing parts. I treat bugs the same way.",
+      "Prima del software ho fatto per otto anni il tecnico meccatronico, con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica, e cercare la causa di un guasto prima di cambiare i pezzi. Con i bug faccio lo stesso.",
     ),
   ],
   timelineLabel: L("Work and study", "Lavoro e studio"),
@@ -235,15 +235,15 @@ export const about = {
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), study: L("Study", "Studio") },
   bcm: {
     title: L("BCM", "BCM"),
-    text: L("Contract manager, from the first line of code to production. Finished, and online with a public demo.", "Gestionale dei contratti, dalla prima riga di codice alla produzione. Completato, e online con una demo pubblica."),
+    text: L("From the first line of code to going live. Finished, with a public demo.", "Dalla prima riga di codice alla messa online. Completato, con una demo pubblica."),
   },
 };
 
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "Hiring a developer, or need software or an automation for your company? Write to me on LinkedIn and we can set up a call on Google Meet.",
-    "Cerchi uno sviluppatore, o ti serve un software o un'automazione per la tua azienda? Scrivimi su LinkedIn e fissiamo una chiamata su Google Meet.",
+    "Looking for a developer? Or does your company need software or an automation? Write to me on LinkedIn and we'll talk it through on a Google Meet call.",
+    "Stai cercando uno sviluppatore? Oppure alla tua azienda serve un software o un'automazione? Scrivimi su LinkedIn e ne parliamo in una chiamata su Google Meet.",
   ),
   linkedin: L("Message me on LinkedIn", "Scrivimi su LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),

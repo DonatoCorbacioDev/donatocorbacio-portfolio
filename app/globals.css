@@ -167,7 +167,7 @@ h1 .ln>span{display:inline-block}
 .sec{position:relative;padding:112px 0;scroll-margin-top:68px}
 [data-surface="light"] :focus-visible{outline-color:var(--accent-on-white)}
 .sec-head{max-width:720px;margin-bottom:56px}
-h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;letter-spacing:-.03em}
+h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;letter-spacing:-.03em;text-wrap:balance}
 .sec-head p{margin:18px 0 0;font-size:19px;color:var(--ink-2);max-width:60ch}
 .b-ink{background:var(--b1-ink);color:#fff}
 .b-ink:hover{box-shadow:0 8px 24px -8px color-mix(in srgb,var(--b1-ink) 70%,transparent)}

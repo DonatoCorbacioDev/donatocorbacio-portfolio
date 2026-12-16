@@ -46,7 +46,7 @@ export default function Hero({ lang }: { lang: Locale }) {
         <div className="tilt" id="tilt">
           <figure className="frame browser">
             <BrowserChrome />
-            <Image src={home} alt={t(hero.alts.home, lang)} preload fetchPriority="high" />
+            <Image src={home} alt={t(hero.alts.home, lang)} preload loading="eager" fetchPriority="high" />
           </figure>
           <figure className="frame ai">
             <Image src={aiPanel} alt={t(hero.alts.ai, lang)} />
