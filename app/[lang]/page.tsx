@@ -1,12 +1,13 @@
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
 import Cursor from "@/components/Cursor";
 import { getDictionary } from "@/content/dictionaries";
 import { about, contact, pillars, tour, trace, type NodeId } from "@/content/home";
-import { education, experiences, person, site, type Period } from "@/content/profile";
+import { education, experiences, site, type Period } from "@/content/profile";
 import { hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
 import imgHome from "@/assets/img/bcm-home.webp";
@@ -173,12 +174,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
       </main>
-      <footer className="foot">
-        <div className="wrap foot-in">
-          <span>© {new Date().getFullYear()} {person.name}</span>
-          <span>{t(person.location, lang)}</span>
-        </div>
-      </footer>
+      <Footer lang={lang} />
       <Cursor />
     </>
   );

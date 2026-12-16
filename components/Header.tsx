@@ -6,11 +6,12 @@ import type { Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
-type Props = { dict: Dictionary; lang: Locale; path?: string };
+// `contactOnPage` is true when the page has its own #contact section.
+type Props = { dict: Dictionary; lang: Locale; path?: string; contactOnPage?: boolean };
 
 // Fixed header. It reads the section underneath it: over a light section it
 // turns white, over the blue ones it stays blue with a blur.
-export default function Header({ dict, lang, path = "" }: Props) {
+export default function Header({ dict, lang, path = "", contactOnPage = false }: Props) {
   const ref = useRef<HTMLElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
@@ -57,7 +58,7 @@ export default function Header({ dict, lang, path = "" }: Props) {
     { href: `/${lang}/#work`, label: dict.nav.work },
     { href: `/${lang}/#how`, label: dict.nav.how },
     { href: `/${lang}/#about`, label: dict.nav.about },
-    { href: path ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
+    { href: contactOnPage ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (
     <a href={`/${other}/${path}`} hrefLang={other} lang={other}>

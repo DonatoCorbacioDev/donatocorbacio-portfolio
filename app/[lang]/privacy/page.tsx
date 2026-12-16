@@ -1,0 +1,61 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { getDictionary } from "@/content/dictionaries";
+import { cloudflarePolicy, privacy, updated } from "@/content/privacy";
+import { person, site } from "@/content/profile";
+import { hasLocale, t } from "@/lib/i18n";
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/privacy">): Promise<Metadata> {
+  const { lang } = await params;
+  if (!hasLocale(lang)) return {};
+  return {
+    title: `${t(privacy.metaTitle, lang)} | ${person.name}`,
+    description: t(privacy.metaDescription, lang),
+    alternates: {
+      canonical: `/${lang}/privacy/`,
+      languages: { en: "/en/privacy/", it: "/it/privacy/" },
+    },
+  };
+}
+
+export default async function Privacy({ params }: PageProps<"/[lang]/privacy">) {
+  const { lang } = await params;
+  if (!hasLocale(lang)) notFound();
+  const dict = getDictionary(lang);
+  const date = new Date(updated).toLocaleDateString(lang === "it" ? "it-IT" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+  return (
+    <>
+      <a className="skip" href="#main">{dict.skipToContent}</a>
+      <Header dict={dict} lang={lang} path="privacy/" />
+      <main id="main">
+        <section className="cs-hero" aria-labelledby="pv-t">
+          <div className="grid" aria-hidden="true" />
+          <div className="wrap cs-hero-in">
+            <a className="back" href={`/${lang}/`}>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" /></svg>
+              {t(privacy.back, lang)}
+            </a>
+            <h1 id="pv-t">{t(privacy.title, lang)}</h1>
+            <p className="lede">{t(privacy.lede, lang)}</p>
+          </div>
+        </section>
+
+        <div className="wrap legal" data-surface="light">
+          {privacy.sections.map((s, i) => (
+            <section className="cs-sec" key={i} aria-labelledby={`pv-${i}`}>
+              <h2 id={`pv-${i}`}>{t(s.title, lang)}</h2>
+              {s.body.map((p, j) => <p key={j}>{t(p, lang)}</p>)}
+              {"linkedin" in s && <p><a href={site.linkedin}>LinkedIn</a></p>}
+              {"cloudflare" in s && <p><a href={cloudflarePolicy}>{lang === "it" ? "Informativa privacy di Cloudflare" : "Cloudflare privacy policy"}</a></p>}
+            </section>
+          ))}
+          <p className="note">{t(privacy.updatedLabel, lang)}: <time dateTime={updated}>{date}</time></p>
+        </div>
+      </main>
+      <Footer lang={lang} />
+    </>
+  );
+}

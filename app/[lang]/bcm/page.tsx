@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import Cursor from "@/components/Cursor";
 import TocSpy from "@/components/TocSpy";
 import { BrowserChrome } from "@/components/BrowserChrome";
@@ -77,7 +78,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd(lang)).replace(/</g, "\\u003c") }} />
       <a className="skip" href="#main">{dict.skipToContent}</a>
-      <Header dict={dict} lang={lang} path="bcm/" />
+      <Header dict={dict} lang={lang} path="bcm/" contactOnPage />
       <main id="main">
         <section className="cs-hero" aria-labelledby="cs-t">
           <div className="grid" aria-hidden="true" />
@@ -200,12 +201,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
           </div>
         </section>
       </main>
-      <footer className="foot">
-        <div className="wrap foot-in">
-          <span>© {new Date().getFullYear()} {person.name}</span>
-          <span>{t(person.location, lang)}</span>
-        </div>
-      </footer>
+      <Footer lang={lang} />
       <Cursor />
       <TocSpy />
     </>
