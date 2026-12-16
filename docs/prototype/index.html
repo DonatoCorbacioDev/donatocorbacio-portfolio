@@ -397,7 +397,6 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
       <button aria-pressed="true" data-s="login">Sign in</button>
       <button aria-pressed="false" data-s="upload">Upload a contract</button>
       <button aria-pressed="false" data-s="terms">Read the terms</button>
-      <button aria-pressed="false" data-s="ask">Ask the assistant</button>
     </div>
     <div class="trace-grid">
       <svg class="map" id="map" viewBox="0 0 760 450" role="img" aria-label="BCM architecture: browser, Caddy, web app, Spring Boot API, Redis, MySQL, file storage, ClamAV, Ollama and a Python service.">
@@ -411,8 +410,6 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
           <path id="e-api-clamav" d="M484 270 H540 V256 H576"/>
           <path id="e-api-ollama" d="M484 270 H540 V328 H576"/>
           <path id="e-api-ml" d="M484 270 H540 V400 H576"/>
-          <path id="e-ml-ollama" d="M640 376 V352"/>
-          <path id="e-ml-mysql" d="M704 400 H730 V112 H704"/>
         </g>
         <g class="nodes">
           <g id="n-browser" transform="translate(74 190)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Browser</text><text class="sub" y="14">you</text></g>
@@ -617,13 +614,7 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
         {at:'Ollama',hops:['api','ollama','api'],t:'A local model on the same server proposes renewal, notice period and dates, each with the sentence it comes from.'},
         {at:'API',hops:['api'],t:'Fixed rules read the same text. The sentence must be in the PDF, the value in the sentence, and model and rules must agree. If not, nothing is proposed.'},
         {at:'Back to you',hops:['api','caddy','browser'],t:'You see each proposal next to its sentence.'},
-        {at:'MySQL',hops:['browser','caddy','api','mysql'],t:'It is saved to the contract only when a person confirms it.'}],
-      ask:[
-        {at:'Browser to API',hops:['browser','caddy','api'],t:'You ask a question about your company’s contracts.'},
-        {at:'ML service',hops:['api','ml'],t:'The API passes it to the Python service, which is reachable only inside the server.'},
-        {at:'MySQL, read only',hops:['ml','mysql','ml'],t:'The service reads the data with a database account that cannot change anything.'},
-        {at:'Ollama',hops:['ml','ollama','ml'],t:'A local model writes the answer. It runs on the server through Ollama.'},
-        {at:'Back to you',hops:['ml','api','caddy','browser'],t:'The answer comes back to you.'}]
+        {at:'MySQL',hops:['browser','caddy','api','mysql'],t:'It is saved to the contract only when a person confirms it.'}]
     };
     const map=document.getElementById('map'),sig=document.getElementById('sig'),list=document.getElementById('steps'),replay=document.getElementById('replay');
     const btns=[...document.querySelectorAll('.scen button')];
