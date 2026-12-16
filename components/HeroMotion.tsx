@@ -5,7 +5,7 @@ import { useEffect } from "react";
 // Hero motion, all optional: the markup is complete without it.
 // - the grid lights up under the pointer
 // - the screenshots tilt flat as you scroll, and follow the pointer a little
-// - the three cards play out a contract being read, while they are on screen
+// - the three cards play out a contract being read, once, then stay still
 // Nothing moves when the system asks for reduced motion.
 export default function HeroMotion() {
   useEffect(() => {
@@ -70,23 +70,19 @@ export default function HeroMotion() {
       });
     }
 
-    // the three cards, in a loop, only while visible
+    // the three cards, once, while visible (under 5 seconds, then still: WCAG 2.2.2)
     let i = 0;
     let timer: ReturnType<typeof setTimeout> | undefined;
     const step = () => {
-      if (i < cards.length) {
-        cards[i].classList.add("on");
-        i++;
-        timer = setTimeout(step, i === cards.length ? 4200 : 1500);
-      } else {
-        cards.forEach((c) => c.classList.remove("on"));
-        i = 0;
-        timer = setTimeout(step, 900);
-      }
+      if (i >= cards.length) return;
+      cards[i].classList.add("on");
+      i++;
+      if (i < cards.length) timer = setTimeout(step, 1300);
+      else io.disconnect();
     };
     const io = new IntersectionObserver((es) => {
       clearTimeout(timer);
-      if (es[0].isIntersecting) timer = setTimeout(step, i ? 600 : 1700);
+      if (es[0].isIntersecting) timer = setTimeout(step, i ? 300 : 900);
     });
     io.observe(feed);
 

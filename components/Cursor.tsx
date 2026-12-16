@@ -15,7 +15,7 @@ export default function Cursor() {
     const ring = ringRef.current!;
     const dot = dotRef.current!;
     const root = document.documentElement;
-    let x = -100, y = -100, rx = x, ry = y, started = false, mode = "", raf = 0;
+    let x = -100, y = -100, rx = x, ry = y, started = false, mode = "", raf = 0, running = false;
     root.classList.add("cur-on");
 
     const setMode = (m: string) => {
@@ -43,6 +43,7 @@ export default function Cursor() {
       const light = !!el.closest('.frame,.card,[data-surface="light"]');
       root.style.setProperty("--cur", light ? "var(--accent-on-white)" : "var(--accent)");
       root.classList.remove("cur-out");
+      wake();
     };
     const onLeave = () => root.classList.add("cur-out");
     const onDown = () => {
@@ -66,13 +67,19 @@ export default function Cursor() {
         tf += ` rotate(${Math.atan2(dy, dx)}rad) scale(${1 + st},${1 - st})`;
       }
       ring.style.transform = tf;
+      // stop when the ring has caught up; the next pointer move restarts it
+      if (d < 0.1) running = false;
+      else raf = requestAnimationFrame(loop);
+    };
+    const wake = () => {
+      if (running) return;
+      running = true;
       raf = requestAnimationFrame(loop);
     };
     addEventListener("pointermove", onMove, { passive: true });
     document.addEventListener("pointerleave", onLeave);
     addEventListener("pointerdown", onDown);
     addEventListener("pointerup", onUp);
-    loop();
 
     // magnetic buttons
     const btns = [...document.querySelectorAll<HTMLElement>(".btn")];

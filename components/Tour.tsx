@@ -1,15 +1,24 @@
 "use client";
 
 import Image, { type StaticImageData } from "next/image";
-import { useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { BrowserChrome } from "@/components/BrowserChrome";
 
 type Tab = { id: string; title: string; text: string; alt: string; img: StaticImageData; fit?: boolean };
 
 // Tabs that follow the WAI-ARIA pattern: arrow keys move between them, only the
 // selected one is in the tab order, and one panel crossfades its screenshot.
-export default function Tour({ label, tabs, note }: { label: string; tabs: Tab[]; note: string }) {
+export default function Tour({ label, tabs, note, openLabel }: { label: string; tabs: Tab[]; note: string; openLabel: string }) {
   const [sel, setSel] = useState(0);
+  // The tabs are a column on wide screens and a scrolling row below 1100px.
+  const [row, setRow] = useState(false);
+  useEffect(() => {
+    const mq = matchMedia("(max-width: 1100px)");
+    const update = () => setRow(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const select = (i: number, focus = false) => {
@@ -32,7 +41,7 @@ export default function Tour({ label, tabs, note }: { label: string; tabs: Tab[]
 
   return (
     <div className="tour-grid">
-      <div className="tabs" role="tablist" aria-label={label} aria-orientation="vertical">
+      <div className="tabs" role="tablist" aria-label={label} aria-orientation={row ? "horizontal" : "vertical"}>
         {tabs.map((tab, i) => (
           <button
             key={tab.id}
@@ -67,7 +76,10 @@ export default function Tour({ label, tabs, note }: { label: string; tabs: Tab[]
             ))}
           </div>
         </figure>
-        <p className="tour-note">{note}</p>
+        <p className="tour-note">
+          {note}{" "}
+          <a href={tabs[sel].img.src} target="_blank" rel="noopener">{openLabel}</a>
+        </p>
       </div>
     </div>
   );

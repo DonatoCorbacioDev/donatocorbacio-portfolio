@@ -68,6 +68,10 @@ export default function Hero({ lang }: { lang: Locale }) {
           ))}
         </ol>
       </div>
+      {/* Without JavaScript the cards would stay hidden: show them as they are. */}
+      <noscript>
+        <style>{".feed .card{opacity:1;transform:none}"}</style>
+      </noscript>
       <HeroMotion />
     </section>
   );

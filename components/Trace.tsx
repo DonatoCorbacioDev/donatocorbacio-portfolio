@@ -48,6 +48,9 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
   const sectionStarted = useRef(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const startRef = useRef(() => {});
+  // The first run, started by scrolling, shows the finished path without motion
+  // (WCAG 2.2.2). Motion plays only when someone picks an action.
+  const animate = useRef(false);
 
   const scenario = scenarios[cur];
   const used = new Set(scenario.steps.flatMap((s) => s.hops));
@@ -90,7 +93,7 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
       setSteps(list.map(() => "done"));
       setFinished(true);
     };
-    if (reduce) {
+    if (reduce || !animate.current) {
       showAll();
       return;
     }
@@ -156,8 +159,9 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
   }, [cur, runId, scenarios]);
 
   // Every run starts from a clean state; the effect above then plays it.
-  const start = (i: number) => {
+  const start = (i: number, motion = true) => {
     sectionStarted.current = true;
+    animate.current = motion;
     sigRef.current?.classList.remove("on");
     setFinished(false);
     setSteps([]);
@@ -167,7 +171,7 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
   };
 
   useEffect(() => {
-    startRef.current = () => start(cur);
+    startRef.current = () => start(cur, false);
   });
 
   return (
