@@ -141,6 +141,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <div className="srv-head">
               <h2 id="srv-t">{t(services.title, lang)}</h2>
               <p>{t(services.intro, lang)}</p>
+              <p>{t(services.partners, lang)}</p>
               <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
               <a className="btn b1" href={site.linkedin}>{t(services.cta, lang)}</a>
             </div>

@@ -226,6 +226,10 @@ export const services = {
     "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that does it for them. First I learn how you work, then I build only what you need.",
     "Se nella tua azienda qualcuno ricopia dati a mano, segue le scadenze su un foglio Excel o cerca informazioni dentro i PDF, posso costruire uno strumento che lo fa al posto suo. Prima capisco come lavorate, poi costruisco solo quello che serve.",
   ),
+  partners: L(
+    "I also work with web agencies and software houses, as extra hands on backend, integrations and AI.",
+    "Lavoro anche con agenzie web e software house, come supporto su backend, integrazioni e AI.",
+  ),
   proofLabel: L("In BCM", "In BCM"),
   items: [
     {
