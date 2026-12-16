@@ -176,7 +176,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <footer className="foot">
         <div className="wrap foot-in">
           <span>© {new Date().getFullYear()} {person.name}</span>
-          <span>{person.location}</span>
+          <span>{t(person.location, lang)}</span>
         </div>
       </footer>
       <Cursor />

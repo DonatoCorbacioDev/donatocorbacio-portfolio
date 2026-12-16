@@ -8,12 +8,12 @@ const L = (en: string, it: string): Localized => ({ en, it });
 
 export const hero = {
   status: L("Open to developer roles and projects, on-site, hybrid or remote", "Disponibile per ruoli da sviluppatore e progetti, in sede, ibrido o da remoto"),
-  lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI che una persona verifica.")],
+  lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
   lede: L(
-    "I'm Donato Corbacio, software developer. I build backends in Java and Spring Boot, with security and tests, and I use Python to measure machine learning and local language models before they reach real users.",
-    "Sono Donato Corbacio, sviluppatore software. Costruisco backend in Java e Spring Boot, con sicurezza e test, e uso Python per misurare machine learning e modelli linguistici locali prima che arrivino agli utenti.",
+    "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
+    "Sono Donato Corbacio, sviluppatore software. Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
   ),
-  ledeStrong: L("BCM, my contract manager, is online and shows how.", "BCM, il mio gestionale dei contratti, è online e mostra come."),
+  ledeStrong: L("BCM, my contract manager, is live: try the demo.", "BCM, il mio gestionale dei contratti, è online: puoi provarlo nella demo."),
   primary: L("See how BCM works", "Scopri come funziona BCM"),
   demo: L("Open the live demo", "Apri la demo"),
   stageLabel: L("Screens from BCM", "Schermate di BCM"),

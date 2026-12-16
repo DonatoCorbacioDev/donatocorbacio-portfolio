@@ -43,7 +43,7 @@ export const person = {
     en: "Software Developer | Java, Python & Applied AI",
     it: "Software Developer | Java, Python & Applied AI",
   } satisfies Localized,
-  location: "Monopoli (Bari), Italy",
+  location: { en: "Monopoli (Bari), Italy", it: "Monopoli (Bari), Italia" },
   availability: {
     en: "Open to software development roles and professional collaborations.",
     it: "Disponibile per ruoli nello sviluppo software e collaborazioni professionali.",
