@@ -339,3 +339,66 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .more-card em{font-style:normal;font-size:15px;font-weight:500;color:var(--accent-on-white)}
 @media (max-width:860px){.more-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.more-card{transition:none}.more-card:hover{transform:none}}
+
+/* case study */
+.cs-hero{position:relative;background:var(--hero);color:var(--hero-ink);padding:140px 0 72px;overflow:hidden}
+.cs-hero .grid{-webkit-mask-image:linear-gradient(to bottom,#000 40%,transparent);mask-image:linear-gradient(to bottom,#000 40%,transparent)}
+.cs-hero-in{position:relative}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--hero-ink-2);text-decoration:none;margin-bottom:40px}
+.back svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+.back:hover{color:var(--hero-ink)}
+.back:hover svg{transform:translateX(-3px)}
+.kicker{margin:0 0 14px;font-size:16px;font-weight:500;color:var(--accent)}
+.cs-hero h1{font-size:clamp(34px,4.2vw,56px);max-width:20ch;text-wrap:balance}
+.cs-hero .lede{max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:56px 0 0;border-top:1px solid var(--b2-line)}
+.facts div{padding:20px 24px 0 0}
+.facts div+div{padding-left:24px;border-left:1px solid var(--b2-line)}
+.facts dt{font-size:14px;color:var(--hero-ink-2);margin-bottom:6px}
+.facts dd{margin:0;font-size:16px;line-height:1.45}
+.cs-body{display:grid;grid-template-columns:220px minmax(0,760px);gap:72px;padding-top:88px;padding-bottom:112px}
+.toc{position:sticky;top:100px;align-self:start;font-size:15px}
+.toc p{margin:0 0 12px;font-weight:600}
+.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line-2)}
+.toc a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--ink-2);text-decoration:none;transition:color .2s,border-color .2s}
+.toc a:hover{color:var(--ink)}
+.toc a.on{color:var(--accent-on-white);border-left-color:var(--accent-on-white);font-weight:500}
+.cs-sec{scroll-margin-top:96px}
+.cs-sec+.cs-sec{margin-top:96px}
+.cs-sec h2{font-size:clamp(28px,3vw,38px);margin-bottom:20px}
+.cs-sec h3{margin:40px 0 12px;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.cs-sec p{margin:0 0 16px;color:var(--ink-2);max-width:68ch}
+.cs-sec a{color:var(--accent-on-white);text-underline-offset:3px}
+.note{font-size:15px;color:var(--ink-3)!important}
+.callout{margin-top:24px!important;padding:18px 22px;border-radius:14px;background:color-mix(in srgb,var(--accent-on-white) 7%,#fff);border-left:3px solid var(--accent-on-white);color:var(--ink)!important}
+.risks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.risks li{padding:22px 24px;border:1px solid var(--line);border-radius:16px;color:var(--ink-2)}
+.risks b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:6px}
+.kv{margin:24px 0}
+.kv div{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-top:1px solid var(--line)}
+.kv div:last-child{border-bottom:1px solid var(--line)}
+.kv dt{font-weight:600}
+.kv dd{margin:0;color:var(--ink-2)}
+.cs-shot{position:relative;margin:28px 0}
+.cs-shot-ai{background:#F4F6FA;padding:20px}
+.cs-shot-ai img{border-radius:8px}
+.cs-steps{margin:0;padding:0;list-style:none;counter-reset:c;display:grid;gap:10px}
+.cs-steps li{position:relative;padding:4px 0 4px 44px;color:var(--ink-2);counter-increment:c}
+.cs-steps li::before{content:counter(c);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:600;color:var(--accent-on-white);background:color-mix(in srgb,var(--accent-on-white) 10%,#fff)}
+.dash{margin:0 0 16px;padding-left:20px;color:var(--ink-2)}
+.dash li{margin-bottom:8px;padding-left:4px}
+.dash li::marker{color:var(--accent-on-white)}
+@media (max-width:1100px){
+  .cs-body{grid-template-columns:1fr;gap:32px}
+  .toc{position:static}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){padding-left:0;border-left:0}
+}
+@media (max-width:640px){
+  .cs-hero{padding:104px 0 56px}
+  .facts{grid-template-columns:1fr}
+  .facts div,.facts div+div{padding:16px 0 0;border-left:0}
+  .kv div{grid-template-columns:1fr;gap:4px}
+  .cs-sec+.cs-sec{margin-top:72px}
+  .cs-body{padding-top:56px;padding-bottom:80px}
+}

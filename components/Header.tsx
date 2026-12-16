@@ -5,11 +5,12 @@ import type { Dictionary } from "@/content/dictionaries";
 import type { Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
 
-type Props = { dict: Dictionary; lang: Locale };
+// `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
+type Props = { dict: Dictionary; lang: Locale; path?: string };
 
 // Fixed header. It reads the section underneath it: over a light section it
 // turns white, over the blue ones it stays blue with a blur.
-export default function Header({ dict, lang }: Props) {
+export default function Header({ dict, lang, path = "" }: Props) {
   const ref = useRef<HTMLElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
@@ -19,10 +20,8 @@ export default function Header({ dict, lang }: Props) {
     const top = ref.current!;
     let ticking = false;
     const update = () => {
-      const under = document
-        .elementsFromPoint(innerWidth / 2, 70)
-        .find((el) => el.matches("section, footer"));
-      const light = !!under?.matches('[data-surface="light"]');
+      const under = document.elementFromPoint(innerWidth / 2, 70);
+      const light = !!under?.closest('[data-surface="light"]');
       top.classList.toggle("solid", light);
       top.classList.toggle("over", !light && scrollY > 8);
       ticking = false;
@@ -55,13 +54,13 @@ export default function Header({ dict, lang }: Props) {
   }, [open]);
 
   const items = [
-    { href: "#work", label: dict.nav.work },
-    { href: "#how", label: dict.nav.how },
-    { href: "#about", label: dict.nav.about },
-    { href: "#contact", label: dict.nav.contact },
+    { href: `/${lang}/#work`, label: dict.nav.work },
+    { href: `/${lang}/#how`, label: dict.nav.how },
+    { href: `/${lang}/#about`, label: dict.nav.about },
+    { href: path ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (
-    <a href={`/${other}/`} hrefLang={other} lang={other} aria-label={dict.languageSwitch.ariaLabel}>
+    <a href={`/${other}/${path}`} hrefLang={other} lang={other} aria-label={dict.languageSwitch.ariaLabel}>
       {dict.languageSwitch.label}
     </a>
   );

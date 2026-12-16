@@ -79,8 +79,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </div>
             <Tour label={t(tour.tabsLabel, lang)} tabs={tourTabs} note={t(tour.note, lang)} />
             <div className="row-links">
-              {site.caseStudy && <a className="btn b-ink" href={site.caseStudy}>{t(tour.caseStudy, lang)}</a>}
-              <a className={`btn ${site.caseStudy ? "b-line" : "b-ink"}`} href={site.liveDemo}>{t(tour.demo, lang)}</a>
+              <a className="btn b-ink" href={`/${lang}/bcm/`}>{t(tour.caseStudy, lang)}</a>
+              <a className="btn b-line" href={site.liveDemo}>{t(tour.demo, lang)}</a>
             </div>
             <div className="more">
               <h3>{t(tour.more.title, lang)}</h3>
