@@ -1,60 +1,182 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Tour from "@/components/Tour";
+import Trace from "@/components/Trace";
+import Cursor from "@/components/Cursor";
 import { getDictionary } from "@/content/dictionaries";
-import { education, experiences, links, person } from "@/content/profile";
-import { hasLocale, t } from "@/lib/i18n";
+import { about, contact, pillars, tour, trace, type NodeId } from "@/content/home";
+import { education, experiences, person, site, type Period } from "@/content/profile";
+import { hasLocale, t, type Locale } from "@/lib/i18n";
+import imgHome from "@/assets/img/bcm-home.webp";
+import imgContracts from "@/assets/img/bcm-contracts.webp";
+import imgInvoices from "@/assets/img/bcm-invoices-iban.webp";
+import imgAi from "@/assets/img/bcm-ai-panel.webp";
 
-// Temporary, unstyled homepage: it checks that both languages render from the
-// same content. Layout and visual design come after the design is approved.
+const tourImages = { home: { img: imgHome }, contracts: { img: imgContracts }, invoices: { img: imgInvoices, fit: true }, ai: { img: imgAi, fit: true } };
+
+const year = (ym: string) => ym.slice(0, 4);
+const span = (p: Period, now: string) => {
+  const a = year(p.start);
+  const b = p.end ? year(p.end) : now;
+  return a === b ? a : `${a} – ${b}`;
+};
+
+const PillarIcon = ({ kind }: { kind: "server" | "nodes" }) =>
+  kind === "server" ? (
+    <svg className="pil-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5" /><rect x="3" y="14" width="18" height="6" rx="1.5" /><path d="M7 7h.01M7 17h.01" /></svg>
+  ) : (
+    <svg className="pil-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="6" cy="6" r="2" /><circle cx="18" cy="6" r="2" /><circle cx="12" cy="18" r="2" /><path d="M7.5 7.3 10.8 16M16.5 7.3 13.2 16M8 6h8" /></svg>
+  );
+
+// Timeline: BCM, then verified work and study from profile.ts, newest first by
+// end date. The diploma and unverified entries are left out of the homepage.
+function timeline(lang: Locale) {
+  const now = t(about.now, lang);
+  const work = experiences.filter((e) => e.verified).map((e) => ({
+    id: e.id, period: e.period, title: t(e.role, lang), kind: `${t(about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
+  }));
+  const study = education.filter((e) => e.verified && e.id !== "diploma" && e.period).map((e) => ({
+    id: e.id, period: e.period as Period, title: t(e.title, lang), kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
+  }));
+  const rows = [...work, ...study].sort((a, b) => (b.period.end ?? "9999").localeCompare(a.period.end ?? "9999"));
+  return [
+    { id: "bcm", when: "2025 – 2026", title: t(about.bcm.title, lang), kind: t(about.kinds.project, lang), text: t(about.bcm.text, lang), past: false },
+    ...rows.map((r) => ({ id: r.id, when: span(r.period, now), title: r.title, kind: r.kind, text: "", past: r.past })),
+  ];
+}
+
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
-
   const dict = getDictionary(lang);
-  const otherLang = lang === "en" ? "it" : "en";
+
+  const tourTabs = tour.tabs.map((tab) => ({
+    id: tab.id, title: t(tab.title, lang), text: t(tab.text, lang), alt: t(tab.alt, lang), ...tourImages[tab.id as keyof typeof tourImages],
+  }));
+  const scenarios = trace.scenarios.map((s) => ({
+    id: s.id, label: t(s.label, lang), steps: s.steps.map((st) => ({ at: t(st.at, lang), hops: st.hops, text: t(st.text, lang) })),
+  }));
+  const nodes = Object.fromEntries(
+    Object.entries(trace.nodes).map(([k, [a, b]]) => [k, [t(a, lang), t(b, lang)]]),
+  ) as Record<NodeId, [string, string]>;
 
   return (
     <>
-      <header>
-        <Link href={`/${otherLang}/`} hrefLang={otherLang} lang={otherLang} aria-label={dict.languageSwitch.ariaLabel}>
-          {dict.languageSwitch.label}
-        </Link>
-      </header>
-      <main>
-        <h1>{person.name}</h1>
-        <p>{t(person.headline, lang)}</p>
-        <p>{t(person.availability, lang)}</p>
+      <a className="skip" href="#main">{dict.skipToContent}</a>
+      <Header dict={dict} lang={lang} />
+      <main id="main">
+        <Hero lang={lang} />
 
-        <h2>{dict.sections.experience}</h2>
-        <ul>
-          {experiences
-            .filter((item) => item.verified)
-            .map((item) => (
-              <li key={item.id}>
-                {t(item.role, lang)}, {item.organization}
-              </li>
-            ))}
-        </ul>
+        <section className="sec tour" id="work" data-surface="light" aria-labelledby="work-t">
+          <div className="wrap">
+            <div className="sec-head">
+              <h2 id="work-t">{t(tour.title, lang)}</h2>
+              <p>{t(tour.intro, lang)}</p>
+            </div>
+            <Tour label={t(tour.tabsLabel, lang)} tabs={tourTabs} note={t(tour.note, lang)} />
+            <div className="row-links">
+              {site.caseStudy && <a className="btn b-ink" href={site.caseStudy}>{t(tour.caseStudy, lang)}</a>}
+              <a className={`btn ${site.caseStudy ? "b-line" : "b-ink"}`} href={site.liveDemo}>{t(tour.demo, lang)}</a>
+            </div>
+            <div className="more">
+              <h3>{t(tour.more.title, lang)}</h3>
+              <div className="more-grid">
+                {tour.more.items.map((item) => (
+                  <a className="more-card" key={item.href} href={item.href}>
+                    <b>{item.name}</b>
+                    <span>{t(item.text, lang)}</span>
+                    <small>{item.tech}</small>
+                    <em>{t(tour.more.open, lang)}</em>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
 
-        <h2>{dict.sections.education}</h2>
-        <ul>
-          {education
-            .filter((item) => item.verified)
-            .map((item) => (
-              <li key={item.id}>
-                {t(item.title, lang)}, {item.institution}
-              </li>
-            ))}
-        </ul>
+        <section className="sec trace" id="how" aria-labelledby="how-t">
+          <div className="grid" aria-hidden="true" />
+          <div className="wrap">
+            <div className="sec-head">
+              <h2 id="how-t">{t(trace.title, lang)}</h2>
+              <p>{t(trace.intro, lang)}</p>
+            </div>
+            <Trace scenarios={scenarios} nodes={nodes} actionsLabel={t(trace.actionsLabel, lang)} mapLabel={t(trace.mapLabel, lang)} replayLabel={t(trace.replay, lang)} />
+          </div>
+        </section>
 
-        <ul>
-          {links.map((link) => (
-            <li key={link.href}>
-              <a href={link.href}>{link.label}</a>
-            </li>
-          ))}
-        </ul>
+        <section className="sec pillars" data-surface="light" aria-labelledby="pil-t">
+          <div className="wrap">
+            <div className="sec-head">
+              <h2 id="pil-t">{t(pillars.title, lang)}</h2>
+              <p>{t(pillars.intro, lang)}</p>
+            </div>
+            <div className="pil-grid">
+              {pillars.items.map((p) => (
+                <article className="pil" key={p.icon}>
+                  <PillarIcon kind={p.icon} />
+                  <h3>{t(p.title, lang)}</h3>
+                  <p>{t(p.text, lang)}</p>
+                  <h4>{t(pillars.evidenceTitle, lang)}</h4>
+                  <ul className="ev">
+                    {p.evidence.map((e, i) => (
+                      <li key={i}><b>{t(e.name, lang)}</b>{t(e.text, lang)}</li>
+                    ))}
+                  </ul>
+                  <p className="tech">{t(p.tech, lang)}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="sec about" id="about" data-surface="light" aria-labelledby="about-t">
+          <div className="wrap about-grid">
+            <div className="about-text">
+              {site.photo && (
+                // Plain <img>: the photo lives in public/ and is not part of the repo.
+                // eslint-disable-next-line @next/next/no-img-element
+                <img className="photo" src={site.photo} alt={t(about.photoAlt, lang)} width={112} height={112} loading="lazy" />
+              )}
+              <h2 id="about-t">{t(about.title, lang)}</h2>
+              {about.paragraphs.map((p, i) => <p key={i}>{t(p, lang)}</p>)}
+            </div>
+            <ol className="tl" aria-label={t(about.timelineLabel, lang)}>
+              {timeline(lang).map((r) => (
+                <li key={r.id} className={r.past ? "past" : undefined}>
+                  <span className="when">{r.when}</span>
+                  <div>
+                    <b>{r.title}</b>
+                    <span className="kind">{r.kind}</span>
+                    {r.text && <p>{r.text}</p>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className="sec contact" id="contact" aria-labelledby="contact-t">
+          <div className="grid" aria-hidden="true" />
+          <div className="wrap contact-in">
+            <h2 id="contact-t">{t(contact.title, lang)}</h2>
+            <p>{t(contact.text, lang)}</p>
+            <div className="actions">
+              <a className="btn b1" href={site.linkedin}>{t(contact.linkedin, lang)}</a>
+              <a className="btn b2" href={site.github}>{t(contact.github, lang)}</a>
+              {site.cv && <a className="btn b2" href={site.cv}>{t(contact.cv, lang)}</a>}
+            </div>
+          </div>
+        </section>
       </main>
+      <footer className="foot">
+        <div className="wrap foot-in">
+          <span>© {new Date().getFullYear()} {person.name}</span>
+          <span>{person.location}</span>
+        </div>
+      </footer>
+      <Cursor />
     </>
   );
 }

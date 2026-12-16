@@ -51,6 +51,17 @@ export const person = {
   // Email is intentionally absent until dc@donatocorbacio.dev is confirmed working.
 } as const;
 
+// Pages and files that do not exist yet stay null and are not linked.
+export const site = {
+  liveDemo: "https://bcm.donatocorbacio.dev",
+  linkedin: "https://www.linkedin.com/in/donato-corbacio",
+  github: "https://github.com/DonatoCorbacioDev",
+  caseStudy: null as string | null,
+  cv: null as string | null, // the CV is never committed; how it is served is still open
+  // The photo is kept out of the repo (.gitignore) until Donato decides.
+  photo: "/img/donato.webp" as string | null,
+};
+
 export const links: Link[] = [
   { label: "GitHub", href: "https://github.com/DonatoCorbacioDev" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/donato-corbacio" },

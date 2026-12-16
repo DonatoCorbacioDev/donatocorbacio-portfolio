@@ -47,3 +47,6 @@ next-env.d.ts
 
 # browser test artifacts
 /.playwright-mcp/
+
+# personal photo: kept out of the public repo until decided
+/public/img/donato.webp

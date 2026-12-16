@@ -1,11 +1,14 @@
 import type { Locale } from "@/lib/i18n";
 
-// Interface labels (navigation, buttons, headings). Profile facts live in profile.ts.
+// Interface labels (navigation, buttons). Profile facts live in profile.ts,
+// homepage copy in home.ts.
 const en = {
   skipToContent: "Skip to content",
+  mainNav: "Main",
+  menu: "Menu",
   nav: {
-    projects: "Projects",
-    experience: "Experience",
+    work: "Work",
+    how: "How it works",
     about: "About",
     contact: "Contact",
   },
@@ -13,11 +16,7 @@ const en = {
     label: "Italiano",
     ariaLabel: "Read this page in Italian",
   },
-  sections: {
-    experience: "Experience",
-    education: "Education",
-  },
-  present: "Present",
+  cv: "Download CV",
 };
 
 // `Dictionary` is the shape of the English object: the Italian one must match it exactly.
@@ -25,9 +24,11 @@ export type Dictionary = typeof en;
 
 const it: Dictionary = {
   skipToContent: "Vai al contenuto",
+  mainNav: "Principale",
+  menu: "Menu",
   nav: {
-    projects: "Progetti",
-    experience: "Esperienza",
+    work: "Progetti",
+    how: "Come funziona",
     about: "Chi sono",
     contact: "Contatti",
   },
@@ -35,11 +36,7 @@ const it: Dictionary = {
     label: "English",
     ariaLabel: "Leggi questa pagina in inglese",
   },
-  sections: {
-    experience: "Esperienza",
-    education: "Formazione",
-  },
-  present: "In corso",
+  cv: "Scarica il CV",
 };
 
 const dictionaries: Record<Locale, Dictionary> = { en, it };

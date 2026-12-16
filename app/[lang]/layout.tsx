@@ -1,8 +1,18 @@
 import type { Metadata } from "next";
+import { IBM_Plex_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { person } from "@/content/profile";
 import { hasLocale, locales, t } from "@/lib/i18n";
 import "../globals.css";
+
+// Downloaded at build time and served from this site: visitors never contact Google.
+const plex = IBM_Plex_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-plex",
+  display: "swap",
+});
 
 // Build one version of every page per language: /en/ and /it/.
 export function generateStaticParams() {
@@ -31,7 +41,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   if (!hasLocale(lang)) notFound();
 
   return (
-    <html lang={lang}>
+    <html lang={lang} className={plex.variable}>
       <body>{children}</body>
     </html>
   );
