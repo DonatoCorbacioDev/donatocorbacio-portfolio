@@ -11,8 +11,8 @@ export const updated = "2026-12-16";
 export const privacy = {
   metaTitle: L("Privacy notice", "Informativa sulla privacy"),
   metaDescription: L(
-    "How donatocorbacio.dev handles personal data: no cookies, no analytics, only the technical logs of the hosting provider.",
-    "Come donatocorbacio.dev tratta i dati personali: nessun cookie, nessuna statistica, solo i log tecnici del fornitore di hosting.",
+    "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the technical logs of the hosting provider.",
+    "Come donatocorbacio.dev tratta i dati personali: nessun cookie, nessuno strumento di tracciamento o di statistica, solo i log tecnici del fornitore di hosting.",
   ),
   back: L("Back to the home page", "Torna alla home"),
   title: L("Privacy notice", "Informativa sulla privacy"),
@@ -49,8 +49,8 @@ export const privacy = {
           "Il sito è ospitato da Cloudflare, Inc. Per consegnare le pagine e proteggere il sito dagli attacchi, Cloudflare tratta i dati tecnici che ogni browser invia: indirizzo IP, tipo di browser, pagina richiesta, data e ora.",
         ),
         L(
-          "The legal basis is the legitimate interest in keeping the site online and secure (art. 6(1)(f) GDPR). I only see aggregated statistics, not individual visitors. Cloudflare keeps these data only as long as it needs them to deliver the site and keep it secure, according to its own policy; I don't download or store them. Cloudflare may process data in the United States: it is certified under the EU-US Data Privacy Framework and also uses the European Commission's standard contractual clauses, as described in its privacy policy.",
-          "La base giuridica è il legittimo interesse a mantenere il sito online e sicuro (art. 6, par. 1, lett. f del GDPR). Io vedo solo statistiche aggregate, non i singoli visitatori. Cloudflare conserva questi dati solo per il tempo necessario a consegnare il sito e a mantenerlo sicuro, secondo la sua informativa; io non li scarico né li conservo. Cloudflare può trattare i dati negli Stati Uniti: aderisce all'EU-US Data Privacy Framework e usa anche le clausole contrattuali standard della Commissione europea, come descritto nella sua informativa.",
+          "The legal basis is the legitimate interest in keeping the site online and secure (art. 6(1)(f) GDPR). These logs are kept by Cloudflare, not by me. In the Cloudflare dashboard I mostly see totals, such as the number of requests per day; details of a single request, including its IP address, appear only for requests blocked as possible attacks, and I use them only for security. Cloudflare keeps the logs only as long as it needs them to deliver the site and protect it from attacks, as set out in its privacy policy; I don't download, store or combine them with other data. Cloudflare may process data in the United States: it is certified under the EU-US Data Privacy Framework and also uses the European Commission's standard contractual clauses, as described in its privacy policy.",
+          "La base giuridica è il legittimo interesse a mantenere il sito online e sicuro (art. 6, par. 1, lett. f del GDPR). Questi log li conserva Cloudflare, non io. Nella dashboard di Cloudflare vedo soprattutto dei totali, come il numero di richieste al giorno; i dettagli di una singola richiesta, compreso l'indirizzo IP, compaiono solo per le richieste bloccate come possibili attacchi, e li uso solo per la sicurezza. Cloudflare tiene i log solo per il tempo necessario a consegnare il sito e a proteggerlo dagli attacchi, come indicato nella sua informativa; io non li scarico, non li conservo e non li unisco ad altri dati. Cloudflare può trattare i dati negli Stati Uniti: aderisce all'EU-US Data Privacy Framework e usa anche le clausole contrattuali standard della Commissione europea, come descritto nella sua informativa.",
         ),
       ],
       cloudflare: true,
