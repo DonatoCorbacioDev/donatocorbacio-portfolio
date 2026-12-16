@@ -71,7 +71,7 @@ export const experiences: Experience[] = [
   {
     id: "links",
     organization: "Links Management & Technology",
-    // Title as in the CV (2026-12). LinkedIn still says "Backend & Machine Learning Intern".
+    // Title confirmed by Donato (2026-12-16); LinkedIn to be aligned.
     role: { en: "Machine Learning Intern", it: "Tirocinante Machine Learning" },
     location: "Bari",
     period: { start: "2026-02", end: "2026-05" },
@@ -170,7 +170,8 @@ export const education: Education[] = [
       en: "ReadyForIT programme: AI & Business Automation",
       it: "Percorso ReadyForIT: AI & Business Automation",
     },
-    // [OPEN] end date: CVs say 2026-02, LinkedIn says 2025-12.
+    // Lessons ended 2025-12, certificate issued 2026-02 (confirmed 2026-12-16).
+    // Kept off the site timeline on purpose.
     period: { start: "2025-09", end: "2026-02" },
     verified: false,
   },
