@@ -80,8 +80,9 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
       <a className="skip" href="#main">{dict.skipToContent}</a>
       <Header dict={dict} lang={lang} path="bcm/" contactOnPage />
       <main id="main">
-        <section className="cs-hero" aria-labelledby="cs-t">
+        <section className="cs-hero" data-glow aria-labelledby="cs-t">
           <div className="grid" aria-hidden="true" />
+          <div className="grid-hot" aria-hidden="true" />
           <div className="wrap cs-hero-in">
             <a className="back" href={`/${lang}/#work`}>
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" /></svg>
@@ -197,8 +198,9 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
           </div>
         </div>
 
-        <section className="sec contact" id="contact" aria-labelledby="contact-t">
+        <section className="sec contact" data-glow id="contact" aria-labelledby="contact-t">
           <div className="grid" aria-hidden="true" />
+          <div className="grid-hot" aria-hidden="true" />
           <div className="wrap contact-in">
             <h2 id="contact-t">{t(outro.title, lang)}</h2>
             <p>{t(outro.text, lang)}</p>

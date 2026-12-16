@@ -44,8 +44,9 @@ export default async function Privacy({ params }: PageProps<"/[lang]/privacy">) 
       <a className="skip" href="#main">{dict.skipToContent}</a>
       <Header dict={dict} lang={lang} path="privacy/" />
       <main id="main">
-        <section className="cs-hero" aria-labelledby="pv-t">
+        <section className="cs-hero" data-glow aria-labelledby="pv-t">
           <div className="grid" aria-hidden="true" />
+          <div className="grid-hot" aria-hidden="true" />
           <div className="wrap cs-hero-in">
             <a className="back" href={`/${lang}/`}>
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" /></svg>

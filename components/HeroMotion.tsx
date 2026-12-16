@@ -3,7 +3,6 @@
 import { useEffect } from "react";
 
 // Hero motion, all optional: the markup is complete without it.
-// - the grid lights up under the pointer
 // - the screenshots tilt flat as you scroll, and follow the pointer a little
 // - the three cards play out a contract being read, once, then stay still
 // Nothing moves when the system asks for reduced motion.
@@ -49,14 +48,6 @@ export default function HeroMotion() {
     }, { passive: true });
     on(window, "resize", onScroll);
     onScroll();
-
-    // grid glow under the pointer
-    on(hero, "pointermove", (e) => {
-      const r = hero.getBoundingClientRect();
-      hero.style.setProperty("--mx", e.clientX - r.left + "px");
-      hero.style.setProperty("--my", e.clientY - r.top + "px");
-    });
-    on(hero, "pointerleave", () => hero.style.setProperty("--mx", "-999px"));
 
     // pointer parallax, mouse and pen only
     if (matchMedia("(hover: hover) and (pointer: fine)").matches) {

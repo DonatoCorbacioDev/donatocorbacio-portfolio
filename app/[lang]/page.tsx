@@ -99,8 +99,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="sec trace" id="how" aria-labelledby="how-t">
+        <section className="sec trace" data-glow id="how" aria-labelledby="how-t">
           <div className="grid" aria-hidden="true" />
+          <div className="grid-hot" aria-hidden="true" />
           <div className="wrap">
             <div className="sec-head">
               <h2 id="how-t">{t(trace.title, lang)}</h2>
@@ -135,8 +136,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="sec services" id="services" aria-labelledby="srv-t">
+        <section className="sec services" data-glow id="services" aria-labelledby="srv-t">
           <div className="grid" aria-hidden="true" />
+          <div className="grid-hot" aria-hidden="true" />
           <div className="wrap srv-grid">
             <div className="srv-head">
               <h2 id="srv-t">{t(services.title, lang)}</h2>
@@ -183,8 +185,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="sec contact" id="contact" aria-labelledby="contact-t">
+        <section className="sec contact" data-glow id="contact" aria-labelledby="contact-t">
           <div className="grid" aria-hidden="true" />
+          <div className="grid-hot" aria-hidden="true" />
           <div className="wrap contact-in">
             <h2 id="contact-t">{t(contact.title, lang)}</h2>
             <p>{t(contact.text, lang)}</p>

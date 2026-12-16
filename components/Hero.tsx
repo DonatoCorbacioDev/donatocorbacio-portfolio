@@ -16,7 +16,7 @@ const icons = [
 
 export default function Hero({ lang }: { lang: Locale }) {
   return (
-    <section className="hero" aria-labelledby="t">
+    <section className="hero" data-glow aria-labelledby="t">
       <div className="grid" aria-hidden="true" />
       <div className="grid-hot" aria-hidden="true" />
       <div className="wrap hero-text">

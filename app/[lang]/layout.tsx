@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { person } from "@/content/profile";
 import { description, ogImage, siteUrl } from "@/content/seo";
 import { hasLocale, locales, t } from "@/lib/i18n";
+import GridGlow from "@/components/GridGlow";
 import "../globals.css";
 
 // Downloaded at build time and served from this site: visitors never contact Google.
@@ -68,7 +69,10 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
 
   return (
     <html lang={lang} className={plex.variable}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <GridGlow />
+      </body>
     </html>
   );
 }
