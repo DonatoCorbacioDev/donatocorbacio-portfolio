@@ -312,8 +312,8 @@ export const about = {
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "My full background is on LinkedIn, which is also the quickest way to reach me. If you're hiring a developer, on-site, hybrid or remote, or your company needs software or an automation, send me a message there and we'll set up a call.",
-    "Il mio percorso completo è su LinkedIn, che è anche il modo più rapido per contattarmi. Se cerchi uno sviluppatore da assumere, in sede, ibrido o da remoto, o se alla tua azienda serve un software o un'automazione, scrivimi lì e fissiamo una chiamata.",
+    "Hiring a developer, looking for a partner on a project, or need software for your company? Message me on LinkedIn and we'll set up a call. My full background is there too.",
+    "Cerchi uno sviluppatore da assumere, un collaboratore per un progetto o un software per la tua azienda? Scrivimi su LinkedIn e fissiamo una chiamata. Lì trovi anche il mio percorso completo.",
   ),
   linkedin: L("Visit my LinkedIn", "Vai al mio LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),
