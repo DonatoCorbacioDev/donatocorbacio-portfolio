@@ -7,7 +7,7 @@ import type { Localized } from "@/content/profile";
 const L = (en: string, it: string): Localized => ({ en, it });
 
 export const hero = {
-  status: L("Open to developer roles and collaborations", "Disponibile per ruoli da sviluppatore e collaborazioni"),
+  status: L("Open to developer roles and projects, on-site, hybrid or remote", "Disponibile per ruoli da sviluppatore e progetti, in sede, ibrido o da remoto"),
   lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI che una persona verifica.")],
   lede: L(
     "I'm Donato Corbacio, software developer. I build backends in Java and Spring Boot, with security and tests, and I use Python to measure machine learning and local language models before they reach real users.",
@@ -242,8 +242,8 @@ export const about = {
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "My full background is on LinkedIn, which is also the quickest way to reach me. If you're looking for a developer, or your company needs software or an automation, send me a message there and we'll set up a call.",
-    "Il mio percorso completo è su LinkedIn, che è anche il modo più rapido per contattarmi. Se cerchi uno sviluppatore, o se alla tua azienda serve un software o un'automazione, scrivimi lì e fissiamo una chiamata.",
+    "My full background is on LinkedIn, which is also the quickest way to reach me. If you're hiring a developer, on-site, hybrid or remote, or your company needs software or an automation, send me a message there and we'll set up a call.",
+    "Il mio percorso completo è su LinkedIn, che è anche il modo più rapido per contattarmi. Se cerchi uno sviluppatore da assumere, in sede, ibrido o da remoto, o se alla tua azienda serve un software o un'automazione, scrivimi lì e fissiamo una chiamata.",
   ),
   linkedin: L("Visit my LinkedIn", "Vai al mio LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),
