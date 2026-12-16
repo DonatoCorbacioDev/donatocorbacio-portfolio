@@ -30,46 +30,46 @@ export const hero = {
   },
   feedLabel: L("What happens when a contract is uploaded", "Cosa succede quando si carica un contratto"),
   feed: [
-    { title: L("Contract uploaded", "Contratto caricato"), text: L("A consulting engagement PDF, scanned for malware before it is read.", "Il PDF di un incarico di consulenza, controllato dall'antivirus prima di essere letto.") },
-    { title: L("Local AI proposes the end date", "L'AI locale propone la scadenza"), quote: L("The engagement runs from 10 February 2026 to 10 February 2028.", "The engagement runs from 10 February 2026 to 10 February 2028.") },
-    { title: L("The administrator approves", "L'amministratore approva"), text: L("Nothing reaches the contract without their go-ahead.", "Nulla entra nel contratto senza il suo via libera.") },
+    { title: L("Contract uploaded", "Contratto caricato"), text: L("A consulting engagement in PDF, scanned for malware before anyone reads it", "Il PDF di un incarico di consulenza, che l'antivirus controlla prima della lettura") },
+    { title: L("Local AI proposes the end date", "L'AI locale propone la scadenza"), quote: L("The engagement runs from 10 February 2026 to 10 February 2028.", "L'incarico ha durata dal 10 febbraio 2026 al 10 febbraio 2028.") },
+    { title: L("The administrator approves", "L'amministratore approva"), text: L("Nothing reaches the contract without their go-ahead", "Nulla entra nel contratto senza il suo via libera") },
   ],
 };
 
 export const tour = {
   title: L("BCM remembers the deadlines for you", "BCM ricorda le scadenze al posto tuo"),
   intro: L(
-    "Contracts and supplier invoices for small companies, in one place. Every morning it shows what needs doing. I built it alone, from the database to the server.",
-    "Contratti e fatture dei fornitori di una piccola azienda, in un unico posto. Ogni mattina mostra cosa c'è da fare. L'ho costruito da solo, dal database al server.",
+    "It keeps a small company's contracts and supplier invoices in one place and shows, every morning, what needs doing. I built it on my own, from the database all the way to the server.",
+    "Raccoglie in un unico posto i contratti e le fatture dei fornitori di una piccola azienda e ogni mattina ti mostra cosa c'è da fare. L'ho costruito da solo, dal database fino al server.",
   ),
   tabsLabel: L("BCM screens", "Schermate di BCM"),
   tabs: [
     {
       id: "home",
       title: L("Home", "Home"),
-      text: L("Urgent items at the top, then every deadline in date order.", "In cima le urgenze, sotto tutte le scadenze in ordine di data."),
+      text: L("Urgent items at the top, with every deadline listed below in date order", "In cima le urgenze, e sotto tutte le scadenze in ordine di data"),
       alt: L("BCM home: today's tasks and a timeline of upcoming deadlines.", "Home di BCM: le attività di oggi e la linea delle prossime scadenze."),
     },
     {
       id: "contracts",
       title: L("Contracts", "Contratti"),
-      text: L("Search and filter them all, with the last day to cancel shown next to each one.", "Cerca e filtra tutti i contratti; accanto a ognuno, l'ultimo giorno utile per disdire."),
+      text: L("Search and filter them all, with the last day to cancel shown next to each one", "Cerca e filtra tutti i contratti, con accanto a ognuno l'ultimo giorno utile per disdire"),
       alt: L("Contracts list with status, owner and next deadline, including the last day to cancel.", "Elenco dei contratti con stato, responsabile e prossima scadenza, compreso l'ultimo giorno per disdire."),
     },
     {
       id: "invoices",
       title: L("Invoices and payments", "Fatture e pagamenti"),
-      text: L("Electronic invoices checked against the contract. A changed IBAN blocks the payment.", "Fatture elettroniche confrontate con il contratto. Un IBAN cambiato blocca il pagamento."),
+      text: L("Each electronic invoice is checked against its contract, and a changed IBAN stops the payment", "Ogni fattura elettronica viene confrontata con il suo contratto, e se l'IBAN cambia il pagamento si ferma"),
       alt: L("Invoices of a contract: the latest one carries a changed IBAN and waits for verification before it can be paid.", "Fatture di un contratto: l'ultima ha un IBAN cambiato e attende la verifica prima di poter essere pagata."),
     },
     {
       id: "ai",
       title: L("Reading a contract", "Lettura di un contratto"),
-      text: L("A local model suggests dates and renewal terms, quoting the clause behind each one, and waits for approval.", "Un modello locale suggerisce date e rinnovo, citando la clausola che li giustifica, e attende l'approvazione."),
+      text: L("A local model suggests dates and renewal terms, quoting the clause behind each one, then waits for approval", "Un modello locale suggerisce date e rinnovo citando la clausola che li giustifica, poi attende l'approvazione"),
       alt: L("Terms read from a contract PDF, each suggested value next to its source clause.", "Condizioni lette dal PDF di un contratto, ogni valore suggerito accanto alla clausola di origine."),
     },
   ],
-  note: L("Demo data from a fictional company. The demo resets every night.", "Dati di prova di un'azienda inventata. La demo si azzera ogni notte."),
+  note: L("The data belongs to a fictional company, and the demo resets every night.", "I dati sono di un'azienda inventata, e la demo si azzera ogni notte."),
   caseStudy: L("Read the case study", "Leggi il caso di studio"),
   demo: L("Open the live demo", "Apri la demo"),
   more: {
@@ -87,8 +87,8 @@ export const tour = {
       {
         name: "Business Contracts Manager",
         text: L(
-          "My bachelor's thesis and the first version of BCM: a Spring Boot API with an Angular front end.",
-          "La mia tesi di laurea e la prima versione di BCM: un'API Spring Boot con front end Angular.",
+          "My bachelor's thesis, and the first version of BCM: a Spring Boot API with an Angular front end.",
+          "La mia tesi di laurea, nonché la prima versione di BCM: un'API Spring Boot con front end Angular.",
         ),
         tech: "Java, Spring Boot, MySQL, Angular",
         href: "https://github.com/DonatoCorbacioDev/business-contracts-manager",
@@ -105,8 +105,8 @@ export type TraceStep = { at: Localized; hops: NodeId[]; text: Localized };
 export const trace = {
   title: L("Follow a request through BCM", "Segui una richiesta dentro BCM"),
   intro: L(
-    "Pick an action and watch where it goes. This is the real production setup, on a single cloud server.",
-    "Scegli un'azione e guarda dove va. È la configurazione reale di produzione, su un unico server cloud.",
+    "Pick an action and follow it through the real production setup, which runs on a single cloud server.",
+    "Scegli un'azione e seguila dentro la configurazione reale di produzione, che gira su un unico server cloud.",
   ),
   actionsLabel: L("Actions", "Azioni"),
   mapLabel: L(
@@ -130,11 +130,11 @@ export const trace = {
       id: "login",
       label: L("Sign in", "Accedi"),
       steps: [
-        { at: L("Browser to Caddy", "Dal browser a Caddy"), hops: ["browser", "caddy"], text: L("Your password travels over HTTPS. Caddy holds the certificate and passes the request on.", "La password viaggia in HTTPS. Caddy gestisce il certificato e inoltra la richiesta.") },
+        { at: L("Browser to Caddy", "Dal browser a Caddy"), hops: ["browser", "caddy"], text: L("Your password travels over HTTPS to Caddy, which holds the certificate and passes the request on.", "La password viaggia in HTTPS fino a Caddy, che gestisce il certificato e inoltra la richiesta.") },
         { at: L("Caddy to API", "Da Caddy all'API"), hops: ["caddy", "api"], text: L("The request reaches the Spring Boot API.", "La richiesta arriva all'API Spring Boot.") },
-        { at: L("Redis", "Redis"), hops: ["api", "redis", "api"], text: L("Redis counts the attempts. Sign-in and session renewal have separate limits, and the account locks after repeated failures.", "Redis conta i tentativi. Accesso e rinnovo della sessione hanno limiti separati, e l'account si blocca dopo troppi errori.") },
+        { at: L("Redis", "Redis"), hops: ["api", "redis", "api"], text: L("Redis counts the attempts, with separate limits for signing in and for renewing the session, and locks the account after too many failures.", "Redis conta i tentativi, con limiti separati per l'accesso e per il rinnovo della sessione, e dopo troppi errori blocca l'account.") },
         { at: L("MySQL", "MySQL"), hops: ["api", "mysql", "api"], text: L("The password is checked against its hash in the database.", "La password viene confrontata con il suo hash nel database.") },
-        { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("A short-lived access token comes back, with a refresh token in an HttpOnly cookie that changes at every renewal.", "Torna un token di accesso di breve durata, con un refresh token in un cookie HttpOnly che cambia a ogni rinnovo.") },
+        { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("You get a short-lived access token and a refresh token in an HttpOnly cookie, which changes at every renewal.", "Ricevi un token di accesso di breve durata e un refresh token in un cookie HttpOnly, che cambia a ogni rinnovo.") },
       ],
     },
     {
@@ -153,7 +153,7 @@ export const trace = {
       steps: [
         { at: L("Files", "File"), hops: ["api", "files", "api"], text: L("The API reads the text of the stored PDF, with OCR for scanned pages.", "L'API legge il testo del PDF salvato, con l'OCR per le pagine scansionate.") },
         { at: L("Ollama", "Ollama"), hops: ["api", "ollama", "api"], text: L("A model running on the same server suggests renewal, notice period and dates, quoting the clause for each.", "Un modello in esecuzione sullo stesso server suggerisce rinnovo, preavviso e date, citando la clausola di ciascuno.") },
-        { at: L("API", "API"), hops: ["api"], text: L("Fixed rules read the same text. The quote must exist in the PDF and contain the value, and rules and model must agree. Otherwise the field stays empty.", "Regole fisse leggono lo stesso testo. La citazione deve esistere nel PDF e contenere il valore, e regole e modello devono coincidere. Altrimenti il campo resta vuoto.") },
+        { at: L("API", "API"), hops: ["api"], text: L("Meanwhile fixed rules read the same text: the quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.", "Intanto delle regole fisse leggono lo stesso testo: la citazione deve esistere nel PDF e contenere il valore, e se regole e modello non coincidono il campo resta vuoto.") },
         { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("The suggestions appear on screen, each with its quote.", "I suggerimenti compaiono a schermo, ognuno con la sua citazione.") },
         { at: L("MySQL", "MySQL"), hops: ["browser", "caddy", "api", "mysql"], text: L("Saving happens only after someone confirms.", "Il salvataggio avviene solo dopo una conferma umana.") },
       ],
@@ -177,8 +177,8 @@ export const pillars = {
         {
           name: L("BCM", "BCM"),
           text: L(
-            "Spring Boot API with JWT, roles, rate limits and data isolation between companies, on MySQL with versioned migrations. The front end is mine too, in React and Next.js.",
-            "API Spring Boot con JWT, ruoli, limiti di richieste e isolamento dei dati tra aziende, su MySQL con migrazioni versionate. Anche il front end è mio, in React e Next.js.",
+            "A Spring Boot API with JWT, roles, rate limits and data kept separate between companies, on MySQL with versioned migrations. I also wrote the front end, in React and Next.js.",
+            "Un'API Spring Boot con JWT, ruoli, limiti di richieste e dati separati tra un'azienda e l'altra, su MySQL con migrazioni versionate. Ho scritto anche il front end, in React e Next.js.",
           ),
         },
         {
@@ -187,8 +187,8 @@ export const pillars = {
         },
       ],
       tech: L(
-        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Docker. On the front end: React, Next.js, TypeScript.",
-        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Docker. Per il front end: React, Next.js, TypeScript.",
+        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis and Docker, plus React, Next.js and TypeScript on the front end",
+        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis e Docker, più React, Next.js e TypeScript per il front end",
       ),
     },
     {
@@ -209,7 +209,7 @@ export const pillars = {
         },
         {
           name: L("Store sales forecasting", "Previsione delle vendite"),
-          text: L("A public forecasting pipeline, from raw data to an API. It is linked above, with the code.", "Una pipeline pubblica di previsione, dai dati grezzi all'API. La trovi più in alto, con il codice."),
+          text: L("A public forecasting pipeline that goes from raw data to an API, linked above with its code.", "Una pipeline pubblica di previsione che va dai dati grezzi all'API, e che trovi più in alto con il codice."),
         },
       ],
       tech: L("Python, scikit-learn, LightGBM, AutoGluon, FastAPI, MLflow, Ollama", "Python, scikit-learn, LightGBM, AutoGluon, FastAPI, MLflow, Ollama"),
@@ -226,8 +226,8 @@ export const about = {
       "Vivo a Monopoli, vicino a Bari. Mi sono laureato in Informatica a Bari, poi ho approfondito Python e l'AI generativa.",
     ),
     L(
-      "Before software I spent eight years as a mechatronics technician, dealing with customers every day. Two habits come from there: understanding how a technical business really works, and finding the cause of a fault before replacing parts. I treat bugs the same way.",
-      "Prima del software ho fatto per otto anni il tecnico meccatronico, con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica, e cercare la causa di un guasto prima di cambiare i pezzi. Con i bug faccio lo stesso.",
+      "Before software I spent eight years as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.",
+      "Prima del software ho fatto per otto anni il tecnico meccatronico, a contatto con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica e cercare la causa di un guasto prima di cambiare i pezzi, che è ancora il modo in cui affronto i bug.",
     ),
   ],
   timelineLabel: L("Work and study", "Lavoro e studio"),
@@ -235,15 +235,15 @@ export const about = {
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), study: L("Study", "Studio") },
   bcm: {
     title: L("BCM", "BCM"),
-    text: L("From the first line of code to going live. Finished, with a public demo.", "Dalla prima riga di codice alla messa online. Completato, con una demo pubblica."),
+    text: L("From the first line of code to going live, now finished and open to try in a public demo.", "Dalla prima riga di codice alla messa online, oggi completo e provabile in una demo pubblica."),
   },
 };
 
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "Looking for a developer? Or does your company need software or an automation? Write to me on LinkedIn and we'll talk it through on a Google Meet call.",
-    "Stai cercando uno sviluppatore? Oppure alla tua azienda serve un software o un'automazione? Scrivimi su LinkedIn e ne parliamo in una chiamata su Google Meet.",
+    "If you're looking for a developer, or your company needs software or an automation, write to me on LinkedIn and we'll talk it through on a Google Meet call.",
+    "Se cerchi uno sviluppatore, o se alla tua azienda serve un software o un'automazione, scrivimi su LinkedIn e ne parliamo in una chiamata su Google Meet.",
   ),
   linkedin: L("Message me on LinkedIn", "Scrivimi su LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),

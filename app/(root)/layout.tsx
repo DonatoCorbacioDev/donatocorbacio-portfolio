@@ -4,6 +4,7 @@ import "../globals.css";
 
 export const metadata: Metadata = {
   title: person.name,
+  description: "Donato Corbacio, software developer: Java backends and applied AI in Python.",
   alternates: {
     languages: { en: "/en/", it: "/it/", "x-default": "/" },
   },

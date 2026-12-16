@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IBM_Plex_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { person } from "@/content/profile";
+import { description, ogImage, siteUrl } from "@/content/seo";
 import { hasLocale, locales, t } from "@/lib/i18n";
 import "../globals.css";
 
@@ -25,13 +26,29 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
+  const title = `${person.name} | ${t(person.headline, lang)}`;
   return {
-    title: `${person.name} | ${t(person.headline, lang)}`,
-    description: t(person.availability, lang),
-    // Tells search engines that /en/ and /it/ are translations of each other.
+    metadataBase: new URL(siteUrl),
+    title,
+    description: t(description, lang),
+    // Canonical URL, and /en/ and /it/ declared as translations of each other.
     alternates: {
+      canonical: `/${lang}/`,
       languages: { en: "/en/", it: "/it/", "x-default": "/" },
     },
+    // Preview when the link is shared on LinkedIn, WhatsApp and similar.
+    openGraph: {
+      type: "profile",
+      url: `/${lang}/`,
+      siteName: person.name,
+      title,
+      description: t(description, lang),
+      locale: lang === "it" ? "it_IT" : "en_US",
+      alternateLocale: lang === "it" ? "en_US" : "it_IT",
+      images: [{ url: ogImage[lang], width: 1200, height: 630, alt: title }],
+    },
+    twitter: { card: "summary_large_image", title, description: t(description, lang), images: [ogImage[lang]] },
+    robots: { index: true, follow: true },
   };
 }
 

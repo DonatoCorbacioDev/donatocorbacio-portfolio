@@ -8,6 +8,7 @@ import { getDictionary } from "@/content/dictionaries";
 import { about, contact, pillars, tour, trace, type NodeId } from "@/content/home";
 import { education, experiences, person, site, type Period } from "@/content/profile";
 import { hasLocale, t, type Locale } from "@/lib/i18n";
+import { jsonLd } from "@/content/seo";
 import imgHome from "@/assets/img/bcm-home.webp";
 import imgContracts from "@/assets/img/bcm-contracts.webp";
 import imgInvoices from "@/assets/img/bcm-invoices-iban.webp";
@@ -63,6 +64,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
   return (
     <>
+      {/* Structured data for search engines and AI assistants. "<" is escaped so the JSON cannot close the script tag. */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(lang)).replace(/</g, "\\u003c") }} />
       <a className="skip" href="#main">{dict.skipToContent}</a>
       <Header dict={dict} lang={lang} />
       <main id="main">

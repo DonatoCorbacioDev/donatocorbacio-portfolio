@@ -62,7 +62,7 @@ export default function Hero({ lang }: { lang: Locale }) {
               <span>
                 <b>{t(card.title, lang)}</b>
                 {"text" in card && card.text && t(card.text, lang)}
-                {"quote" in card && card.quote && <q lang="en">{t(card.quote, lang)}</q>}
+                {"quote" in card && card.quote && <q>{t(card.quote, lang)}</q>}
               </span>
             </li>
           ))}
