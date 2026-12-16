@@ -187,8 +187,8 @@ export const pillars = {
         },
       ],
       tech: L(
-        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Testcontainers and Docker, plus React, Next.js and TypeScript on the front end",
-        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Testcontainers e Docker, più React, Next.js e TypeScript per il front end",
+        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Testcontainers and Docker, plus React, Next.js, TypeScript and Angular on the front end",
+        "Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Testcontainers e Docker, più React, Next.js, TypeScript e Angular per il front end",
       ),
     },
     {
