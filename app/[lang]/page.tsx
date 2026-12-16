@@ -6,7 +6,7 @@ import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
 import Cursor from "@/components/Cursor";
 import { getDictionary } from "@/content/dictionaries";
-import { about, contact, pillars, tour, trace, type NodeId } from "@/content/home";
+import { about, contact, pillars, services, tour, trace, type NodeId } from "@/content/home";
 import { education, experiences, site, type Period } from "@/content/profile";
 import { hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
@@ -132,6 +132,27 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="sec services" id="services" aria-labelledby="srv-t">
+          <div className="grid" aria-hidden="true" />
+          <div className="wrap srv-grid">
+            <div className="srv-head">
+              <h2 id="srv-t">{t(services.title, lang)}</h2>
+              <p>{t(services.intro, lang)}</p>
+              <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
+              <a className="btn b1" href={site.linkedin}>{t(services.cta, lang)}</a>
+            </div>
+            <ul className="srv-list">
+              {services.items.map((s, i) => (
+                <li key={i}>
+                  <h3>{t(s.title, lang)}</h3>
+                  <p>{t(s.text, lang)}</p>
+                  <p className="srv-proof"><b>{t(services.proofLabel, lang)}:</b> {t(s.proof, lang)}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

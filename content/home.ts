@@ -217,6 +217,58 @@ export const pillars = {
   ],
 };
 
+// For small companies and technical firms. Each offer points to something BCM
+// really does (checked 2026-12-16 against content/bcm.ts). No prices here:
+// they belong to the future DonatoLayer site.
+export const services = {
+  title: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
+  intro: L(
+    "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that does it for them. First I learn how you work, then I build only what you need.",
+    "Se nella tua azienda qualcuno ricopia dati a mano, segue le scadenze su un foglio Excel o cerca informazioni dentro i PDF, posso costruire uno strumento che lo fa al posto suo. Prima capisco come lavorate, poi costruisco solo quello che serve.",
+  ),
+  proofLabel: L("In BCM", "In BCM"),
+  items: [
+    {
+      title: L("Deadlines and documents under control", "Scadenze e documenti sotto controllo"),
+      text: L(
+        "Contracts, automatic renewals and supplier invoices in one place, with a reminder before it is too late.",
+        "Contratti, rinnovi taciti e fatture dei fornitori in un unico posto, con un avviso prima che sia troppo tardi.",
+      ),
+      proof: L(
+        "the last day to cancel each contract is worked out for you, and every invoice is checked against its contract.",
+        "l'ultimo giorno per disdire ogni contratto viene calcolato da solo, e ogni fattura viene confrontata con il suo contratto.",
+      ),
+    },
+    {
+      title: L("Programs that talk to each other", "Programmi che si parlano"),
+      text: L(
+        "Data moves on its own between management software, electronic invoices and spreadsheets, instead of being copied by hand.",
+        "I dati passano da soli tra gestionale, fatture elettroniche e fogli di calcolo, invece di essere ricopiati a mano.",
+      ),
+      proof: L(
+        "FatturaPA e-invoices are read, validated and matched to the right contract without retyping anything.",
+        "le fatture elettroniche FatturaPA vengono lette, validate e abbinate al contratto giusto senza ricopiare niente.",
+      ),
+    },
+    {
+      title: L("Documents read by AI, inside your company", "Documenti letti dall'AI, dentro l'azienda"),
+      text: L(
+        "An AI model running on your own server reads PDFs and pulls out the information you need. Documents never leave the company, and a person confirms every value.",
+        "Un modello di AI che gira su un server della tua azienda legge i PDF e ne estrae le informazioni che ti servono. I documenti non escono dall'azienda e una persona conferma ogni dato.",
+      ),
+      proof: L(
+        "a local model reads each contract and proposes its dates; nothing is saved until the administrator approves.",
+        "un modello locale legge ogni contratto e ne propone le date; niente viene salvato finché l'amministratore non approva.",
+      ),
+    },
+  ],
+  ctaText: L(
+    "Tell me on LinkedIn what takes up the most time in your company: I'll tell you whether it can be automated, and how.",
+    "Raccontami su LinkedIn cosa fa perdere più tempo nella tua azienda: ti dico se si può automatizzare, e come.",
+  ),
+  cta: L("Write to me on LinkedIn", "Scrivimi su LinkedIn"),
+};
+
 export const about = {
   title: L("About me", "Chi sono"),
   photoAlt: L("Donato Corbacio", "Donato Corbacio"),

@@ -9,6 +9,7 @@ const en = {
   nav: {
     work: "Work",
     how: "How it works",
+    services: "For companies",
     about: "About",
     contact: "Contact",
   },
@@ -28,6 +29,7 @@ const it: Dictionary = {
   nav: {
     work: "Progetti",
     how: "Come funziona",
+    services: "Per le aziende",
     about: "Chi sono",
     contact: "Contatti",
   },
