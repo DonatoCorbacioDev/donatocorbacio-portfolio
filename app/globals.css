@@ -415,7 +415,7 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .cs-steps li::before{content:counter(c);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:600;color:var(--accent-on-white);background:color-mix(in srgb,var(--accent-on-white) 10%,#fff)}
 .dash{margin:0 0 16px;padding:0;list-style:none;color:var(--ink-2)}
 .dash li{position:relative;margin-bottom:10px;padding-left:24px}
-.dash li::before{content:"";position:absolute;left:0;top:.8em;width:12px;height:2px;border-radius:1px;background:var(--accent-on-white)}
+.dash li::before{content:"";position:absolute;left:4px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--accent-on-white)}
 @media (max-width:1100px){
   .cs-body{grid-template-columns:1fr;gap:32px}
   .toc{position:static}
