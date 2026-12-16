@@ -9,6 +9,7 @@
 // in an exact-path rule, so no two rules ever set CSP for the same path: in
 // testing, Cloudflare ignored the "! Header" detach on "/" and sent both
 // policies, which the browser would enforce together.
+// The 404 page also gets the policy as a <meta> tag (see the end of the file).
 
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -89,4 +90,18 @@ if (tooLong.length) throw new Error(`_headers line over ${MAX_LINE} chars: ${too
 if (pages.length + 1 > MAX_RULES) throw new Error(`too many _headers rules: ${pages.length + 1}`);
 
 writeFileSync(join(OUT, "_headers"), `${lines.join("\n")}\n`);
+
+// Missing URLs get out/404.html with the "/*" headers only: exact-path rules
+// don't match them. So the 404 page carries its own policy in a <meta> tag
+// (browsers ignore frame-ancestors there; X-Frame-Options covers it).
+const notFound = join(OUT, "404.html");
+if (existsSync(notFound)) {
+  const html = readFileSync(notFound, "utf8");
+  if (!html.includes('http-equiv="Content-Security-Policy"')) {
+    const policy = csp(scriptHashes(html)).replace("; frame-ancestors 'none'", "");
+    const meta = `<meta http-equiv="Content-Security-Policy" content="${policy}">`;
+    if (!/<head[^>]*>/.test(html)) throw new Error("404.html has no <head>");
+    writeFileSync(notFound, html.replace(/<head[^>]*>/, (m) => m + meta));
+  }
+}
 console.log(`✓ _headers: ${pages.length} pages, ${pages.reduce((n, p) => n + p.hashes.length, 0)} script hashes`);

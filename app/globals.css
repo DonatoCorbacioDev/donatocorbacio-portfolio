@@ -442,3 +442,12 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
   .toc a{padding-top:11px;padding-bottom:11px}
   .back{margin-bottom:28px}
 }
+
+/* 404 page */
+.nf{position:relative;min-height:100dvh;display:grid;align-items:center;background:var(--hero);color:var(--hero-ink);overflow:hidden}
+.nf-in{position:relative;padding-top:64px;padding-bottom:64px}
+.nf-code{margin:0 0 12px;font-size:15px;font-weight:600;color:var(--accent);letter-spacing:.02em}
+.nf h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.08;font-weight:600;letter-spacing:-.03em}
+.nf p{margin:18px 0 0;max-width:52ch;font-size:18px;color:var(--hero-ink-2)}
+.nf .nf-en{margin-top:8px;font-size:16px}
+.nf .actions{margin-top:36px}
