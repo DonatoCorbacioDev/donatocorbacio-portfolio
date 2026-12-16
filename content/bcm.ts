@@ -112,15 +112,15 @@ export const ai = {
   steps: [
     L("The text is extracted from the PDF, with OCR for scanned pages.", "Il testo viene estratto dal PDF, con l'OCR per le pagine scansionate."),
     L("A local model (qwen3:4b through Ollama) reads only the passages about duration, renewal and notice, and must quote the contract word for word.", "Un modello locale (qwen3:4b tramite Ollama) legge solo i passaggi su durata, rinnovo e preavviso, e deve citare il contratto parola per parola."),
-    L("Checks drop any answer whose quote is not in the PDF or does not contain the value, and any notice taken from a clause about prices or early withdrawal.", "Dei controlli scartano le risposte la cui citazione non è nel PDF o non contiene il valore, e i preavvisi presi da clausole su prezzi o recesso anticipato."),
-    L("Fixed rules read the same text on their own, and a value is suggested only where rules and model give the same answer.", "Delle regole fisse leggono lo stesso testo per conto loro, e un valore viene suggerito solo dove regole e modello danno la stessa risposta."),
+    L("Checks drop any answer whose quote is not in the PDF or does not contain the value, and any notice taken from a clause about prices or early withdrawal.", "Alcuni controlli scartano le risposte la cui citazione non è nel PDF o non contiene il valore, e i preavvisi presi da clausole su prezzi o recesso anticipato."),
+    L("Fixed rules read the same text on their own, and a value is suggested only where rules and model give the same answer.", "Alcune regole fisse leggono lo stesso testo per conto loro, e un valore viene suggerito solo dove regole e modello danno la stessa risposta."),
     L("The user sees each suggestion next to its clause, and nothing is saved until they confirm.", "L'utente vede ogni suggerimento accanto alla sua clausola, e nulla viene salvato finché non conferma."),
   ],
   evalTitle: L("How it was measured", "Come è stata misurata"),
   eval: [
     L(
-      "29 real Italian contracts, anonymised and labelled by hand, split once before any model was tried: development sets for tuning, and blind sets that were never tuned on.",
-      "29 contratti italiani reali, anonimizzati ed etichettati a mano, divise una volta sola prima di provare qualsiasi modello: set di sviluppo su cui regolare il sistema, e set ciechi mai usati per regolarlo.",
+      "29 real Italian contracts, anonymised and labelled by hand, split into sets once, before any model was tried: development sets for tuning, and blind sets that were never tuned on.",
+      "29 contratti italiani reali, anonimizzati ed etichettati a mano, suddivisi in set una volta sola, prima di provare qualsiasi modello: set di sviluppo su cui regolare il sistema, e set ciechi mai usati per regolarlo.",
     ),
     L(
       "The decision rule was fixed before the blind runs. On the blind sets the system proposed no wrong value on the fields that move a deadline, but it found only part of the values, from about a fifth to four fifths depending on the set. When it is unsure, it leaves the field empty.",

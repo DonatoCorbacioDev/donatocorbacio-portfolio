@@ -49,8 +49,8 @@ export const privacy = {
           "Il sito è ospitato da Cloudflare, Inc. Per consegnare le pagine e proteggere il sito dagli attacchi, Cloudflare tratta i dati tecnici che ogni browser invia: indirizzo IP, tipo di browser, pagina richiesta, data e ora.",
         ),
         L(
-          "The legal basis is the legitimate interest in keeping the site online and secure (art. 6(1)(f) GDPR). I only see aggregated statistics, not individual visitors. Cloudflare may process data in the United States with the safeguards required by the GDPR, as described in its privacy policy.",
-          "La base giuridica è il legittimo interesse a mantenere il sito online e sicuro (art. 6, par. 1, lett. f del GDPR). Io vedo solo statistiche aggregate, non i singoli visitatori. Cloudflare può trattare i dati negli Stati Uniti con le garanzie previste dal GDPR, come descritto nella sua informativa.",
+          "The legal basis is the legitimate interest in keeping the site online and secure (art. 6(1)(f) GDPR). I only see aggregated statistics, not individual visitors. Cloudflare keeps these data only as long as it needs them to deliver the site and keep it secure, according to its own policy; I don't download or store them. Cloudflare may process data in the United States: it is certified under the EU-US Data Privacy Framework and also uses the European Commission's standard contractual clauses, as described in its privacy policy.",
+          "La base giuridica è il legittimo interesse a mantenere il sito online e sicuro (art. 6, par. 1, lett. f del GDPR). Io vedo solo statistiche aggregate, non i singoli visitatori. Cloudflare conserva questi dati solo per il tempo necessario a consegnare il sito e a mantenerlo sicuro, secondo la sua informativa; io non li scarico né li conservo. Cloudflare può trattare i dati negli Stati Uniti: aderisce all'EU-US Data Privacy Framework e usa anche le clausole contrattuali standard della Commissione europea, come descritto nella sua informativa.",
         ),
       ],
       cloudflare: true,

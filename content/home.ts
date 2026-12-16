@@ -72,6 +72,7 @@ export const tour = {
   note: L("The data belongs to a fictional company, and the demo resets every night.", "I dati sono di un'azienda inventata, e la demo si azzera ogni notte."),
   caseStudy: L("Read the case study", "Leggi il caso di studio"),
   demo: L("Open the live demo", "Apri la demo"),
+  openImage: L("Open the full-size image", "Apri l'immagine intera"),
   more: {
     title: L("Also on GitHub", "Anche su GitHub"),
     items: [
@@ -85,7 +86,7 @@ export const tour = {
         href: "https://github.com/DonatoCorbacioDev/store-sales-project",
       },
       {
-        name: "Business Contracts Manager",
+        name: "Business Contracts Manager (v1)",
         text: L(
           "My bachelor's thesis, and the first version of BCM: a Spring Boot API with an Angular front end.",
           "La mia tesi di laurea, nonché la prima versione di BCM: un'API Spring Boot con front end Angular.",
@@ -199,8 +200,8 @@ export const pillars = {
         {
           name: L("BCM", "BCM"),
           text: L(
-            "The contract reading now in production was chosen in Python notebooks, on real contracts never seen during development.",
-            "Il metodo che oggi legge i contratti in produzione l'ho scelto in notebook Python, provandolo su contratti reali mai visti durante lo sviluppo.",
+            "I chose the method that reads contracts in production in Python notebooks, testing it on real contracts kept apart from development. Later changes need a new independent test.",
+            "Il metodo che oggi legge i contratti in produzione l'ho scelto in notebook Python, provandolo su contratti reali tenuti separati dallo sviluppo. Le modifiche successive richiedono una nuova prova indipendente.",
           ),
         },
         {
@@ -258,8 +259,8 @@ export const services = {
     {
       title: L("Documents read by AI, inside your company", "Documenti letti dall'AI, dentro l'azienda"),
       text: L(
-        "An AI model running on your own server reads PDFs and pulls out the information you need. Documents never leave the company, you don't pay a cloud service for every page, and a person confirms every value.",
-        "Un modello di AI che gira su un server della tua azienda legge i PDF e ne estrae le informazioni che ti servono. I documenti non escono dall'azienda, non paghi un servizio cloud per ogni pagina letta e una persona conferma ogni dato.",
+        "An AI model running on your own server reads PDFs and pulls out the information you need. Documents are not sent to outside AI services, you don't pay a cloud service for every page, and a person confirms every value.",
+        "Un modello di AI che gira su un server della tua azienda legge i PDF e ne estrae le informazioni che ti servono. I documenti non vengono inviati a servizi AI esterni, non paghi un servizio cloud per ogni pagina letta e una persona conferma ogni dato.",
       ),
       label: L("In BCM", "In BCM"),
       proof: L(

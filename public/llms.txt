@@ -9,7 +9,7 @@
 
 ## Main project: BCM
 
-BCM is a web app for small companies' contracts, deadlines and supplier invoices, built by Donato from the database to the server. It runs online on a single cloud server with Docker Compose behind Caddy (HTTPS), a Spring Boot API, MySQL, Redis for rate limits and ClamAV scanning every upload. A local model served by Ollama suggests renewal and notice terms from contract PDFs, quoting the clause; fixed rules must agree, and a person confirms before anything is saved. The decision rule was chosen in Python notebooks on real contracts kept out of development.
+BCM is a web app for small companies' contracts, deadlines and supplier invoices, built by Donato from the database to the server. It runs online on a single cloud server with Docker Compose behind Caddy (HTTPS), a Spring Boot API, MySQL, Redis for rate limits and ClamAV scanning every upload. A local model served by Ollama suggests renewal and notice terms from contract PDFs, quoting the clause; fixed rules must agree, and a person confirms before anything is saved. The decision rule was chosen in Python notebooks on real contracts kept out of development; later changes need a new independent test before any error rate is claimed.
 
 - [Live demo with fictional data](https://bcm.donatocorbacio.dev)
 - [Backend source](https://github.com/DonatoCorbacioDev/bcm-v2-backend)

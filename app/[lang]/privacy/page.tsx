@@ -5,14 +5,27 @@ import Footer from "@/components/Footer";
 import { getDictionary } from "@/content/dictionaries";
 import { cloudflarePolicy, privacy, updated } from "@/content/privacy";
 import { person, site } from "@/content/profile";
+import { ogImage } from "@/content/seo";
 import { hasLocale, t } from "@/lib/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/privacy">): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
+  const title = `${t(privacy.metaTitle, lang)} | ${person.name}`;
+  const description = t(privacy.metaDescription, lang);
   return {
-    title: `${t(privacy.metaTitle, lang)} | ${person.name}`,
-    description: t(privacy.metaDescription, lang),
+    title,
+    description,
+    openGraph: {
+      type: "website",
+      url: `/${lang}/privacy/`,
+      siteName: person.name,
+      title,
+      description,
+      locale: lang === "it" ? "it_IT" : "en_US",
+      images: [{ url: ogImage[lang], width: 1200, height: 630, alt: title }],
+    },
+    twitter: { card: "summary", title, description },
     alternates: {
       canonical: `/${lang}/privacy/`,
       languages: { en: "/en/privacy/", it: "/it/privacy/" },
