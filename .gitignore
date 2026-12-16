@@ -49,4 +49,3 @@ next-env.d.ts
 /.playwright-mcp/
 
 # personal photo: kept out of the public repo until decided
-/public/img/donato.webp
