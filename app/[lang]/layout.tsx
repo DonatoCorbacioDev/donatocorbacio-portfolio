@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { person } from "@/content/profile";
@@ -22,6 +22,15 @@ export function generateStaticParams() {
 
 // Any other value (e.g. /fr/) is not generated and returns 404.
 export const dynamicParams = false;
+
+// Phones: the browser bar takes the site's navy, and on iPhones in landscape the
+// page reaches under the notch (the CSS keeps text inside the safe area).
+// Zoom stays allowed.
+export const viewport: Viewport = {
+  themeColor: "#0F2D52",
+  colorScheme: "light",
+  viewportFit: "cover",
+};
 
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
