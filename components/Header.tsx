@@ -50,8 +50,18 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
         btn.current?.focus();
       }
     };
+    // Tab or Shift+Tab out of the header closes the menu, so it never covers
+    // the element that receives focus.
+    const top = ref.current!;
+    const onFocusOut = (e: FocusEvent) => {
+      if (!top.contains(e.relatedTarget as Node | null)) setOpen(false);
+    };
     addEventListener("keydown", onKey);
-    return () => removeEventListener("keydown", onKey);
+    top.addEventListener("focusout", onFocusOut);
+    return () => {
+      removeEventListener("keydown", onKey);
+      top.removeEventListener("focusout", onFocusOut);
+    };
   }, [open]);
 
   const items = [
@@ -110,6 +120,13 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
         {langLink}
         {site.cv && <a href={site.cv}>{dict.cv}</a>}
       </nav>
+      {/* Without JavaScript the Menu button can't open anything: on small screens
+          the header then scrolls with the page and shows the links as a list.
+          The override sits in @layer base because Tailwind hides [hidden] with a
+          layered !important, which beats any unlayered rule. */}
+      <noscript>
+        <style>{"@media (max-width:1100px){.top{position:relative;background:var(--hero)}.menu-btn{display:none}}@layer base{@media (max-width:1100px){.mnav[hidden]{display:grid!important}}}"}</style>
+      </noscript>
     </header>
   );
 }
