@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio prototype: homepage top</title>
-<meta name="claude:search" content="A prototype of the top of a software developer portfolio homepage: a large two-line headline on a full-width coloured band with a faint technical grid that lights up under the cursor, and real screenshots of a contract management web app that tilt flat as you scroll, with small cards that play out a contract being read.">
+<title>Portfolio prototype: homepage</title>
+<meta name="claude:search" content="A prototype of a software developer portfolio homepage: a blue hero with screenshots of a contract management app, a tabbed tour of its screens, an interactive architecture diagram where a signal follows a request through the servers, two areas of work, a career timeline and a contact band.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -143,10 +143,122 @@ h1 .ln>span{display:inline-block}
 @media (prefers-reduced-motion:reduce){.ai,.phone,.browser,.feed{translate:none}}
 @media (max-width:1100px){.ai,.phone,.browser,.feed{translate:none}}
 
-/* prototype switcher */
-.sw{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:4px;padding:4px;background:#0B1220;border-radius:999px;font:13px system-ui;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.sw button{border:0;background:transparent;color:#C7CED8;padding:7px 13px;border-radius:999px;cursor:pointer}
-.sw button[aria-pressed="true"]{background:#fff;color:#0B1220}
+/* mobile menu */
+.menu-btn{display:none;align-items:center;gap:10px;height:40px;padding:0 14px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);background:transparent;color:inherit;font:500 15px var(--font)}
+.bars,.bars::before,.bars::after{display:block;width:14px;height:1.5px;background:currentColor;border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.bars{position:relative}.bars::before,.bars::after{content:"";position:absolute;left:0}.bars::before{top:-5px}.bars::after{top:5px}
+.menu-btn[aria-expanded="true"] .bars{background:transparent}
+.menu-btn[aria-expanded="true"] .bars::before{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bars::after{transform:translateY(-5px) rotate(-45deg)}
+.top.menu-open{background:var(--hero);color:var(--hero-ink);box-shadow:none}
+.top.menu-open .mark span{color:var(--hero)}
+@media (prefers-reduced-motion:reduce){.shots img{transition:none;scale:1}}
+.mnav{display:grid;padding:8px 20px 20px;background:var(--hero);color:var(--hero-ink);box-shadow:0 1px 0 var(--b2-line)}
+.mnav[hidden]{display:none}
+.mnav a{padding:14px 4px;font-size:18px;text-decoration:none;border-bottom:1px solid var(--b2-line)}
+
+/* sections */
+.sec{position:relative;padding:112px 0;scroll-margin-top:68px}
+[data-surface="light"] :focus-visible{outline-color:var(--accent-on-white)}
+.sec-head{max-width:720px;margin-bottom:56px}
+h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;letter-spacing:-.03em}
+.sec-head p{margin:18px 0 0;font-size:19px;color:var(--ink-2);max-width:60ch}
+.b-ink{background:var(--b1-ink);color:#fff}
+.b-ink:hover{box-shadow:0 8px 24px -8px color-mix(in srgb,var(--b1-ink) 70%,transparent)}
+.b-line{border:1px solid var(--line-2);color:var(--ink)}
+.b-line:hover{background:#F4F6FA}
+
+/* tour */
+.tour-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}
+.tabs{display:grid;gap:4px;position:relative}
+.tabs [role=tab]{position:relative;display:block;text-align:left;border:0;background:transparent;font:inherit;color:var(--ink-2);padding:18px 20px 18px 24px;border-radius:12px;cursor:pointer;transition:background-color .2s,color .2s}
+.tabs [role=tab]::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:2px;border-radius:2px;background:var(--line-2);transition:background-color .25s}
+.tabs [role=tab] b{display:block;color:var(--ink);font-weight:600;font-size:17px;margin-bottom:4px}
+.tabs [role=tab] span{display:block;font-size:15px;line-height:1.5}
+.tabs [role=tab]:hover{background:#F4F6FA}
+.tabs [role=tab][aria-selected=true]{background:color-mix(in srgb,var(--accent-on-white) 7%,#fff)}
+.tabs [role=tab][aria-selected=true]::before{background:var(--accent-on-white)}
+.tabs [role=tab][aria-selected=true] b{color:var(--accent-on-white)}
+.tour-shot:focus-visible{outline-offset:6px}
+.shot-frame{position:relative;width:100%}
+.shots{position:relative;aspect-ratio:16/10;background:#F4F6FA}
+.shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;opacity:0;transition:opacity .45s var(--ease),scale .6s var(--ease);scale:1.015}
+.shots img.fit{object-fit:contain;object-position:center;padding:24px}
+.shots img.on{opacity:1;scale:1}
+.tour-note{margin:14px 0 0;font-size:14px;color:var(--ink-3)}
+.row-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:48px}
+
+/* trace */
+.trace{background:#0A2242;color:var(--hero-ink);overflow:hidden}
+.trace .grid{-webkit-mask-image:radial-gradient(ellipse at 60% 60%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 60%,#000 20%,transparent 75%)}
+.trace .sec-head p{color:var(--hero-ink-2)}
+.trace .wrap{position:relative}
+.scen{display:flex;flex-wrap:wrap;gap:8px;margin:-16px 0 40px}
+.scen button{height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--b2-line);background:transparent;color:var(--hero-ink);font:500 15px var(--font);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.scen button:hover{background:var(--pill)}
+.scen button[aria-pressed=true]{background:var(--hero-ink);color:#0A2242;border-color:var(--hero-ink)}
+.trace-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:56px;align-items:start}
+.map{width:100%;height:auto;overflow:visible}
+.map .edges path{fill:none;stroke:rgba(186,210,240,.22);stroke-width:1.5;transition:stroke .3s}
+.map .edges path.lit{stroke:var(--accent);stroke-width:2}
+.map .nodes rect{fill:rgba(255,255,255,.035);stroke:rgba(186,210,240,.3);stroke-width:1.2;transition:fill .3s,stroke .3s}
+.map .nodes text{fill:var(--hero-ink);font:600 16px var(--font);text-anchor:middle}
+.map .nodes text.sub{fill:#A9BCD3;font-weight:400;font-size:13px}
+.map .nodes g.lit rect{fill:rgba(142,193,255,.12);stroke:var(--accent)}
+.map .nodes g.now rect{fill:rgba(142,193,255,.22);stroke:var(--accent);stroke-width:2}
+.map .nodes g.dim{opacity:.45;transition:opacity .3s}
+.sig{fill:#fff;filter:drop-shadow(0 0 6px var(--accent)) drop-shadow(0 0 14px var(--accent));opacity:0;transition:opacity .2s}
+.sig.on{opacity:1}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:s}
+.steps li{position:relative;padding:14px 16px 14px 48px;border-radius:12px;color:#8FA6C2;font-size:16px;line-height:1.5;transition:background-color .3s,color .3s;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:15px;width:22px;height:22px;border-radius:50%;border:1px solid rgba(186,210,240,.35);display:grid;place-items:center;font-size:12px;font-weight:600;transition:background-color .3s,border-color .3s,color .3s}
+.steps li b{display:block;color:var(--hero-ink-2);font-weight:600;font-size:13px;margin-bottom:2px;transition:color .3s}
+.steps li.now{background:rgba(142,193,255,.1);color:var(--hero-ink)}
+.steps li.now b{color:var(--accent)}
+.steps li.now::before{background:var(--accent);border-color:var(--accent);color:#0A2242}
+.steps li.done{color:var(--hero-ink-2)}
+.steps li.done::before{content:"";background:rgba(142,193,255,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%238EC1FF' stroke-width='2'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5'/%3E%3C/svg%3E") center/14px no-repeat;border-color:transparent}
+.replay{display:inline-flex;align-items:center;gap:8px;margin:20px 0 0 14px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--b2-line);background:transparent;color:var(--hero-ink);font:500 14px var(--font);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,background-color .2s}
+.replay.show{opacity:1;pointer-events:auto}
+.replay:hover{background:var(--pill)}
+.replay svg{width:15px;height:15px}
+
+/* pillars */
+.pillars{background:#F6F8FB}
+.pil-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pil{background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px}
+.pil-ic{width:40px;height:40px;padding:8px;border-radius:12px;color:var(--accent-on-white);background:color-mix(in srgb,var(--accent-on-white) 9%,#fff)}
+.pil h3{margin:22px 0 10px;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.pil>p{margin:0;color:var(--ink-2)}
+.pil h4{margin:32px 0 6px;font-size:15px;font-weight:600;color:var(--ink-3)}
+.ev{list-style:none;margin:0;padding:0}
+.ev li{padding:16px 0;border-top:1px solid var(--line);color:var(--ink-2);font-size:16px}
+.ev b{display:block;color:var(--ink);font-weight:600}
+.tech{margin:20px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:15px;color:var(--ink-3)}
+
+/* about and timeline */
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:80px;align-items:start}
+.about-text p{margin:20px 0 0;font-size:19px;color:var(--ink-2);max-width:52ch}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:131px;top:10px;bottom:10px;width:1.5px;background:var(--line-2)}
+.tl li{position:relative;display:grid;grid-template-columns:108px 1fr;gap:48px;padding:0 0 30px}
+.tl li::after{content:"";position:absolute;left:126px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--accent-on-white)}
+.tl li:first-child::after{background:var(--accent-on-white);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent-on-white) 16%,transparent)}
+.tl li.past::after{border-color:var(--ink-3)}
+.when{font-size:15px;color:var(--ink-3);text-align:right;padding-top:1px;font-variant-numeric:tabular-nums}
+.tl b{display:block;font-weight:600;font-size:17px;line-height:1.4}
+.kind{display:block;font-size:15px;color:var(--ink-3);margin-top:2px}
+.tl p{margin:6px 0 0;font-size:15px;color:var(--ink-2)}
+
+/* contact and footer */
+.contact{background:var(--hero);color:var(--hero-ink);overflow:hidden}
+.contact .grid{-webkit-mask-image:radial-gradient(ellipse at 50% 100%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 100%,#000 10%,transparent 70%)}
+.contact-in{position:relative;text-align:center;display:grid;justify-items:center}
+.contact h2{font-size:clamp(36px,4.6vw,60px)}
+.contact p{margin:20px 0 0;max-width:52ch;font-size:19px;color:var(--hero-ink-2)}
+.contact .actions{justify-content:center}
+.foot{background:var(--hero);color:var(--hero-ink-2);font-size:14px;border-top:1px solid var(--b2-line)}
+.foot-in{display:flex;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px}
 
 @media (max-width:1100px){
   .stage{height:auto;margin-top:56px;padding:0 32px 48px;perspective:none}
@@ -155,6 +267,22 @@ h1 .ln>span{display:inline-block}
   .browser{width:100%;margin-left:0}
   .ai,.phone{display:none}
   .feed{position:relative;right:auto;top:auto;width:auto;max-width:420px;margin:-60px 0 0 auto}
+  .tour-grid{grid-template-columns:1fr;gap:28px}
+  .tabs{grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .tabs [role=tab]{padding:16px 18px 18px}
+  .tabs [role=tab]::before{left:18px;right:18px;top:auto;bottom:0;width:auto;height:2px}
+  .tour-shot{grid-row:2}
+  .trace-grid{grid-template-columns:1fr;gap:32px}
+  .about-grid{grid-template-columns:1fr;gap:48px}
+}
+@media (max-width:860px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .pil-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .map{display:none}
+  .steps li b{font-size:14px}
 }
 @media (max-width:640px){
   .wrap{padding:0 20px}
@@ -170,6 +298,20 @@ h1 .ln>span{display:inline-block}
   .phone{display:block;width:250px;border-radius:34px;padding:8px}
   .phone img{border-radius:27px}
   .feed{margin:20px 0 0;width:100%}
+  .sec{padding:88px 0}
+  .sec-head{margin-bottom:36px}
+  .sec-head p,.about-text p,.contact p{font-size:17px}
+  .tabs [role=tab] span{display:none}
+  .tabs{grid-auto-columns:max-content}
+  .shots img.fit{padding:10px}
+  .row-links .btn{flex:1 1 100%}
+  .pil{padding:28px 24px}
+  .tl::before{left:5px}
+  .tl li{grid-template-columns:1fr;gap:2px;padding-left:30px}
+  .tl li::after{left:0;top:6px}
+  .when{text-align:left}
+  .contact-in{text-align:left;justify-items:start}
+  .foot-in{flex-direction:column;gap:4px}
 }
 </style>
 </head>
@@ -177,8 +319,10 @@ h1 .ln>span{display:inline-block}
 <header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="#"><span class="mark" aria-hidden="true"><span>DC</span></span>Donato Corbacio</a>
-    <nav class="nav" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" lang="it" hreflang="it">Italiano</a><a class="cv" href="#">Download CV</a></nav>
+    <nav class="nav" aria-label="Main"><a href="#work">Work</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" lang="it" hreflang="it">Italiano</a><a class="cv" href="#">Download CV</a></nav>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mnav"><span class="bars" aria-hidden="true"></span>Menu</button>
   </div>
+  <nav class="mnav" id="mnav" aria-label="Main" hidden><a href="#work">Work</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" lang="it" hreflang="it">Italiano</a><a href="#">Download CV</a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="t">
@@ -208,19 +352,170 @@ h1 .ln>span{display:inline-block}
     </ol>
   </div>
 </section>
+
+<section class="sec tour" id="work" data-surface="light" aria-labelledby="work-t">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="work-t">BCM, a contract manager for small companies</h2>
+      <p>It keeps contracts, deadlines and supplier invoices in one place, and tells you what needs doing today. I built it alone, from the database to the server it runs on.</p>
+    </div>
+    <div class="tour-grid">
+      <div class="tabs" role="tablist" aria-label="BCM screens" aria-orientation="vertical">
+        <button role="tab" id="tab-home" aria-controls="panel" aria-selected="true" data-i="0"><b>Today's work</b><span>A changed IBAN to verify, a contract to cancel within six days, the deadlines ahead.</span></button>
+        <button role="tab" id="tab-contracts" aria-controls="panel" aria-selected="false" tabindex="-1" data-i="1"><b>Contracts</b><span>Search and filter every contract, with the last day to cancel next to the deadline.</span></button>
+        <button role="tab" id="tab-invoices" aria-controls="panel" aria-selected="false" tabindex="-1" data-i="2"><b>Invoices and payments</b><span>Electronic invoices checked against the contract. A changed IBAN blocks the payment.</span></button>
+        <button role="tab" id="tab-ai" aria-controls="panel" aria-selected="false" tabindex="-1" data-i="3"><b>Reading a contract</b><span>A local AI proposes dates and renewal terms, each with its sentence. A person confirms.</span></button>
+      </div>
+      <div class="tour-shot" role="tabpanel" id="panel" aria-labelledby="tab-home" tabindex="0">
+        <figure class="frame shot-frame">
+          <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span class="url"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="5.5" width="7" height="5" rx="1"/><path d="M4 5.5V4a2 2 0 0 1 4 0v1.5"/></svg>bcm.donatocorbacio.dev</span></div>
+          <div class="shots">
+            <img class="on" src="img/bcm-home.png" width="1440" height="900" alt="BCM home: today's tasks and a timeline of upcoming deadlines.">
+            <img src="img/bcm-contracts.png" width="1440" height="900" alt="Contracts list with status, owner and next deadline, including the last day to cancel." loading="lazy">
+            <img class="fit" src="img/bcm-invoices-iban.png" width="1122" height="646" alt="Invoices of a contract: the latest one carries a changed IBAN and waits for verification before it can be paid." loading="lazy">
+            <img class="fit" src="img/bcm-ai-panel.png" width="1724" height="1410" alt="Terms read from a contract PDF, each proposed value shown with the sentence it comes from." loading="lazy">
+          </div>
+        </figure>
+        <p class="tour-note">Demo data from a fictional company. The demo resets every night.</p>
+      </div>
+    </div>
+    <div class="row-links">
+      <a class="btn b-ink" href="#">Read the case study</a>
+      <a class="btn b-line" href="#">Open the live demo</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec trace" id="how" aria-labelledby="how-t">
+  <div class="grid" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="how-t">Follow a request through BCM</h2>
+      <p>Pick an action and watch where it goes. This is the real production setup, on a single cloud server.</p>
+    </div>
+    <div class="scen" role="group" aria-label="Actions">
+      <button aria-pressed="true" data-s="login">Sign in</button>
+      <button aria-pressed="false" data-s="upload">Upload a contract</button>
+      <button aria-pressed="false" data-s="terms">Read the terms</button>
+      <button aria-pressed="false" data-s="ask">Ask the assistant</button>
+    </div>
+    <div class="trace-grid">
+      <svg class="map" id="map" viewBox="0 0 760 450" role="img" aria-label="BCM architecture: browser, Caddy, web app, Spring Boot API, Redis, MySQL, file storage, ClamAV, Ollama and a Python service.">
+        <g class="edges">
+          <path id="e-browser-caddy" d="M138 190 H176"/>
+          <path id="e-caddy-web" d="M304 190 H330 V80 H356"/>
+          <path id="e-caddy-api" d="M304 190 H330 V270 H356"/>
+          <path id="e-api-redis" d="M484 270 H540 V40 H576"/>
+          <path id="e-api-mysql" d="M484 270 H540 V112 H576"/>
+          <path id="e-api-files" d="M484 270 H540 V184 H576"/>
+          <path id="e-api-clamav" d="M484 270 H540 V256 H576"/>
+          <path id="e-api-ollama" d="M484 270 H540 V328 H576"/>
+          <path id="e-api-ml" d="M484 270 H540 V400 H576"/>
+          <path id="e-ml-ollama" d="M640 376 V352"/>
+          <path id="e-ml-mysql" d="M704 400 H730 V112 H704"/>
+        </g>
+        <g class="nodes">
+          <g id="n-browser" transform="translate(74 190)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Browser</text><text class="sub" y="14">you</text></g>
+          <g id="n-caddy" transform="translate(240 190)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Caddy</text><text class="sub" y="14">HTTPS</text></g>
+          <g id="n-web" transform="translate(420 80)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Web app</text><text class="sub" y="14">Next.js</text></g>
+          <g id="n-api" transform="translate(420 270)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">API</text><text class="sub" y="14">Java, Spring Boot</text></g>
+          <g id="n-redis" transform="translate(640 40)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Redis</text><text class="sub" y="14">rate limits</text></g>
+          <g id="n-mysql" transform="translate(640 112)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">MySQL</text><text class="sub" y="14">data</text></g>
+          <g id="n-files" transform="translate(640 184)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Files</text><text class="sub" y="14">PDFs, invoices</text></g>
+          <g id="n-clamav" transform="translate(640 256)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">ClamAV</text><text class="sub" y="14">virus scan</text></g>
+          <g id="n-ollama" transform="translate(640 328)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">Ollama</text><text class="sub" y="14">local models</text></g>
+          <g id="n-ml" transform="translate(640 400)"><rect x="-64" y="-24" width="128" height="48" rx="10"/><text y="-3">ML service</text><text class="sub" y="14">Python, FastAPI</text></g>
+        </g>
+        <circle class="sig" id="sig" r="6" cx="-20" cy="-20"/>
+      </svg>
+      <div class="steps-wrap">
+        <ol class="steps" id="steps" aria-live="polite"></ol>
+        <button class="replay" id="replay" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.5 2.5v3h3"/></svg>Play again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pillars" data-surface="light" aria-labelledby="pil-t">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="pil-t">Two things I work on</h2>
+      <p>Most of my work sits where they meet: a solid backend, with AI that a person can check.</p>
+    </div>
+    <div class="pil-grid">
+      <article class="pil">
+        <svg class="pil-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>
+        <h3>Backend with Java</h3>
+        <p>REST APIs with Spring Boot, security that holds up, relational data that stays consistent, and the server it all runs on.</p>
+        <h4>Where you can see it</h4>
+        <ul class="ev">
+          <li><b>BCM</b>Spring Boot API with JWT, roles, rate limits and data isolation between companies, on MySQL with versioned migrations.</li>
+          <li><b>Accenture, internship</b>A contract management web app, back end and front end, with Java, Spring Boot and Angular.</li>
+        </ul>
+        <p class="tech">Java, Spring Boot, Spring Security, JPA, MySQL, Flyway, Redis, Docker</p>
+      </article>
+      <article class="pil">
+        <svg class="pil-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7.5 7.3 10.8 16M16.5 7.3 13.2 16M8 6h8"/></svg>
+        <h3>Applied AI with Python</h3>
+        <p>Machine learning and local language models, measured honestly and built into software people use.</p>
+        <h4>Where you can see it</h4>
+        <ul class="ev">
+          <li><b>BCM</b>Contract terms read by a local model and checked by fixed rules, evaluated on real contracts kept out of development.</li>
+          <li><b>Links Management &amp; Technology, internship</b>Python pipelines for classifying bioacoustic recordings, and time series forecasting.</li>
+          <li><b>Store sales forecasting</b>A public project, from the model to an API in Docker, with experiment tracking and CI.</li>
+        </ul>
+        <p class="tech">Python, scikit-learn, LightGBM, FastAPI, MLflow, Ollama</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about" data-surface="light" aria-labelledby="about-t">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <h2 id="about-t">About me</h2>
+      <p>I'm a software developer from Monopoli, near Bari. I studied computer science at the University of Bari, then went deeper into Python and generative AI.</p>
+      <p>Before software I spent eight years as a mechatronics technician. Finding the cause of a fault before replacing parts is still how I approach a bug.</p>
+    </div>
+    <ol class="tl" aria-label="Work and study">
+      <li><span class="when">2025 – now</span><div><b>BCM</b><span class="kind">Own project</span><p>Contract manager, from the first line of code to production.</p></div></li>
+      <li><span class="when">2025 – 2026</span><div><b>IFTS programme: Python and Generative AI</b><span class="kind">Study, MTM Project</span></div></li>
+      <li><span class="when">2026</span><div><b>Machine Learning Intern</b><span class="kind">Work, Links Management &amp; Technology</span></div></li>
+      <li><span class="when">2024</span><div><b>Full Stack Developer Intern</b><span class="kind">Work, Accenture</span></div></li>
+      <li><span class="when">2020 – 2024</span><div><b>Bachelor's degree in Computer Science</b><span class="kind">Study, University of Bari</span></div></li>
+      <li class="past"><span class="when">2011 – 2020</span><div><b>Mechatronics Technician</b><span class="kind">Work, Japan Car</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="contact-t">
+  <div class="grid" aria-hidden="true"></div>
+  <div class="wrap contact-in">
+    <h2 id="contact-t">Let's talk</h2>
+    <p>Hiring a developer, or have a project in mind? Write to me on LinkedIn and we can set up a call on Google Meet.</p>
+    <div class="actions">
+      <a class="btn b1" href="https://www.linkedin.com/in/donato-corbacio">Message me on LinkedIn</a>
+      <a class="btn b2" href="https://github.com/DonatoCorbacioDev">See my GitHub</a>
+      <a class="btn b2" href="#">Download CV</a>
+    </div>
+  </div>
+</section>
 </main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Donato Corbacio</span>
+    <span>Monopoli (Bari), Italy</span>
+  </div>
+</footer>
 <div class="cur-ring" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="-14" x2="50" y2="-4"/><line x1="104" y1="50" x2="114" y2="50"/><line x1="50" y1="104" x2="50" y2="114"/><line x1="-14" y1="50" x2="-4" y2="50"/></svg></div><div class="cur-dot" aria-hidden="true"></div>
 <script>
 {
   const root=document.documentElement, top=document.getElementById('top'), hero=document.querySelector('.hero'), tilt=document.getElementById('tilt');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const setP=p=>{root.dataset.pal=p;document.querySelectorAll('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p))};
-  setP(new URLSearchParams(location.search).get('pal')||'blueprint');
-  document.querySelectorAll('.sw button').forEach(b=>b.addEventListener('click',()=>setP(b.dataset.p)));
 
   let ticking=false;
   const onScroll=()=>{
-    const past=scrollY>hero.offsetHeight-380;top.classList.toggle('solid',past);top.classList.toggle('over',!past&&scrollY>8);
+    const under=document.elementsFromPoint(innerWidth/2,70).find(e=>e.matches&&e.matches('section,footer'));const light=!!(under&&under.matches('[data-surface="light"]'));top.classList.toggle('solid',light);top.classList.toggle('over',!light&&scrollY>8);
     if(!reduce&&innerWidth>1100){const t=Math.min(scrollY/420,1);tilt.style.setProperty('--rx',(16*(1-t)).toFixed(2)+'deg');tilt.style.setProperty('--sc',(0.94+0.06*t).toFixed(3));document.querySelector('.stage').style.setProperty('--sy',Math.min(scrollY/900,1).toFixed(3))}
     ticking=false;
   };
@@ -245,9 +540,9 @@ h1 .ln>span{display:inline-block}
       const el=e.target;
       if(el.closest('a,button'))setMode('hot');
       else if(el.closest('.frame'))setMode('shot');
-      else if(el.closest('h1,.lede,.card b,.card q')){setMode('text');ring.style.setProperty('--th',Math.round(parseFloat(getComputedStyle(el).fontSize)*1.1)+'px')}
+      else if(el.closest('h1,h2,h3,.lede,.card b,.card q,p,.ev li,.tl b')){setMode('text');ring.style.setProperty('--th',Math.round(parseFloat(getComputedStyle(el).fontSize)*1.1)+'px')}
       else setMode('');
-      const light=root.dataset.pal==='cobalt'||!!el.closest('.frame,.card');
+      const light=!!el.closest('.frame,.card,[data-surface="light"]');
       root.style.setProperty('--cur',light?'var(--accent-on-white)':'var(--accent)');
       root.classList.remove('cur-out')},{passive:true});
     document.addEventListener('pointerleave',()=>root.classList.add('cur-out'));
@@ -282,6 +577,92 @@ h1 .ln>span{display:inline-block}
     };
     const io=new IntersectionObserver(es=>{clearTimeout(timer);if(es[0].isIntersecting)timer=setTimeout(step,i?600:1700)});
     io.observe(document.getElementById('feed'));
+  }
+
+  // mobile menu
+  const mb=document.getElementById('menu-btn'),mnav=document.getElementById('mnav');
+  const setMenu=open=>{mb.setAttribute('aria-expanded',open);mnav.hidden=!open;top.classList.toggle('menu-open',open)};
+  mb.addEventListener('click',()=>setMenu(mb.getAttribute('aria-expanded')!=='true'));
+  mnav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!mnav.hidden){setMenu(false);mb.focus()}});
+
+  // BCM tour: accessible tabs, one panel whose screenshot crossfades
+  {
+    const tabs=[...document.querySelectorAll('.tabs [role=tab]')],imgs=[...document.querySelectorAll('.shots img')],panel=document.getElementById('panel');
+    const select=(i,focus)=>{tabs.forEach((t,j)=>{const on=i===j;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});
+      imgs.forEach((im,j)=>im.classList.toggle('on',i===j));panel.setAttribute('aria-labelledby',tabs[i].id);
+      if(focus){tabs[i].focus();tabs[i].scrollIntoView({block:'nearest',inline:'nearest'})}};
+    tabs.forEach((t,i)=>{t.addEventListener('click',()=>select(i));
+      t.addEventListener('keydown',e=>{const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+        if(k){e.preventDefault();select((i+k+tabs.length)%tabs.length,true)}
+        else if(e.key==='Home'){e.preventDefault();select(0,true)}else if(e.key==='End'){e.preventDefault();select(tabs.length-1,true)}})});
+  }
+
+  // Follow a request: a signal moves along the real architecture, step by step
+  {
+    const S={
+      login:[
+        {at:'Browser to Caddy',hops:['browser','caddy'],t:'Your password travels over HTTPS. Caddy holds the certificate and passes the request on.'},
+        {at:'Caddy to API',hops:['caddy','api'],t:'The request reaches the Spring Boot API.'},
+        {at:'Redis',hops:['api','redis','api'],t:'Redis counts the attempts. Sign-in and session renewal have separate limits, and the account locks after repeated failures.'},
+        {at:'MySQL',hops:['api','mysql','api'],t:'The password is checked against its hash in the database.'},
+        {at:'Back to you',hops:['api','caddy','browser'],t:'A short-lived access token comes back, with a refresh token in an HttpOnly cookie that changes at every renewal.'}],
+      upload:[
+        {at:'Browser to API',hops:['browser','caddy','api'],t:'You upload a contract PDF.'},
+        {at:'API',hops:['api'],t:'The API checks its size and type first.'},
+        {at:'ClamAV',hops:['api','clamav','api'],t:'ClamAV scans every file before it is read or stored.'},
+        {at:'Files and MySQL',hops:['api','files','api','mysql','api'],t:'Only a clean file is stored, and linked to its contract in the database.'}],
+      terms:[
+        {at:'Files',hops:['api','files','api'],t:'The API reads the text of the stored PDF, with OCR for scanned pages.'},
+        {at:'Ollama',hops:['api','ollama','api'],t:'A local model on the same server proposes renewal, notice period and dates, each with the sentence it comes from.'},
+        {at:'API',hops:['api'],t:'Fixed rules read the same text. The sentence must be in the PDF, the value in the sentence, and model and rules must agree. If not, nothing is proposed.'},
+        {at:'Back to you',hops:['api','caddy','browser'],t:'You see each proposal next to its sentence.'},
+        {at:'MySQL',hops:['browser','caddy','api','mysql'],t:'It is saved to the contract only when a person confirms it.'}],
+      ask:[
+        {at:'Browser to API',hops:['browser','caddy','api'],t:'You ask a question about your company’s contracts.'},
+        {at:'ML service',hops:['api','ml'],t:'The API passes it to the Python service, which is reachable only inside the server.'},
+        {at:'MySQL, read only',hops:['ml','mysql','ml'],t:'The service reads the data with a database account that cannot change anything.'},
+        {at:'Ollama',hops:['ml','ollama','ml'],t:'A local model writes the answer. It runs on the server through Ollama.'},
+        {at:'Back to you',hops:['ml','api','caddy','browser'],t:'The answer comes back to you.'}]
+    };
+    const map=document.getElementById('map'),sig=document.getElementById('sig'),list=document.getElementById('steps'),replay=document.getElementById('replay');
+    const btns=[...document.querySelectorAll('.scen button')];
+    const node=id=>document.getElementById('n-'+id);
+    const edge=(a,b)=>{let p=document.getElementById(`e-${a}-${b}`);if(p)return{p,rev:false};p=document.getElementById(`e-${b}-${a}`);return p?{p,rev:true}:null};
+    const center=id=>{const m=node(id).transform.baseVal[0].matrix;return{x:m.e,y:m.f}};
+    let run=0,cur='login';
+    const clear=()=>{map.querySelectorAll('.lit,.now,.dim').forEach(e=>e.classList.remove('lit','now','dim'))};
+    const usedNodes=s=>new Set(S[s].flatMap(st=>st.hops));
+    const render=s=>{list.innerHTML=S[s].map(st=>`<li><b>${st.at}</b>${st.t}</li>`).join('');
+      clear();const used=usedNodes(s);map.querySelectorAll('.nodes>g').forEach(g=>{if(!used.has(g.id.slice(2)))g.classList.add('dim')})};
+    const showAll=s=>{const items=[...list.children];items.forEach(li=>li.classList.add('done'));
+      S[s].forEach(st=>{st.hops.forEach((h,i)=>{node(h).classList.add('lit');if(i){const e=edge(st.hops[i-1],h);e&&e.p.classList.add('lit')}})});replay.classList.add('show')};
+    const wait=ms=>new Promise(r=>setTimeout(r,ms));
+    const travel=(a,b,id)=>new Promise(res=>{const e=edge(a,b);if(!e||!map.getBBox().width){res();return}
+      const L=e.p.getTotalLength(),dur=Math.max(380,L/0.42),t0=performance.now();e.p.classList.add('lit');
+      const f=now=>{if(id!==run){res();return}const k=Math.min((now-t0)/dur,1),ease=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+        const pt=e.p.getPointAtLength(e.rev?L*(1-ease):L*ease);sig.setAttribute('cx',pt.x);sig.setAttribute('cy',pt.y);
+        if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)});
+    const play=async s=>{const id=++run;render(s);replay.classList.remove('show');
+      if(reduce){showAll(s);return}
+      const items=[...list.children],visible=!!map.getBBox().width&&getComputedStyle(map).display!=='none';
+      const c=center(S[s][0].hops[0]);sig.setAttribute('cx',c.x);sig.setAttribute('cy',c.y);sig.classList.toggle('on',visible);
+      for(let i=0;i<S[s].length;i++){if(id!==run)return;
+        const st=S[s][i];items.forEach((li,j)=>{li.classList.toggle('now',j===i);if(j<i)li.classList.add('done')});
+        map.querySelectorAll('.now').forEach(g=>g.classList.remove('now'));
+        node(st.hops[0]).classList.add('lit','now');
+        if(visible){for(let h=1;h<st.hops.length;h++){await travel(st.hops[h-1],st.hops[h],id);if(id!==run)return;
+            map.querySelectorAll('.now').forEach(g=>g.classList.remove('now'));node(st.hops[h]).classList.add('lit','now')}
+          await wait(st.hops.length===1?1600:900)}
+        else await wait(2200)}
+      if(id!==run)return;items.forEach(li=>{li.classList.remove('now');li.classList.add('done')});
+      map.querySelectorAll('.now').forEach(g=>g.classList.remove('now'));sig.classList.remove('on');replay.classList.add('show')};
+    const choose=s=>{cur=s;btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));play(s)};
+    btns.forEach(b=>b.addEventListener('click',()=>choose(b.dataset.s)));
+    replay.addEventListener('click',()=>play(cur));
+    render(cur);
+    let started=false;
+    new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;play(cur)}},{threshold:.35}).observe(document.getElementById('how'));
   }
 }
 </script>
