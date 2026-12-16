@@ -98,7 +98,7 @@ export const tour = {
   },
 };
 
-export type NodeId = "browser" | "caddy" | "web" | "api" | "redis" | "mysql" | "files" | "clamav" | "ollama" | "ml";
+export type NodeId = "browser" | "caddy" | "web" | "api" | "redis" | "mysql" | "files" | "clamav" | "ollama";
 
 export type TraceStep = { at: Localized; hops: NodeId[]; text: Localized };
 
@@ -110,8 +110,8 @@ export const trace = {
   ),
   actionsLabel: L("Actions", "Azioni"),
   mapLabel: L(
-    "BCM architecture: browser, Caddy, web app, Spring Boot API, Redis, MySQL, file storage, ClamAV, Ollama and a Python service.",
-    "Architettura di BCM: browser, Caddy, web app, API Spring Boot, Redis, MySQL, archivio dei file, ClamAV, Ollama e un servizio Python.",
+    "BCM architecture: browser, Caddy, web app, Spring Boot API, Redis, MySQL, file storage, ClamAV and Ollama.",
+    "Architettura di BCM: browser, Caddy, web app, API Spring Boot, Redis, MySQL, archivio dei file, ClamAV e Ollama.",
   ),
   replay: L("Play again", "Riproduci"),
   nodes: {
@@ -124,7 +124,6 @@ export const trace = {
     files: [L("Files", "File"), L("PDFs, invoices", "PDF, fatture")],
     clamav: [L("ClamAV", "ClamAV"), L("virus scan", "antivirus")],
     ollama: [L("Ollama", "Ollama"), L("local model", "modello locale")],
-    ml: [L("ML service", "Servizio ML"), L("Python, FastAPI", "Python, FastAPI")],
   } satisfies Record<NodeId, [Localized, Localized]>,
   scenarios: [
     {

@@ -13,10 +13,10 @@ type Props = {
   replayLabel: string;
 };
 
-// Node centres in the SVG (viewBox 760 x 450). Every node is 128 x 48.
+// Node centres in the SVG (viewBox 760 x 370). Every node is 128 x 48.
 const POS: Record<NodeId, [number, number]> = {
   browser: [74, 190], caddy: [240, 190], web: [420, 80], api: [420, 270],
-  redis: [640, 40], mysql: [640, 112], files: [640, 184], clamav: [640, 256], ollama: [640, 328], ml: [640, 400],
+  redis: [640, 40], mysql: [640, 112], files: [640, 184], clamav: [640, 256], ollama: [640, 328],
 };
 
 // Hand-routed connections, as drawn from BCM's production compose file.
@@ -29,7 +29,6 @@ const EDGES: Record<string, string> = {
   "api-files": "M484 270 H540 V184 H576",
   "api-clamav": "M484 270 H540 V256 H576",
   "api-ollama": "M484 270 H540 V328 H576",
-  "api-ml": "M484 270 H540 V400 H576",
 };
 
 type Status = "now" | "done" | "";
@@ -181,7 +180,7 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
         ))}
       </div>
       <div className="trace-grid">
-        <svg className="map" ref={mapRef} viewBox="0 0 760 450" role="img" aria-label={mapLabel}>
+        <svg className="map" ref={mapRef} viewBox="0 0 760 370" role="img" aria-label={mapLabel}>
           <g className="edges">
             {Object.entries(EDGES).map(([k, d]) => (
               <path
