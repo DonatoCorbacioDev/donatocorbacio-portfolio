@@ -1,19 +1,19 @@
 import type { Localized } from "@/content/profile";
 
-// Homepage copy in both languages. Provisional wording: the structure is
-// approved, the text will be rewritten together with LinkedIn and the CV.
-// Every technical claim here is checked against the BCM repositories.
+// Homepage copy in both languages. Positioning (2026-12-16): software that
+// holds up in production, with AI a person can check. Every technical claim
+// here is checked against the BCM repositories.
 
 const L = (en: string, it: string): Localized => ({ en, it });
 
 export const hero = {
   status: L("Open to developer roles and collaborations", "Disponibile per ruoli da sviluppatore e collaborazioni"),
-  lines: [L("I build backend software in Java", "Sviluppo software backend in Java"), L("and AI features in Python.", "e funzioni di AI in Python.")],
+  lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI che una persona verifica.")],
   lede: L(
-    "I'm Donato Corbacio, software developer. I design APIs, data and security with Spring Boot, and I put machine learning and local language models into software people use.",
-    "Sono Donato Corbacio, sviluppatore software. Progetto API, dati e sicurezza con Spring Boot, e porto il machine learning e i modelli linguistici locali dentro software che le persone usano.",
+    "I'm Donato Corbacio, software developer. I build backends in Java and Spring Boot, with security and tests, and I use Python to measure machine learning and local language models before they reach real users.",
+    "Sono Donato Corbacio, sviluppatore software. Costruisco backend in Java e Spring Boot, con sicurezza e test, e uso Python per misurare machine learning e modelli linguistici locali prima che arrivino agli utenti.",
   ),
-  ledeStrong: L("BCM, my contract manager, does both, and it runs online.", "BCM, il mio gestionale dei contratti, fa entrambe le cose, ed è online."),
+  ledeStrong: L("BCM, my contract manager, is online and shows how.", "BCM, il mio gestionale dei contratti, è online e mostra come."),
   primary: L("See how BCM works", "Scopri come funziona BCM"),
   demo: L("Open the live demo", "Apri la demo"),
   stageLabel: L("Screens from BCM", "Schermate di BCM"),
@@ -226,8 +226,8 @@ export const about = {
       "Sono uno sviluppatore software di Monopoli, vicino a Bari. Ho studiato informatica all'Università di Bari, poi ho approfondito Python e l'AI generativa.",
     ),
     L(
-      "Before software I spent eight years as a mechatronics technician. Finding the cause of a fault before replacing parts is still how I approach a bug.",
-      "Prima del software ho lavorato otto anni come tecnico meccatronico. Trovare la causa di un guasto prima di sostituire i pezzi è ancora il mio modo di affrontare un bug.",
+      "Before software I spent eight years as a mechatronics technician, working directly with customers. I know how a technical business runs day to day, and finding the cause of a fault before replacing parts is still how I approach a bug.",
+      "Prima del software ho lavorato otto anni come tecnico meccatronico, a contatto diretto con i clienti. So come funziona ogni giorno un'azienda tecnica, e trovare la causa di un guasto prima di sostituire i pezzi è ancora il mio modo di affrontare un bug.",
     ),
   ],
   timelineLabel: L("Work and study", "Lavoro e studio"),
@@ -242,8 +242,8 @@ export const about = {
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "Hiring a developer, or have a project in mind? Write to me on LinkedIn and we can set up a call on Google Meet.",
-    "Cerchi uno sviluppatore, o hai un progetto in mente? Scrivimi su LinkedIn e fissiamo una chiamata su Google Meet.",
+    "Hiring a developer, or need software or an automation for your company? Write to me on LinkedIn and we can set up a call on Google Meet.",
+    "Cerchi uno sviluppatore, o ti serve un software o un'automazione per la tua azienda? Scrivimi su LinkedIn e fissiamo una chiamata su Google Meet.",
   ),
   linkedin: L("Message me on LinkedIn", "Scrivimi su LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),
