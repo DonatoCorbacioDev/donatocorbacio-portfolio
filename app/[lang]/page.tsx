@@ -150,7 +150,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <li key={i}>
                   <h3>{t(s.title, lang)}</h3>
                   <p>{t(s.text, lang)}</p>
-                  <p className="srv-proof"><b>{t(services.proofLabel, lang)}:</b> {t(s.proof, lang)}</p>
+                  <p className="srv-proof"><b>{t(s.label, lang)}:</b> {t(s.proof, lang)}</p>
                 </li>
               ))}
             </ul>

@@ -106,7 +106,7 @@ export const trace = {
   title: L("Follow a request through BCM", "Segui una richiesta dentro BCM"),
   intro: L(
     "Pick an action and follow it through the real production setup, which runs on a single cloud server.",
-    "Scegli un'azione e seguila dentro la configurazione reale di produzione, che gira su un unico server cloud.",
+    "Scegli un'azione e guarda il percorso che fa nella configurazione reale di produzione, su un unico server cloud.",
   ),
   actionsLabel: L("Actions", "Azioni"),
   mapLabel: L(
@@ -153,7 +153,7 @@ export const trace = {
       steps: [
         { at: L("Files", "File"), hops: ["api", "files", "api"], text: L("The API reads the text of the stored PDF, with OCR for scanned pages.", "L'API legge il testo del PDF salvato, con l'OCR per le pagine scansionate.") },
         { at: L("Ollama", "Ollama"), hops: ["api", "ollama", "api"], text: L("A model running on the same server suggests renewal, notice period and dates, quoting the clause for each.", "Un modello in esecuzione sullo stesso server suggerisce rinnovo, preavviso e date, citando la clausola di ciascuno.") },
-        { at: L("API", "API"), hops: ["api"], text: L("Meanwhile fixed rules read the same text: the quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.", "Intanto delle regole fisse leggono lo stesso testo: la citazione deve esistere nel PDF e contenere il valore, e se regole e modello non coincidono il campo resta vuoto.") },
+        { at: L("API", "API"), hops: ["api"], text: L("Meanwhile fixed rules read the same text: the quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.", "Nel frattempo alcune regole fisse controllano lo stesso testo: la citazione deve trovarsi nel PDF e contenere il valore. Se regole e modello non sono d'accordo, il campo resta vuoto.") },
         { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("The suggestions appear on screen, each with its quote.", "I suggerimenti compaiono a schermo, ognuno con la sua citazione.") },
         { at: L("MySQL", "MySQL"), hops: ["browser", "caddy", "api", "mysql"], text: L("Saving happens only after someone confirms.", "Il salvataggio avviene solo dopo una conferma umana.") },
       ],
@@ -200,7 +200,7 @@ export const pillars = {
           name: L("BCM", "BCM"),
           text: L(
             "The contract reading now in production was chosen in Python notebooks, on real contracts never seen during development.",
-            "La lettura dei contratti oggi in produzione è stata scelta in notebook Python, su contratti reali mai visti durante lo sviluppo.",
+            "Il metodo che oggi legge i contratti in produzione l'ho scelto in notebook Python, provandolo su contratti reali mai visti durante lo sviluppo.",
           ),
         },
         {
@@ -217,8 +217,8 @@ export const pillars = {
   ],
 };
 
-// For small companies and technical firms. Each offer points to something BCM
-// really does (checked 2026-12-16 against content/bcm.ts). No prices here:
+// For small companies and technical firms. Each offer points to something a
+// public project really does (checked 2026-12-16 against content/bcm.ts). No prices here:
 // they belong to the future DonatoLayer site.
 export const services = {
   title: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
@@ -230,7 +230,6 @@ export const services = {
     "I also work with web agencies and software houses, as extra hands on backend, integrations and AI.",
     "Lavoro anche con agenzie web e software house, come supporto su backend, integrazioni e AI.",
   ),
-  proofLabel: L("In BCM", "In BCM"),
   items: [
     {
       title: L("Deadlines and documents under control", "Scadenze e documenti sotto controllo"),
@@ -238,6 +237,7 @@ export const services = {
         "Contracts, automatic renewals and supplier invoices in one place, with a reminder before it is too late.",
         "Contratti, rinnovi taciti e fatture dei fornitori in un unico posto, con un avviso prima che sia troppo tardi.",
       ),
+      label: L("In BCM", "In BCM"),
       proof: L(
         "the last day to cancel each contract is worked out for you, and every invoice is checked against its contract.",
         "l'ultimo giorno per disdire ogni contratto viene calcolato da solo, e ogni fattura viene confrontata con il suo contratto.",
@@ -249,6 +249,7 @@ export const services = {
         "Data moves on its own between management software, electronic invoices and spreadsheets, instead of being copied by hand.",
         "I dati passano da soli tra gestionale, fatture elettroniche e fogli di calcolo, invece di essere ricopiati a mano.",
       ),
+      label: L("In BCM", "In BCM"),
       proof: L(
         "FatturaPA e-invoices are read, validated and matched to the right contract without retyping anything.",
         "le fatture elettroniche FatturaPA vengono lette, validate e abbinate al contratto giusto senza ricopiare niente.",
@@ -257,12 +258,25 @@ export const services = {
     {
       title: L("Documents read by AI, inside your company", "Documenti letti dall'AI, dentro l'azienda"),
       text: L(
-        "An AI model running on your own server reads PDFs and pulls out the information you need. Documents never leave the company, and a person confirms every value.",
-        "Un modello di AI che gira su un server della tua azienda legge i PDF e ne estrae le informazioni che ti servono. I documenti non escono dall'azienda e una persona conferma ogni dato.",
+        "An AI model running on your own server reads PDFs and pulls out the information you need. Documents never leave the company, you don't pay a cloud service for every page, and a person confirms every value.",
+        "Un modello di AI che gira su un server della tua azienda legge i PDF e ne estrae le informazioni che ti servono. I documenti non escono dall'azienda, non paghi un servizio cloud per ogni pagina letta e una persona conferma ogni dato.",
       ),
+      label: L("In BCM", "In BCM"),
       proof: L(
         "a local model reads each contract and proposes its dates; nothing is saved until the administrator approves.",
         "un modello locale legge ogni contratto e ne propone le date; niente viene salvato finché l'amministratore non approva.",
+      ),
+    },
+    {
+      title: L("Forecasts from the data you already have", "Previsioni dai dati che hai già"),
+      text: L(
+        "Sales, orders or consumption: a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.",
+        "Vendite, ordini o consumi: un modello impara dallo storico e stima cosa servirà nei prossimi mesi, così acquisti e magazzino si pianificano sui numeri.",
+      ),
+      label: L("In the sales project", "Nel progetto sulle vendite"),
+      proof: L(
+        "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.",
+        "previsioni di vendita per negozi, dai dati grezzi a un servizio pronto all'uso, con il codice pubblico su GitHub.",
       ),
     },
   ],
