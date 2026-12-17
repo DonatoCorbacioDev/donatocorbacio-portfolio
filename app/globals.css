@@ -198,6 +198,9 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .map .nodes g.dim{opacity:.72;transition:opacity .3s}
 .sig{fill:#fff;filter:drop-shadow(0 0 6px var(--accent)) drop-shadow(0 0 14px var(--accent));opacity:0;transition:opacity .2s}
 .sig.on{opacity:1}
+.sig{transform-box:fill-box;transform-origin:center}
+.sig.wait{animation:sig-wait 1s ease-in-out infinite}
+@keyframes sig-wait{50%{scale:1.45}}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:s}
 .steps li{position:relative;padding:14px 16px 14px 48px;border-radius:12px;color:#8FA6C2;font-size:16px;line-height:1.5;transition:background-color .3s,color .3s;counter-increment:s}
 .steps li::before{content:counter(s);position:absolute;left:14px;top:15px;width:22px;height:22px;border-radius:50%;border:1px solid rgba(186,210,240,.35);display:grid;place-items:center;font-size:12px;font-weight:600;transition:background-color .3s,border-color .3s,color .3s}

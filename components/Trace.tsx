@@ -100,6 +100,11 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
 
     const visible = getComputedStyle(map).display !== "none";
     const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    // Where the signal is now. Edges stop at the border of each box, so the
+    // signal crosses the box in a straight line before taking the next edge,
+    // all at one constant speed: it never jumps from one side to the other.
+    let at: [number, number] = POS[list[0].hops[0]];
+    const SPEED = 0.6; // SVG units per millisecond
     const travel = (a: NodeId, b: NodeId) =>
       new Promise<void>((res) => {
         const e = edgeOf(a, b);
@@ -108,17 +113,32 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
         litEdges.add(e.key);
         push(a);
         const len = p.getTotalLength();
-        // Constant speed on every segment, so the signal moves at one even pace.
-        const dur = len / 0.6;
+        const from = at;
+        const st = p.getPointAtLength(e.rev ? len : 0);
+        const gap = Math.hypot(st.x - from[0], st.y - from[1]);
+        const total = gap + len;
+        const dur = total / SPEED;
         const t0 = performance.now();
         const frame = (now: number) => {
           if (cancelled) return res();
           const k = Math.min((now - t0) / dur, 1);
-          const pt = p.getPointAtLength(e.rev ? len * (1 - k) : len * k);
-          sig.setAttribute("cx", String(pt.x));
-          sig.setAttribute("cy", String(pt.y));
+          const d = k * total;
+          let x: number, y: number;
+          if (d < gap) {
+            x = from[0] + ((st.x - from[0]) * d) / gap;
+            y = from[1] + ((st.y - from[1]) * d) / gap;
+          } else {
+            const pt = p.getPointAtLength(e.rev ? len - (d - gap) : d - gap);
+            x = pt.x;
+            y = pt.y;
+          }
+          sig.setAttribute("cx", String(x));
+          sig.setAttribute("cy", String(y));
           if (k < 1) requestAnimationFrame(frame);
-          else res();
+          else {
+            at = [x, y];
+            res();
+          }
         };
         requestAnimationFrame(frame);
       });
@@ -141,7 +161,10 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
             litNodes.add(s.hops[h]);
             push(s.hops[h]);
           }
+          // A gentle pulse while the step is read, so the pause looks like work.
+          sig.classList.add("wait");
           await wait(s.hops.length === 1 ? 1300 : 750);
+          sig.classList.remove("wait");
         } else {
           await wait(2200);
         }
@@ -149,7 +172,7 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
       if (cancelled) return;
       setSteps(list.map(() => "done"));
       push(null);
-      sig.classList.remove("on");
+      sig.classList.remove("on", "wait");
       setFinished(true);
     })();
 
