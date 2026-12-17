@@ -220,7 +220,14 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
               </li>
             ))}
           </ol>
-          <button className={`replay${finished ? " show" : ""}`} type="button" onClick={() => start(cur)} tabIndex={finished ? 0 : -1}>
+          <button className={`replay${finished ? " show" : ""}`} type="button" onClick={() => {
+              // The button hides while the run plays, so focus moves to the
+              // action being replayed instead of staying on a hidden control.
+              wrapRef.current?.querySelector<HTMLButtonElement>('.scen [aria-pressed="true"]')?.focus();
+              start(cur);
+            }}
+            tabIndex={finished ? 0 : -1}
+          >
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
               <path d="M2.5 8a5.5 5.5 0 1 0 1.7-4" />
               <path d="M2.5 2.5v3h3" />

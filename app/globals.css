@@ -139,6 +139,7 @@ h1 .ln>span{display:inline-block}
 .menu-btn[aria-expanded="true"] .bars::before{transform:translateY(5px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] .bars::after{transform:translateY(-5px) rotate(-45deg)}
 .top.menu-open{background:var(--hero);color:var(--hero-ink);box-shadow:none}
+.top.menu-open :focus-visible{outline-color:var(--accent)}
 .mnav{display:grid;max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain;padding:8px 20px 20px;background:var(--hero);color:var(--hero-ink);box-shadow:0 1px 0 var(--b2-line)}
 .mnav[hidden]{display:none}
 .mnav a{padding:14px 4px;font-size:18px;text-decoration:none;border-bottom:1px solid var(--b2-line)}
