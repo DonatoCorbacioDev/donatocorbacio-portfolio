@@ -119,28 +119,7 @@ h1 .ln>span{display:inline-block}
 }
 
 
-/* custom cursor: fine pointers only, added by script */
-.cur-on,.cur-on *{cursor:none!important}
-.cur-dot,.cur-ring,.cur-ripple{position:fixed;left:0;top:0;pointer-events:none;z-index:100;color:var(--cur,#fff)}
-.cur-dot,.cur-ring{opacity:0;transition:opacity .2s,color .2s}
-.cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
-.cur-dot{width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:currentColor;transition:opacity .2s,color .2s,scale .2s var(--ease)}
-.cur-ring{width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1.5px solid currentColor;transition:opacity .2s,color .2s,width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background-color .3s,border-radius .35s var(--ease),border-width .2s}
-.cur-ring svg{position:absolute;inset:-1.5px;width:calc(100% + 3px);height:calc(100% + 3px);overflow:visible;transition:opacity .25s,rotate .45s var(--ease)}
-.cur-ring line{stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linecap:round}
-.cur-ring.hot{width:58px;height:58px;margin:-29px 0 0 -29px;background:color-mix(in srgb,currentColor 14%,transparent)}
-.cur-ring.hot svg{rotate:45deg;opacity:0}
-.cur-ring.hot+.cur-dot,.cur-ring.text+.cur-dot{scale:0}
-.cur-ring.shot{width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:16px}
-.cur-ring.shot svg{rotate:45deg}
-.cur-ring.text{width:2.5px;height:var(--th,28px);margin:calc(var(--th,28px)/-2) 0 0 -1px;border-radius:2px;border-width:0;background:currentColor}
-.cur-ring.text svg{opacity:0}
-.cur-ring.down{width:24px;height:24px;margin:-12px 0 0 -12px}
-.cur-ripple{width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1.5px solid currentColor;animation:ripple .55s var(--ease) forwards}
-@keyframes ripple{from{opacity:.8;scale:.4}to{opacity:0;scale:2.2}}
-.cur-out .cur-dot,.cur-out .cur-ring{opacity:0}
-
-/* magnetic buttons and parallax */
+/* hero parallax */
 .btn{transition:transform .35s var(--ease),box-shadow .2s,background-color .2s}
 .ai{translate:calc(var(--px,0)*16px) calc(var(--py,0)*12px + var(--sy,0)*-70px);transition:translate .5s var(--ease)}
 .phone{translate:calc(var(--px,0)*22px) calc(var(--py,0)*14px + var(--sy,0)*-110px);transition:translate .5s var(--ease)}

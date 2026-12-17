@@ -3,7 +3,6 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import Cursor from "@/components/Cursor";
 import TocSpy from "@/components/TocSpy";
 import { BrowserChrome } from "@/components/BrowserChrome";
 import { getDictionary } from "@/content/dictionaries";
@@ -212,7 +211,6 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
         </section>
       </main>
       <Footer lang={lang} />
-      <Cursor />
       <TocSpy />
     </>
   );

@@ -4,7 +4,6 @@ import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
-import Cursor from "@/components/Cursor";
 import { getDictionary } from "@/content/dictionaries";
 import { about, contact, pillars, services, tour, trace, type NodeId } from "@/content/home";
 import { demoLanguageNote, demoUrl, education, experiences, site, type Period } from "@/content/profile";
@@ -197,7 +196,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </section>
       </main>
       <Footer lang={lang} />
-      <Cursor />
     </>
   );
 }
