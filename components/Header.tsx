@@ -82,9 +82,10 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     <header ref={ref} className={`top${open ? " menu-open" : ""}`}>
       <div className="wrap">
         <a className="brand" href={`/${lang}/`}>
-          <span className="mark" aria-hidden="true">
-            <span>DC</span>
-          </span>
+          <svg className="mark" viewBox="12 10 40 44" aria-hidden="true" focusable="false">
+            <path d="M17 14h12a18 18 0 0 1 0 36H17z" />
+            <path className="mark-c" d="M37.45 27.05a7 7 0 1 0 0 9.9" />
+          </svg>
           {person.name}
         </a>
         <nav className="nav" aria-label={dict.mainNav}>
