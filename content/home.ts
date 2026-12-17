@@ -285,7 +285,6 @@ export const services = {
     "Tell me on LinkedIn what takes up the most time in your company: I'll tell you whether it can be automated, and how.",
     "Raccontami su LinkedIn cosa fa perdere più tempo nella tua azienda: ti dico se si può automatizzare, e come.",
   ),
-  cta: L("Write to me on LinkedIn", "Scrivimi su LinkedIn"),
 };
 
 export const about = {

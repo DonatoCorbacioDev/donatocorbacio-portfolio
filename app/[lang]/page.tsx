@@ -170,7 +170,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <p>{t(services.intro, lang)}</p>
               <p>{t(services.partners, lang)}</p>
               <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
-              <a className="btn b-ink" href={site.linkedin}>{t(services.cta, lang)}</a>
             </div>
             <ul className="srv-list">
               {services.items.map((s, i) => (
