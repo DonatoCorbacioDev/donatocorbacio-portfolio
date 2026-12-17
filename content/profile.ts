@@ -143,7 +143,7 @@ export const education: Education[] = [
 ];
 
 // Shown next to the demo on non-Italian pages: the app itself is in Italian.
-export const demoLanguageNote = L("The demo screens are in Italian: BCM is built for Italian companies.", "La demo è in italiano: BCM è pensato per le aziende italiane.");
+export const demoLanguageNote = L("The demo app is in Italian: BCM is built for Italian companies.", "La demo è in italiano: BCM è pensato per le aziende italiane.");
 
 // The BCM demo exists in Italian and English: Italian pages open the Italian
 // one, every other language the English one.

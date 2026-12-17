@@ -57,11 +57,17 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     const onFocusOut = (e: FocusEvent) => {
       if (!top.contains(e.relatedTarget as Node | null)) setOpen(false);
     };
+    // Widening the window to the desktop layout closes the menu, so the panel
+    // never stays open under the desktop navigation.
+    const desktop = matchMedia("(min-width:1024px)");
+    const onDesktop = () => desktop.matches && setOpen(false);
     addEventListener("keydown", onKey);
     top.addEventListener("focusout", onFocusOut);
+    desktop.addEventListener("change", onDesktop);
     return () => {
       removeEventListener("keydown", onKey);
       top.removeEventListener("focusout", onFocusOut);
+      desktop.removeEventListener("change", onDesktop);
     };
   }, [open]);
 
