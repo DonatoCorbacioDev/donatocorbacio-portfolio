@@ -5,6 +5,7 @@ import type { Dictionary } from "@/content/dictionaries";
 import type { Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
 import Social from "@/components/Social";
+import Flag from "@/components/Flag";
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
 // `contactOnPage` is true when the page has its own #contact section.
@@ -73,7 +74,8 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     { href: contactOnPage ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (
-    <a href={`/${other}/${path}`} hrefLang={other} lang={other}>
+    <a className="lang" href={`/${other}/${path}`} hrefLang={other} lang={other}>
+      <Flag code={other} />
       {dict.languageSwitch.label}
     </a>
   );
@@ -82,9 +84,13 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     <header ref={ref} className={`top${open ? " menu-open" : ""}`}>
       <div className="wrap">
         <a className="brand" href={`/${lang}/`}>
-          <svg className="mark" viewBox="12 10 40 44" aria-hidden="true" focusable="false">
-            <path d="M17 14h12a18 18 0 0 1 0 36H17z" />
-            <path className="mark-c" d="M37.45 27.05a7 7 0 1 0 0 9.9" />
+          <svg className="mark" viewBox="4 8 56 48" aria-hidden="true" focusable="false">
+            <mask id="mark-cut">
+              <rect x="0" y="0" width="64" height="64" fill="#fff" />
+              <path d="M48 20.5a14 14 0 1 0 0 23" fill="none" stroke="#000" strokeWidth="13" />
+            </mask>
+            <path d="M8 12h14a20 20 0 0 1 0 40H8z" mask="url(#mark-cut)" />
+            <path className="mark-c" d="M48 20.5a14 14 0 1 0 0 23" />
           </svg>
           {person.name}
         </a>
