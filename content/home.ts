@@ -7,7 +7,7 @@ import type { Localized } from "@/content/profile";
 const L = (en: string, it: string): Localized => ({ en, it });
 
 export const hero = {
-  status: L("Open to developer roles and projects, on-site, hybrid or remote", "Disponibile per ruoli da sviluppatore e progetti, in sede, ibrido o da remoto"),
+  status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile come dipendente o in partita IVA, in sede, ibrido o da remoto"),
   lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
   lede: L(
     "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",

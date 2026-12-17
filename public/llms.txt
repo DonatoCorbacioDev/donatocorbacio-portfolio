@@ -1,6 +1,6 @@
 # Donato Corbacio
 
-> Software developer in Monopoli (Bari), Italy. Builds Java and Spring Boot backends with security and tests, and applies machine learning and local language models in Python. Open to developer roles (on-site, hybrid or remote) and to software projects for companies.
+> Software developer in Monopoli (Bari), Italy. Builds Java and Spring Boot backends with security and tests, and applies machine learning and local language models in Python. Open to developer roles, as an employee or freelancer (on-site, hybrid or remote), and to software projects for companies.
 
 ## Site
 
