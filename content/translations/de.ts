@@ -40,7 +40,7 @@ const de: Record<string, string> = {
   "Software that holds up in production,":
     "Software, die im Produktivbetrieb zuverlässig läuft,",
   "with AI a person can check.":
-    "mit einer KI, die ein Mensch prüft.",
+    "mit KI-Ergebnissen, die ein Mensch prüft.",
   "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
     "Ich bin Donato Corbacio, Softwareentwickler. Ich baue Backends mit Java und Spring Boot, mit Sicherheit und Tests von Anfang an. Mit Python arbeite ich an Machine Learning und lokalen Sprachmodellen und messe, wie gut sie funktionieren, bevor sie bei den Nutzern ankommen.",
   "BCM, my contract manager, is live: try the demo.":
@@ -270,7 +270,7 @@ const de: Record<string, string> = {
   "Forecasts from the data you already have":
     "Prognosen aus den Daten, die Sie schon haben",
   "Sales, orders or consumption: a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.":
-    "Umsätze, Bestellungen oder Verbrauch: Ein Modell lernt aus Ihrer Historie und schätzt, was die kommenden Monate brauchen, damit Einkauf und Lager auf Zahlen geplant werden.",
+    "Umsätze, Bestellungen oder Verbrauch: Ein Modell lernt aus Ihrer Historie und schätzt, was die kommenden Monate brauchen, damit Sie Einkauf und Lager auf Basis von Zahlen planen können.",
   "In the sales project":
     "Im Umsatzprojekt",
   "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.":
@@ -285,8 +285,8 @@ const de: Record<string, string> = {
     "Donato Corbacio",
   "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme. I live in Monopoli.":
     "Ich habe einen Abschluss in Informatik und Technologien der Softwareproduktion an der Universität Bari. Danach habe ich mich mit einer IFTS-Weiterbildung auf Python und generative KI spezialisiert. Ich lebe in Monopoli.",
-  "Before software I spent eight years as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.":
-    "Vor der Software habe ich acht Jahre als Mechatroniker gearbeitet, jeden Tag im Kontakt mit Kunden. Daher kommen zwei Gewohnheiten: verstehen, wie ein technischer Betrieb wirklich arbeitet, und erst die Ursache eines Fehlers suchen, bevor man Teile tauscht. So gehe ich bis heute mit Bugs um.",
+  "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.":
+    "Vor der Software, von 2011 bis 2020, habe ich als Mechatroniker gearbeitet, jeden Tag im Kontakt mit Kunden. Daher kommen zwei Gewohnheiten: verstehen, wie ein technischer Betrieb wirklich arbeitet, und die Ursache eines Fehlers suchen, bevor man Teile tauscht. So gehe ich bis heute mit Bugs um.",
   "Work and study":
     "Beruf und Ausbildung",
   "now":
@@ -587,8 +587,6 @@ const de: Record<string, string> = {
     "Datenschutzerklärung von Cloudflare",
   "The demo screens are in Italian: BCM is built for Italian companies.":
     "Die Demo ist auf Italienisch: BCM ist für italienische Unternehmen gebaut.",
-  "Languages: Italian (native), English (B1).":
-    "Sprachen: Italienisch (Muttersprache), Englisch (B1).",
 };
 
 export default de;

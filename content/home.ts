@@ -296,11 +296,10 @@ export const about = {
       "Sono laureato in Informatica e Tecnologie per la Produzione del Software all'Università di Bari. Dopo la laurea ho scelto di specializzarmi in Python e AI generativa con un percorso IFTS. Vivo a Monopoli.",
     ),
     L(
-      "Before software I spent eight years as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.",
-      "Prima del software ho fatto per otto anni il tecnico meccatronico, a contatto con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica e cercare la causa di un guasto prima di cambiare i pezzi, che è ancora il modo in cui affronto i bug.",
+      "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.",
+      "Prima del software, dal 2011 al 2020, ho fatto il tecnico meccatronico, a contatto con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica e cercare la causa di un guasto prima di cambiare i pezzi, che è ancora il modo in cui affronto i bug.",
     ),
   ],
-  languages: L("Languages: Italian (native), English (B1).", "Lingue: italiano (madrelingua), inglese (B1)."),
   timelineLabel: L("Work and study", "Lavoro e studio"),
   now: L("now", "oggi"),
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), internship: L("Internship", "Tirocinio"), study: L("Study", "Studio") },

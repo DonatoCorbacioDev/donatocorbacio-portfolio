@@ -146,7 +146,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               )}
               <h2 id="about-t">{t(about.title, lang)}</h2>
               {about.paragraphs.map((p, i) => <p key={i}>{t(p, lang)}</p>)}
-              <p className="langs-spoken">{t(about.languages, lang)}</p>
             </div>
             <ol className="tl" aria-label={t(about.timelineLabel, lang)}>
               {timeline(lang).map((r) => (

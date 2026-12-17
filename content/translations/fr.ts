@@ -214,7 +214,7 @@ const fr: Record<string, string> = {
   "Backend with Java":
     "Backend en Java",
   "REST APIs with Spring Boot, careful security, automated tests, and the deployment that keeps it all running.":
-    "Des API REST avec Spring Boot, une sécurité soignée, des tests automatisés et le déploiement qui fait tout tourner.",
+    "Des API REST avec Spring Boot, une sécurité soignée, des tests automatisés et la mise en production.",
   "BCM":
     "BCM",
   "A Spring Boot API with JWT, roles, rate limits and data kept separate between companies, on MySQL with versioned migrations and tests that run against a real database with Testcontainers. I also wrote the front end, in React and Next.js.":
@@ -270,7 +270,7 @@ const fr: Record<string, string> = {
   "Forecasts from the data you already have":
     "Des prévisions à partir des données que vous avez déjà",
   "Sales, orders or consumption: a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.":
-    "Ventes, commandes ou consommations : un modèle apprend de votre historique et estime les besoins des prochains mois, pour planifier achats et stocks sur des chiffres.",
+    "Ventes, commandes ou consommations : un modèle apprend de votre historique et estime les besoins des prochains mois, pour planifier achats et stocks sur la base de chiffres concrets.",
   "In the sales project":
     "Dans le projet sur les ventes",
   "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.":
@@ -285,8 +285,8 @@ const fr: Record<string, string> = {
     "Donato Corbacio",
   "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme. I live in Monopoli.":
     "Je suis diplômé en informatique et technologies de production logicielle de l'Université de Bari. Après ma licence, j'ai choisi de me spécialiser en Python et en IA générative avec une formation IFTS. Je vis à Monopoli.",
-  "Before software I spent eight years as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.":
-    "Avant le logiciel, j'ai été pendant huit ans technicien mécatronicien, en contact avec les clients chaque jour. C'est de là que viennent deux habitudes : comprendre comment fonctionne vraiment une entreprise technique, et chercher la cause d'une panne avant de changer des pièces. C'est toujours ainsi que j'aborde les bugs.",
+  "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.":
+    "Avant le logiciel, de 2011 à 2020, j'ai été technicien mécatronicien, en contact avec les clients chaque jour. C'est de là que viennent deux habitudes : comprendre comment fonctionne vraiment une entreprise technique, et chercher la cause d'une panne avant de changer des pièces. C'est toujours ainsi que j'aborde les bugs.",
   "Work and study":
     "Parcours",
   "now":
@@ -496,7 +496,7 @@ const fr: Record<string, string> = {
   "Secrets":
     "Secrets",
   "Docker secrets, never environment variables or Git, with secret scanning on every push":
-    "Docker secrets, jamais de variables d'environnement ni Git, avec une recherche de secrets à chaque push",
+    "Docker secrets, jamais dans des variables d'environnement ni dans Git, avec une recherche de secrets à chaque push",
   "Personal data":
     "Données personnelles",
   "Full export under GDPR article 20, and company deletion confirmed by password, name and an emailed code, with 30 days to cancel":
@@ -587,8 +587,6 @@ const fr: Record<string, string> = {
     "Politique de confidentialité de Cloudflare",
   "The demo screens are in Italian: BCM is built for Italian companies.":
     "La démo est en italien : BCM est conçu pour les entreprises italiennes.",
-  "Languages: Italian (native), English (B1).":
-    "Langues : italien (langue maternelle), anglais (B1).",
 };
 
 export default fr;
