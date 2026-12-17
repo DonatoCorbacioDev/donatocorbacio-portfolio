@@ -1,4 +1,5 @@
 import { L } from "@/content/l10n";
+import type { Locale } from "@/lib/i18n";
 
 // Single source of truth for profile facts shown on the site.
 // Only verified information goes here. Anything still to confirm is
@@ -140,3 +141,9 @@ export const education: Education[] = [
     verified: false,
   },
 ];
+
+// The BCM demo exists in Italian and English: Italian pages open the Italian
+// one, every other language the English one.
+export function demoUrl(lang: Locale): string {
+  return lang === "it" ? site.liveDemo : `${site.liveDemo}/en`;
+}

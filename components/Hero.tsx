@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { hero } from "@/content/home";
-import { site } from "@/content/profile";
+import { demoUrl } from "@/content/profile";
 import { t, type Locale } from "@/lib/i18n";
 import HeroMotion from "@/components/HeroMotion";
 import { BrowserChrome } from "@/components/BrowserChrome";
@@ -39,7 +39,7 @@ export default function Hero({ lang }: { lang: Locale }) {
             {t(hero.primary, lang)}
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" /></svg>
           </a>
-          <a className="btn b2" href={site.liveDemo}>{t(hero.demo, lang)}</a>
+          <a className="btn b2" href={demoUrl(lang)}>{t(hero.demo, lang)}</a>
         </div>
       </div>
       <div className="stage" role="group" aria-label={t(hero.stageLabel, lang)}>

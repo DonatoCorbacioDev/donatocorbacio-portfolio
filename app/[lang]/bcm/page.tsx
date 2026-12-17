@@ -9,7 +9,7 @@ import { BrowserChrome } from "@/components/BrowserChrome";
 import { getDictionary } from "@/content/dictionaries";
 import { ai, architecture, intro, limits, meta, operations, outro, problem, product, security, toc } from "@/content/bcm";
 import { hero } from "@/content/home";
-import { person, site } from "@/content/profile";
+import { demoUrl, person, site } from "@/content/profile";
 import { ogImage, siteUrl } from "@/content/seo";
 import { type Locale, alternates, hasLocale, ogLocale, t } from "@/lib/i18n";
 import imgContracts from "@/assets/img/bcm-contracts.webp";
@@ -92,7 +92,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
             <h1 id="cs-t">{t(intro.title, lang)}</h1>
             <p className="lede">{t(intro.lede, lang)}</p>
             <div className="actions">
-              <a className="btn b1" href={site.liveDemo}>{t(intro.demo, lang)}</a>
+              <a className="btn b1" href={demoUrl(lang)}>{t(intro.demo, lang)}</a>
               <a className="btn b2" href={`${site.github}/bcm-v2-backend`}>{t(intro.code, lang)}</a>
             </div>
             <dl className="facts">
@@ -205,7 +205,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
             <h2 id="contact-t">{t(outro.title, lang)}</h2>
             <p>{t(outro.text, lang)}</p>
             <div className="actions">
-              <a className="btn b1" href={site.liveDemo}>{t(outro.demo, lang)}</a>
+              <a className="btn b1" href={demoUrl(lang)}>{t(outro.demo, lang)}</a>
               <a className="btn b2" href={site.linkedin}>{t(outro.linkedin, lang)}</a>
             </div>
           </div>
