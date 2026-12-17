@@ -36,15 +36,15 @@ const PillarIcon = ({ kind }: { kind: "server" | "nodes" }) =>
 function timeline(lang: Locale) {
   const now = t(about.now, lang);
   const work = experiences.filter((e) => e.verified).map((e) => ({
-    id: e.id, period: e.period, title: t(e.role, lang), kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
+    id: e.id, period: e.period, title: t(e.role, lang), text: e.highlights[0] ? t(e.highlights[0], lang) : "", kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
   }));
   const study = education.filter((e) => e.verified && e.id !== "diploma" && e.period).map((e) => ({
-    id: e.id, period: e.period as Period, title: t(e.title, lang), kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
+    id: e.id, period: e.period as Period, title: t(e.title, lang), text: "", kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
   }));
   const rows = [...work, ...study].sort((a, b) => (b.period.end ?? "9999").localeCompare(a.period.end ?? "9999"));
   return [
     { id: "bcm", when: "2025 – 2026", title: t(about.bcm.title, lang), kind: t(about.kinds.project, lang), text: t(about.bcm.text, lang), past: false },
-    ...rows.map((r) => ({ id: r.id, when: span(r.period, now), title: r.title, kind: r.kind, text: "", past: r.past })),
+    ...rows.map((r) => ({ id: r.id, when: span(r.period, now), title: r.title, kind: r.kind, text: r.text, past: r.past })),
   ];
 }
 
