@@ -152,6 +152,7 @@ export const trace = {
       id: "terms",
       label: L("Read the terms", "Leggi le condizioni"),
       steps: [
+        { at: L("Browser to API", "Dal browser all'API"), hops: ["browser", "caddy", "api"], text: L("You start from a contract that is already uploaded, and the request reaches the API.", "Parti da un contratto già caricato, e la richiesta arriva all'API.") },
         { at: L("Files", "File"), hops: ["api", "files", "api"], text: L("The API reads the text of the stored PDF, with OCR for scanned pages.", "L'API legge il testo del PDF salvato, con l'OCR per le pagine scansionate.") },
         { at: L("Ollama", "Ollama"), hops: ["api", "ollama", "api"], text: L("A model running on the same server suggests renewal, notice period and dates, quoting the clause for each.", "Un modello in esecuzione sullo stesso server suggerisce rinnovo, preavviso e date, citando la clausola di ciascuno.") },
         { at: L("API", "API"), hops: ["api"], text: L("Meanwhile fixed rules read the same text: the quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.", "Nel frattempo alcune regole fisse controllano lo stesso testo: la citazione deve trovarsi nel PDF e contenere il valore. Se regole e modello non sono d'accordo, il campo resta vuoto.") },

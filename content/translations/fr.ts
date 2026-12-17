@@ -587,6 +587,8 @@ const fr: Record<string, string> = {
     "Politique de confidentialité de Cloudflare",
   "The demo app is in Italian: BCM is built for Italian companies.":
     "La démo est en italien : BCM est conçu pour les entreprises italiennes.",
+  "You start from a contract that is already uploaded, and the request reaches the API.":
+    "Vous partez d'un contrat déjà téléversé, et la requête arrive à l'API.",
 };
 
 export default fr;
