@@ -37,6 +37,8 @@ figure{margin:0}
 a{color:inherit}
 /* brand arrow drawn by the system cursor, so it never lags; links keep the hand */
 html{cursor:url(/cursor.svg) 4 3,auto}
+/* high contrast or forced colours: give back the system cursor and its own settings */
+@media (forced-colors:active),(prefers-contrast:more){html{cursor:auto}}
 button,[role=tab],summary,label[for]{cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 .top.solid :focus-visible,.skip:focus-visible{outline-color:var(--accent-on-white)}
