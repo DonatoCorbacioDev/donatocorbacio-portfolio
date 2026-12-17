@@ -7,7 +7,7 @@ import Trace from "@/components/Trace";
 import Cursor from "@/components/Cursor";
 import { getDictionary } from "@/content/dictionaries";
 import { about, contact, pillars, services, tour, trace, type NodeId } from "@/content/home";
-import { demoUrl, education, experiences, site, type Period } from "@/content/profile";
+import { demoLanguageNote, demoUrl, education, experiences, site, type Period } from "@/content/profile";
 import { hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
 import imgHome from "@/assets/img/bcm-home.webp";
@@ -78,7 +78,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <h2 id="work-t">{t(tour.title, lang)}</h2>
               <p>{t(tour.intro, lang)}</p>
             </div>
-            <Tour label={t(tour.tabsLabel, lang)} tabs={tourTabs} note={t(tour.note, lang)} openLabel={t(tour.openImage, lang)} />
+            <Tour label={t(tour.tabsLabel, lang)} tabs={tourTabs} note={lang === "it" ? t(tour.note, lang) : `${t(tour.note, lang)} ${t(demoLanguageNote, lang)}`} openLabel={t(tour.openImage, lang)} />
             <div className="row-links">
               <a className="btn b-ink" href={`/${lang}/bcm/`}>{t(tour.caseStudy, lang)}</a>
               <a className="btn b-line" href={demoUrl(lang)}>{t(tour.demo, lang)}</a>

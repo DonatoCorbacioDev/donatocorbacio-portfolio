@@ -585,6 +585,8 @@ const de: Record<string, string> = {
     "Datenschutz",
   "Cloudflare privacy policy":
     "Datenschutzerklärung von Cloudflare",
+  "The demo screens are in Italian: BCM is built for Italian companies.":
+    "Die Demo ist auf Italienisch: BCM ist für italienische Unternehmen gebaut.",
 };
 
 export default de;

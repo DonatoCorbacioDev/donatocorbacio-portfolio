@@ -9,7 +9,7 @@ import { BrowserChrome } from "@/components/BrowserChrome";
 import { getDictionary } from "@/content/dictionaries";
 import { ai, architecture, intro, limits, meta, operations, outro, problem, product, security, toc } from "@/content/bcm";
 import { hero } from "@/content/home";
-import { demoUrl, person, site } from "@/content/profile";
+import { demoLanguageNote, demoUrl, person, site } from "@/content/profile";
 import { ogImage, siteUrl } from "@/content/seo";
 import { type Locale, alternates, hasLocale, ogLocale, t } from "@/lib/i18n";
 import imgContracts from "@/assets/img/bcm-contracts.webp";
@@ -203,7 +203,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
           <div className="grid-hot" aria-hidden="true" />
           <div className="wrap contact-in">
             <h2 id="contact-t">{t(outro.title, lang)}</h2>
-            <p>{t(outro.text, lang)}</p>
+            <p>{t(outro.text, lang)}{lang !== "it" && ` ${t(demoLanguageNote, lang)}`}</p>
             <div className="actions">
               <a className="btn b1" href={demoUrl(lang)}>{t(outro.demo, lang)}</a>
               <a className="btn b2" href={site.linkedin}>{t(outro.linkedin, lang)}</a>
