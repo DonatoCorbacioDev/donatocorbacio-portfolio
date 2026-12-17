@@ -99,7 +99,10 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
     }
 
     const visible = getComputedStyle(map).display !== "none";
-    const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    // Pending pauses are cleared when the run stops, so an old run can never
+    // touch the signal of a new one.
+    const timers: number[] = [];
+    const wait = (ms: number) => new Promise((r) => timers.push(window.setTimeout(r, ms)));
     // Where the signal is now. Edges stop at the border of each box, so the
     // signal crosses the box in a straight line before taking the next edge,
     // all at one constant speed: it never jumps from one side to the other.
@@ -178,6 +181,8 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
 
     return () => {
       cancelled = true;
+      timers.forEach(clearTimeout);
+      sig.classList.remove("wait");
     };
   }, [cur, runId, scenarios]);
 
