@@ -100,7 +100,7 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
             </a>
           )}
         </nav>
-        <Social className="social top-social" />
+        <Social lang={lang} className="social top-social" />
         <button
           ref={btn}
           className="menu-btn"
@@ -121,7 +121,7 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
         ))}
         {langLink}
         {site.cv && <a href={site.cv}>{dict.cv}</a>}
-        <Social className="social mnav-social" />
+        <Social lang={lang} className="social mnav-social" />
       </nav>
       {/* Without JavaScript the Menu button can't open anything: on small screens
           the header then scrolls with the page and shows the links as a list.

@@ -11,7 +11,7 @@ export default function Footer({ lang }: { lang: Locale }) {
         <span className="foot-r">
           <span>{t(person.location, lang)}</span>
           <a href={`/${lang}/privacy/`}>{t(privacy.footerLink, lang)}</a>
-          <Social className="social foot-social" />
+          <Social lang={lang} className="social foot-social" />
         </span>
       </div>
     </footer>
