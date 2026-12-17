@@ -35,6 +35,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font);-w
 img{display:block;max-width:100%;height:auto}
 figure{margin:0}
 a{color:inherit}
+/* brand arrow drawn by the system cursor, so it never lags; links keep the hand */
+html{cursor:url(/cursor.svg) 4 3,auto}
+button,[role=tab],summary,label[for]{cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 .top.solid :focus-visible,.skip:focus-visible{outline-color:var(--accent-on-white)}
 .wrap{--gut:32px;max-width:1200px;margin:0 auto;padding:0 max(var(--gut),env(safe-area-inset-right)) 0 max(var(--gut),env(safe-area-inset-left))}
