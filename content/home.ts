@@ -200,7 +200,7 @@ export const pillars = {
         {
           name: L("BCM", "BCM"),
           text: L(
-            "I chose the method that reads contracts in production in Python notebooks, testing it on real contracts kept apart from development. Later changes need a new independent test.",
+            "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Later changes need a new independent test.",
             "Il metodo che oggi legge i contratti in produzione l'ho scelto in notebook Python, provandolo su contratti reali tenuti separati dallo sviluppo. Le modifiche successive richiedono una nuova prova indipendente.",
           ),
         },

@@ -229,8 +229,8 @@ const fr: Record<string, string> = {
     "IA appliquée avec Python",
   "Machine learning and local language models, tested on real data and then built into a product.":
     "Machine learning et modèles de langage locaux, testés sur des données réelles puis intégrés dans un produit.",
-  "I chose the method that reads contracts in production in Python notebooks, testing it on real contracts kept apart from development. Later changes need a new independent test.":
-    "La méthode qui lit aujourd'hui les contrats en production, je l'ai choisie dans des notebooks Python, en la testant sur de vrais contrats tenus à l'écart du développement. Les modifications ultérieures exigent un nouveau test indépendant.",
+  "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Later changes need a new independent test.":
+    "J'ai sélectionné dans des notebooks Python la méthode qui lit aujourd'hui les contrats en production, en la testant sur de vrais contrats tenus à l'écart du développement. Les modifications ultérieures exigent un nouveau test indépendant.",
   "Links Management & Technology, internship":
     "Links Management & Technology, stage",
   "Python pipelines for classifying bioacoustic recordings, and time series forecasting.":
@@ -270,7 +270,7 @@ const fr: Record<string, string> = {
   "Forecasts from the data you already have":
     "Des prévisions à partir des données que vous avez déjà",
   "Sales, orders or consumption: a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.":
-    "Ventes, commandes ou consommations : un modèle apprend de votre historique et estime ce dont les prochains mois auront besoin, pour planifier achats et stocks sur des chiffres.",
+    "Ventes, commandes ou consommations : un modèle apprend de votre historique et estime les besoins des prochains mois, pour planifier achats et stocks sur des chiffres.",
   "In the sales project":
     "Dans le projet sur les ventes",
   "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.":
@@ -438,7 +438,7 @@ const fr: Record<string, string> = {
   "The decision rule was fixed before the blind runs. On the blind sets the system proposed no wrong value on the fields that move a deadline, but it found only part of the values, from about a fifth to four fifths depending on the set. When it is unsure, it leaves the field empty.":
     "La règle de décision a été fixée avant les essais à l'aveugle. Sur les ensembles à l'aveugle, le système n'a proposé aucune valeur fausse sur les champs qui déplacent une échéance, mais il n'a trouvé qu'une partie des valeurs, d'environ un cinquième à quatre cinquièmes selon l'ensemble. Quand il n'est pas sûr, il laisse le champ vide.",
   "A later repetition gave one critical error: the model is not fully deterministic, and later fixes were written looking at documents already seen, so a new blind set is needed before claiming an error rate again.":
-    "Une répétition ultérieure a donné une erreur critique : le modèle n'est pas entièrement déterministe, et les corrections suivantes ont été écrites en regardant des documents déjà vus. Il faut donc un nouvel ensemble à l'aveugle avant d'annoncer à nouveau un taux d'erreur.",
+    "Une nouvelle exécution a produit une erreur critique : le modèle n'est pas entièrement déterministe, et les corrections suivantes ont été écrites en regardant des documents déjà vus. Il faut donc un nouvel ensemble à l'aveugle avant d'annoncer à nouveau un taux d'erreur.",
   "Measured in December 2026. Method, data splits and results are in the bcm-v2-ml repository.":
     "Mesures de décembre 2026. La méthode, la répartition des données et les résultats sont dans le dépôt bcm-v2-ml.",
   "The model runs on BCM's own server, so contract text is never sent to an external AI provider.":

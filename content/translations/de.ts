@@ -38,7 +38,7 @@ const de: Record<string, string> = {
   "Open to employment or freelance work, on-site, hybrid or remote":
     "Offen für eine Festanstellung oder freie Mitarbeit, vor Ort, hybrid oder remote",
   "Software that holds up in production,":
-    "Software, die im Produktivbetrieb hält,",
+    "Software, die im Produktivbetrieb zuverlässig läuft,",
   "with AI a person can check.":
     "mit einer KI, die ein Mensch prüft.",
   "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
@@ -214,7 +214,7 @@ const de: Record<string, string> = {
   "Backend with Java":
     "Backend mit Java",
   "REST APIs with Spring Boot, careful security, automated tests, and the deployment that keeps it all running.":
-    "REST-APIs mit Spring Boot, sorgfältige Sicherheit, automatisierte Tests und das Deployment, das alles am Laufen hält.",
+    "REST-APIs mit Spring Boot, Sicherheit von Anfang an mitgedacht, automatisierte Tests und das Deployment, das alles am Laufen hält.",
   "BCM":
     "BCM",
   "A Spring Boot API with JWT, roles, rate limits and data kept separate between companies, on MySQL with versioned migrations and tests that run against a real database with Testcontainers. I also wrote the front end, in React and Next.js.":
@@ -229,7 +229,7 @@ const de: Record<string, string> = {
     "Angewandte KI mit Python",
   "Machine learning and local language models, tested on real data and then built into a product.":
     "Machine Learning und lokale Sprachmodelle, an echten Daten getestet und dann in ein Produkt eingebaut.",
-  "I chose the method that reads contracts in production in Python notebooks, testing it on real contracts kept apart from development. Later changes need a new independent test.":
+  "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Later changes need a new independent test.":
     "Die Methode, die heute in der Produktion Verträge liest, habe ich in Python-Notebooks ausgewählt und an echten Verträgen getestet, die von der Entwicklung getrennt blieben. Spätere Änderungen brauchen einen neuen unabhängigen Test.",
   "Links Management & Technology, internship":
     "Links Management & Technology, Praktikum",
