@@ -45,9 +45,8 @@ a{color:inherit}
 .top.solid{background:rgba(255,255,255,.86);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
-.mark{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:12px;font-weight:700;background:currentColor}
-.mark span{color:var(--hero)}
-.top.solid .mark span{color:#fff}
+.mark{width:32px;height:32px;border-radius:7px;display:grid;place-items:center;font-size:12.5px;font-weight:700;letter-spacing:.04em;border:1.5px solid currentColor}
+.mark span{color:inherit}
 .nav{display:flex;align-items:center;gap:2px}
 .nav a{font-size:15px;text-decoration:none;padding:8px 12px;border-radius:8px;opacity:.82;transition:opacity .15s,background-color .15s}
 .nav a:hover{opacity:1;background:color-mix(in srgb,currentColor 9%,transparent)}
@@ -160,7 +159,6 @@ h1 .ln>span{display:inline-block}
 .menu-btn[aria-expanded="true"] .bars::before{transform:translateY(5px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] .bars::after{transform:translateY(-5px) rotate(-45deg)}
 .top.menu-open{background:var(--hero);color:var(--hero-ink);box-shadow:none}
-.top.menu-open .mark span{color:var(--hero)}
 @media (prefers-reduced-motion:reduce){.shots img{transition:none;scale:1}}
 .mnav{display:grid;max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain;padding:8px 20px 20px;background:var(--hero);color:var(--hero-ink);box-shadow:0 1px 0 var(--b2-line)}
 .mnav[hidden]{display:none}
