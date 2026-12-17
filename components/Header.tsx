@@ -68,8 +68,8 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
   const items = [
     { href: `/${lang}/#work`, label: dict.nav.work },
     { href: `/${lang}/#how`, label: dict.nav.how },
-    { href: `/${lang}/#services`, label: dict.nav.services },
     { href: `/${lang}/#about`, label: dict.nav.about },
+    { href: `/${lang}/#services`, label: dict.nav.services },
     { href: contactOnPage ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (

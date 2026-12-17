@@ -301,6 +301,7 @@ export const about = {
       "Prima del software ho fatto per otto anni il tecnico meccatronico, a contatto con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica e cercare la causa di un guasto prima di cambiare i pezzi, che è ancora il modo in cui affronto i bug.",
     ),
   ],
+  languages: L("Languages: Italian (native), English (B1).", "Lingue: italiano (madrelingua), inglese (B1)."),
   timelineLabel: L("Work and study", "Lavoro e studio"),
   now: L("now", "oggi"),
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), internship: L("Internship", "Tirocinio"), study: L("Study", "Studio") },

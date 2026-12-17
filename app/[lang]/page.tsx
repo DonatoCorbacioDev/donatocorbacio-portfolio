@@ -136,29 +136,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="sec services" data-glow id="services" aria-labelledby="srv-t">
-          <div className="grid" aria-hidden="true" />
-          <div className="grid-hot" aria-hidden="true" />
-          <div className="wrap srv-grid">
-            <div className="srv-head">
-              <h2 id="srv-t">{t(services.title, lang)}</h2>
-              <p>{t(services.intro, lang)}</p>
-              <p>{t(services.partners, lang)}</p>
-              <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
-              <a className="btn b1" href={site.linkedin}>{t(services.cta, lang)}</a>
-            </div>
-            <ul className="srv-list">
-              {services.items.map((s, i) => (
-                <li key={i}>
-                  <h3>{t(s.title, lang)}</h3>
-                  <p>{t(s.text, lang)}</p>
-                  <p className="srv-proof"><b>{t(s.label, lang)}:</b> {t(s.proof, lang)}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
         <section className="sec about" id="about" data-surface="light" aria-labelledby="about-t">
           <div className="wrap about-grid">
             <div className="about-text">
@@ -169,6 +146,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               )}
               <h2 id="about-t">{t(about.title, lang)}</h2>
               {about.paragraphs.map((p, i) => <p key={i}>{t(p, lang)}</p>)}
+              <p className="langs-spoken">{t(about.languages, lang)}</p>
             </div>
             <ol className="tl" aria-label={t(about.timelineLabel, lang)}>
               {timeline(lang).map((r) => (
@@ -182,6 +160,27 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        <section className="sec services" id="services" data-surface="light" aria-labelledby="srv-t">
+          <div className="wrap srv-grid">
+            <div className="srv-head">
+              <h2 id="srv-t">{t(services.title, lang)}</h2>
+              <p>{t(services.intro, lang)}</p>
+              <p>{t(services.partners, lang)}</p>
+              <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
+              <a className="btn b-ink" href={site.linkedin}>{t(services.cta, lang)}</a>
+            </div>
+            <ul className="srv-list">
+              {services.items.map((s, i) => (
+                <li key={i}>
+                  <h3>{t(s.title, lang)}</h3>
+                  <p>{t(s.text, lang)}</p>
+                  <p className="srv-proof"><b>{t(s.label, lang)}:</b> {t(s.proof, lang)}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
