@@ -2,13 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Dictionary } from "@/content/dictionaries";
-import { locales, type Locale } from "@/lib/i18n";
+import { languageNames, switcherOrder, type Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
 import Social from "@/components/Social";
 import Flag from "@/components/Flag";
-
-// Each language named in itself, for screen readers and the tooltip.
-const languageNames: Record<Locale, string> = { it: "Italiano", en: "English" };
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
 // `contactOnPage` is true when the page has its own #contact section.
@@ -77,7 +74,7 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
   ];
   const langLink = (
     <span className="langs">
-      {(["it", "en"] as const).filter((l) => locales.includes(l)).map((l) =>
+      {switcherOrder.map((l) =>
         l === lang ? (
           <span key={l} className="lang is-current" title={languageNames[l]}>
             <Flag code={l} />
@@ -148,7 +145,7 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
           The override sits in @layer base because Tailwind hides [hidden] with a
           layered !important, which beats any unlayered rule. */}
       <noscript>
-        <style>{"@media (max-width:860px){.top{position:relative;background:var(--hero)}.menu-btn{display:none}}@layer base{@media (max-width:860px){.mnav[hidden]{display:grid!important}}}"}</style>
+        <style>{"@media (max-width:1023px){.top{position:relative;background:var(--hero)}.menu-btn{display:none}}@layer base{@media (max-width:1023px){.mnav[hidden]{display:grid!important}}}"}</style>
       </noscript>
     </header>
   );

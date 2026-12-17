@@ -1,10 +1,9 @@
-import type { Localized } from "@/content/profile";
+import { L } from "@/content/l10n";
 
 // Privacy notice (GDPR art. 13). Facts checked 2026-12-16 against the live
 // site: no cookies, no analytics, no forms, no third-party requests (fonts are
 // self-hosted). Hosting and DNS: Cloudflare. Update `updated` on any change.
 
-const L = (en: string, it: string): Localized => ({ en, it });
 
 export const updated = "2026-12-16";
 
@@ -75,6 +74,7 @@ export const privacy = {
     },
   ],
   footerLink: L("Privacy", "Privacy"),
+  cloudflareLink: L("Cloudflare privacy policy", "Informativa privacy di Cloudflare"),
 };
 
 export const cloudflarePolicy = "https://www.cloudflare.com/privacypolicy/";

@@ -11,7 +11,7 @@ import { ai, architecture, intro, limits, meta, operations, outro, problem, prod
 import { hero } from "@/content/home";
 import { person, site } from "@/content/profile";
 import { ogImage, siteUrl } from "@/content/seo";
-import { hasLocale, t, type Locale } from "@/lib/i18n";
+import { type Locale, alternates, hasLocale, ogLocale, t } from "@/lib/i18n";
 import imgContracts from "@/assets/img/bcm-contracts.webp";
 import imgAi from "@/assets/img/bcm-ai-panel.webp";
 
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/bcm">): Pr
     description: t(meta.description, lang),
     alternates: {
       canonical: `/${lang}/bcm/`,
-      languages: { en: "/en/bcm/", it: "/it/bcm/" },
+      languages: alternates("bcm/"),
     },
     openGraph: {
       type: "article",
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/bcm">): Pr
       siteName: person.name,
       title,
       description: t(meta.description, lang),
-      locale: lang === "it" ? "it_IT" : "en_US",
+      locale: ogLocale[lang],
       images: [{ url: ogImage[lang], width: 1200, height: 630, alt: title }],
     },
     twitter: { card: "summary_large_image", title, description: t(meta.description, lang), images: [ogImage[lang]] },

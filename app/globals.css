@@ -306,9 +306,11 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
   .trace-grid{grid-template-columns:1fr;gap:32px}
   .about-grid{grid-template-columns:1fr;gap:48px}
 }
-@media (max-width:860px){
+@media (max-width:1023px){
   .nav{display:none}
   .menu-btn{display:inline-flex}
+}
+@media (max-width:860px){
   .pil-grid{grid-template-columns:1fr}
 }
 @media (max-width:760px){
@@ -462,8 +464,8 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .brand{white-space:nowrap}
 .mnav-social{padding:14px 0 4px;gap:8px}
 .mnav-social a{width:44px;height:44px;padding:0;border:1px solid var(--b2-line);border-radius:10px;opacity:.9}
-@media (min-width:420px) and (max-width:860px){.top-social{display:inline-flex;margin-left:auto;margin-right:6px}.mnav-social{display:none}}
-@media (min-width:861px){.mnav-social{display:none}}
+@media (min-width:420px) and (max-width:1023px){.top-social{display:inline-flex;margin-left:auto;margin-right:6px}.mnav-social{display:none}}
+@media (min-width:1024px){.mnav-social{display:none}}
 @media (pointer:coarse){.social a{width:44px;height:44px}}
 .langs{display:inline-flex;align-items:center;gap:2px}
 .nav .lang,.mnav .lang{display:inline-flex;align-items:center;justify-content:center;padding:8px}

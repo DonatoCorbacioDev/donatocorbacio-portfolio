@@ -1,10 +1,10 @@
 import type { Localized } from "@/content/profile";
+import { L } from "@/content/l10n";
 
 // Homepage copy in both languages. Positioning (2026-12-16): software that
 // holds up in production, with AI a person can check. Every technical claim
 // here is checked against the BCM repositories.
 
-const L = (en: string, it: string): Localized => ({ en, it });
 
 export const hero = {
   status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile come dipendente o in partita IVA, in sede, ibrido o da remoto"),

@@ -6,7 +6,7 @@ import { getDictionary } from "@/content/dictionaries";
 import { cloudflarePolicy, privacy, updated } from "@/content/privacy";
 import { person, site } from "@/content/profile";
 import { ogImage } from "@/content/seo";
-import { hasLocale, t } from "@/lib/i18n";
+import { alternates, dateLocale, hasLocale, ogLocale, t } from "@/lib/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/privacy">): Promise<Metadata> {
   const { lang } = await params;
@@ -22,13 +22,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/privacy">)
       siteName: person.name,
       title,
       description,
-      locale: lang === "it" ? "it_IT" : "en_US",
+      locale: ogLocale[lang],
       images: [{ url: ogImage[lang], width: 1200, height: 630, alt: title }],
     },
     twitter: { card: "summary", title, description },
     alternates: {
       canonical: `/${lang}/privacy/`,
-      languages: { en: "/en/privacy/", it: "/it/privacy/" },
+      languages: alternates("privacy/"),
     },
   };
 }
@@ -37,7 +37,7 @@ export default async function Privacy({ params }: PageProps<"/[lang]/privacy">) 
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
-  const date = new Date(updated).toLocaleDateString(lang === "it" ? "it-IT" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const date = new Date(updated).toLocaleDateString(dateLocale[lang], { day: "numeric", month: "long", year: "numeric" });
 
   return (
     <>
@@ -63,7 +63,7 @@ export default async function Privacy({ params }: PageProps<"/[lang]/privacy">) 
               <h2 id={`pv-${i}`}>{t(s.title, lang)}</h2>
               {s.body.map((p, j) => <p key={j}>{t(p, lang)}</p>)}
               {"linkedin" in s && <p><a href={site.linkedin}>LinkedIn</a></p>}
-              {"cloudflare" in s && <p><a href={cloudflarePolicy}>{lang === "it" ? "Informativa privacy di Cloudflare" : "Cloudflare privacy policy"}</a></p>}
+              {"cloudflare" in s && <p><a href={cloudflarePolicy}>{t(privacy.cloudflareLink, lang)}</a></p>}
             </section>
           ))}
           <p className="note">{t(privacy.updatedLabel, lang)}: <time dateTime={updated}>{date}</time></p>

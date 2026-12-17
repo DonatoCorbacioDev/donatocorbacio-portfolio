@@ -33,7 +33,35 @@ const it: Dictionary = {
   cv: "Scarica il CV",
 };
 
-const dictionaries: Record<Locale, Dictionary> = { en, it };
+const de: Dictionary = {
+  skipToContent: "Zum Inhalt springen",
+  mainNav: "Hauptmenü",
+  menu: "Menü",
+  nav: {
+    work: "Projekte",
+    how: "So funktioniert's",
+    services: "Für Unternehmen",
+    about: "Über mich",
+    contact: "Kontakt",
+  },
+  cv: "Lebenslauf herunterladen",
+};
+
+const fr: Dictionary = {
+  skipToContent: "Aller au contenu",
+  mainNav: "Principal",
+  menu: "Menu",
+  nav: {
+    work: "Projets",
+    how: "Fonctionnement",
+    services: "Entreprises",
+    about: "À propos",
+    contact: "Contact",
+  },
+  cv: "Télécharger le CV",
+};
+
+const dictionaries: Record<Locale, Dictionary> = { en, it, de, fr };
 
 export function getDictionary(locale: Locale): Dictionary {
   return dictionaries[locale];

@@ -1,4 +1,4 @@
-import type { Localized } from "@/content/profile";
+import { L } from "@/content/l10n";
 
 // BCM case study, in three reading levels: a summary for recruiters, the
 // engineering for tech leads, and the context (limits, method) for both.
@@ -6,7 +6,6 @@ import type { Localized } from "@/content/profile";
 // bcm-v2-ml/research/contract-terms/README.md, portfolio-kit project overview.
 // Test and mutant counts are left out on purpose: they differ between sources.
 
-const L = (en: string, it: string): Localized => ({ en, it });
 
 export const meta = {
   title: L("BCM case study", "Caso di studio: BCM"),

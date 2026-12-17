@@ -3,7 +3,7 @@ import { IBM_Plex_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { person } from "@/content/profile";
 import { description, ogImage, siteUrl } from "@/content/seo";
-import { hasLocale, locales, t } from "@/lib/i18n";
+import { alternates, hasLocale, locales, ogLocale, t } from "@/lib/i18n";
 import GridGlow from "@/components/GridGlow";
 import "../globals.css";
 
@@ -16,12 +16,12 @@ const plex = IBM_Plex_Sans({
   display: "swap",
 });
 
-// Build one version of every page per language: /en/ and /it/.
+// Build one version of every page per language: /en/, /it/, /de/ and /fr/.
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
-// Any other value (e.g. /fr/) is not generated and returns 404.
+// Any other value (e.g. /es/) is not generated and returns 404.
 export const dynamicParams = false;
 
 // Phones: the browser bar takes the site's navy, and on iPhones in landscape the
@@ -41,10 +41,10 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     metadataBase: new URL(siteUrl),
     title,
     description: t(description, lang),
-    // Canonical URL, and /en/ and /it/ declared as translations of each other.
+    // Canonical URL, and every language declared as a translation of the others.
     alternates: {
       canonical: `/${lang}/`,
-      languages: { en: "/en/", it: "/it/", "x-default": "/" },
+      languages: alternates(),
     },
     // Preview when the link is shared on LinkedIn, WhatsApp and similar.
     openGraph: {
@@ -53,8 +53,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       siteName: person.name,
       title,
       description: t(description, lang),
-      locale: lang === "it" ? "it_IT" : "en_US",
-      alternateLocale: lang === "it" ? "en_US" : "it_IT",
+      locale: ogLocale[lang],
+      alternateLocale: locales.filter((l) => l !== lang).map((l) => ogLocale[l]),
       images: [{ url: ogImage[lang], width: 1200, height: 630, alt: title }],
     },
     twitter: { card: "summary_large_image", title, description: t(description, lang), images: [ogImage[lang]] },

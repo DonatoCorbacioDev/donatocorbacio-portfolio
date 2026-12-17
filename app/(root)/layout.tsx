@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { person } from "@/content/profile";
 import { description as siteDescription, ogImage, siteUrl } from "@/content/seo";
+import { alternates } from "@/lib/i18n";
 import "../globals.css";
 
 export const metadata: Metadata = {
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
   description: siteDescription.it,
   metadataBase: new URL(siteUrl),
   alternates: {
-    languages: { en: "/en/", it: "/it/", "x-default": "/" },
+    languages: alternates(),
   },
   // Link previews (LinkedIn, WhatsApp…) read this page as it is and don't follow
   // the redirect to /it/ or /en/, so it needs its own card. Italian, like most
