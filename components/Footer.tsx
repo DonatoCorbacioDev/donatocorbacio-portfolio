@@ -1,6 +1,7 @@
 import { person } from "@/content/profile";
 import { privacy } from "@/content/privacy";
 import { t, type Locale } from "@/lib/i18n";
+import Social from "@/components/Social";
 
 export default function Footer({ lang }: { lang: Locale }) {
   return (
@@ -10,6 +11,7 @@ export default function Footer({ lang }: { lang: Locale }) {
         <span className="foot-r">
           <span>{t(person.location, lang)}</span>
           <a href={`/${lang}/privacy/`}>{t(privacy.footerLink, lang)}</a>
+          <Social className="social foot-social" />
         </span>
       </div>
     </footer>

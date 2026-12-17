@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Dictionary } from "@/content/dictionaries";
 import type { Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
+import Social from "@/components/Social";
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
 // `contactOnPage` is true when the page has its own #contact section.
@@ -99,6 +100,7 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
             </a>
           )}
         </nav>
+        <Social className="social top-social" />
         <button
           ref={btn}
           className="menu-btn"
@@ -119,13 +121,14 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
         ))}
         {langLink}
         {site.cv && <a href={site.cv}>{dict.cv}</a>}
+        <Social className="social mnav-social" />
       </nav>
       {/* Without JavaScript the Menu button can't open anything: on small screens
           the header then scrolls with the page and shows the links as a list.
           The override sits in @layer base because Tailwind hides [hidden] with a
           layered !important, which beats any unlayered rule. */}
       <noscript>
-        <style>{"@media (max-width:1100px){.top{position:relative;background:var(--hero)}.menu-btn{display:none}}@layer base{@media (max-width:1100px){.mnav[hidden]{display:grid!important}}}"}</style>
+        <style>{"@media (max-width:860px){.top{position:relative;background:var(--hero)}.menu-btn{display:none}}@layer base{@media (max-width:860px){.mnav[hidden]{display:grid!important}}}"}</style>
       </noscript>
     </header>
   );
