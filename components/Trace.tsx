@@ -108,13 +108,13 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
         litEdges.add(e.key);
         push(a);
         const len = p.getTotalLength();
-        const dur = Math.max(380, len / 0.42);
+        // Constant speed on every segment, so the signal moves at one even pace.
+        const dur = len / 0.6;
         const t0 = performance.now();
         const frame = (now: number) => {
           if (cancelled) return res();
           const k = Math.min((now - t0) / dur, 1);
-          const ease = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-          const pt = p.getPointAtLength(e.rev ? len * (1 - ease) : len * ease);
+          const pt = p.getPointAtLength(e.rev ? len * (1 - k) : len * k);
           sig.setAttribute("cx", String(pt.x));
           sig.setAttribute("cy", String(pt.y));
           if (k < 1) requestAnimationFrame(frame);
@@ -141,7 +141,7 @@ export default function Trace({ scenarios, nodes, actionsLabel, mapLabel, replay
             litNodes.add(s.hops[h]);
             push(s.hops[h]);
           }
-          await wait(s.hops.length === 1 ? 1600 : 900);
+          await wait(s.hops.length === 1 ? 1300 : 750);
         } else {
           await wait(2200);
         }
