@@ -2,10 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Dictionary } from "@/content/dictionaries";
-import type { Locale } from "@/lib/i18n";
+import { locales, type Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
 import Social from "@/components/Social";
 import Flag from "@/components/Flag";
+
+// Each language named in itself, for screen readers and the tooltip.
+const languageNames: Record<Locale, string> = { it: "Italiano", en: "English" };
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
 // `contactOnPage` is true when the page has its own #contact section.
@@ -17,7 +20,6 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
   const ref = useRef<HTMLElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
-  const other = lang === "en" ? "it" : "en";
 
   useEffect(() => {
     const top = ref.current!;
@@ -74,10 +76,21 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     { href: contactOnPage ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (
-    <a className="lang" href={`/${other}/${path}`} hrefLang={other} lang={other}>
-      <Flag code={other} />
-      {dict.languageSwitch.label}
-    </a>
+    <span className="langs">
+      {(["it", "en"] as const).filter((l) => locales.includes(l)).map((l) =>
+        l === lang ? (
+          <span key={l} className="lang is-current" title={languageNames[l]}>
+            <Flag code={l} />
+            <span className="sr-only">{languageNames[l]}</span>
+          </span>
+        ) : (
+          <a key={l} className="lang" href={`/${l}/${path}`} hrefLang={l} lang={l} title={languageNames[l]}>
+            <Flag code={l} />
+            <span className="sr-only">{languageNames[l]}</span>
+          </a>
+        ),
+      )}
+    </span>
   );
 
   return (

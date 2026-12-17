@@ -13,9 +13,6 @@ const en = {
     about: "About",
     contact: "Contact",
   },
-  languageSwitch: {
-    label: "Italiano",
-  },
   cv: "Download CV",
 };
 
@@ -32,9 +29,6 @@ const it: Dictionary = {
     services: "Per le aziende",
     about: "Chi sono",
     contact: "Contatti",
-  },
-  languageSwitch: {
-    label: "English",
   },
   cv: "Scarica il CV",
 };
