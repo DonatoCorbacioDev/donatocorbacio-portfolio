@@ -46,12 +46,12 @@ export const person = {
   headline: L("Software Developer | Java, Python & Applied AI", "Software Developer | Java, Python & Applied AI"),
   location: L("Monopoli (Bari), Italy", "Monopoli (Bari), Italia"),
   availability: L("Open to software development roles and professional collaborations.", "Disponibile per ruoli nello sviluppo software e collaborazioni professionali."),
-  // Email is intentionally absent until dc@donatocorbacio.dev is confirmed working.
 } as const;
 
 // Pages and files that do not exist yet stay null and are not linked.
 export const site = {
   liveDemo: "https://bcm.donatocorbacio.dev",
+  email: "dc@donatocorbacio.dev",
   linkedin: "https://www.linkedin.com/in/donato-corbacio",
   github: "https://github.com/DonatoCorbacioDev",
   cv: null as string | null, // the CV is never committed; how it is served is still open

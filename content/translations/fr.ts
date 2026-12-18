@@ -275,8 +275,8 @@ const fr: Record<string, string> = {
     "Dans le projet sur les ventes",
   "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.":
     "des prévisions de ventes pour des magasins, des données brutes à un service prêt à l'emploi, avec le code public sur GitHub.",
-  "Tell me on LinkedIn what takes up the most time in your company: I'll tell you whether it can be automated, and how.":
-    "Dites-moi sur LinkedIn ce qui prend le plus de temps dans votre entreprise : je vous dirai si cela peut être automatisé, et comment.",
+  "Write and tell me what takes up the most time in your company: I'll tell you whether it can be automated, and how.":
+    "Écrivez-moi ce qui prend le plus de temps dans votre entreprise : je vous dirai si cela peut être automatisé, et comment.",
   "Write to me on LinkedIn":
     "Écrivez-moi sur LinkedIn",
   "About me":
@@ -303,8 +303,8 @@ const fr: Record<string, string> = {
     "De la première ligne de code à la mise en ligne, aujourd'hui terminé et accessible dans une démo publique.",
   "Let's talk":
     "Parlons-en",
-  "Hiring a developer, looking for a partner on a project, or need software for your company? Message me on LinkedIn and we'll set up a call. My full background is there too.":
-    "Vous cherchez un développeur à recruter, un partenaire pour un projet ou un logiciel pour votre entreprise ? Écrivez-moi sur LinkedIn et nous fixerons un appel. Vous y trouverez aussi mon parcours complet.",
+  "Hiring a developer, looking for a partner on a project, or need software for your company? Write to me by email or on LinkedIn and we'll set up a call. My full background is on LinkedIn.":
+    "Vous cherchez un développeur à recruter, un partenaire pour un projet ou un logiciel pour votre entreprise ? Écrivez-moi par e-mail ou sur LinkedIn et nous fixerons un appel. Mon parcours complet est sur LinkedIn.",
   "Visit my LinkedIn":
     "Voir mon LinkedIn",
   "See my GitHub":
@@ -545,24 +545,24 @@ const fr: Record<string, string> = {
     "Le code source est public pour évaluation sous une licence restrictive : il n'est pas open source, et toute utilisation commerciale nécessite une autorisation écrite.",
   "Try it yourself":
     "Essayez vous-même",
-  "The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me on LinkedIn.":
-    "La démo ne demande aucune inscription et utilise des données inventées, réinitialisées chaque nuit. Si vous voulez parler de BCM ou d'un projet à vous, écrivez-moi sur LinkedIn.",
+  "The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me by email or on LinkedIn.":
+    "La démo ne demande aucune inscription et utilise des données inventées, réinitialisées chaque nuit. Si vous voulez parler de BCM ou d'un projet à vous, écrivez-moi par e-mail ou sur LinkedIn.",
   "Open the demo":
     "Ouvrir la démo",
   "Privacy notice":
     "Politique de confidentialité",
-  "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the technical logs of the hosting provider.":
-    "Comment donatocorbacio.dev traite les données personnelles : aucun cookie, aucun outil de suivi ou de statistiques, seulement les journaux techniques de l'hébergeur.",
+  "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the hosting provider's technical logs and the emails you choose to send me.":
+    "Comment donatocorbacio.dev traite les données personnelles : aucun cookie, aucun outil de suivi ou de statistiques, seulement les journaux techniques de l'hébergeur et les e-mails que vous choisissez de m'envoyer.",
   "Back to the home page":
     "Retour à l'accueil",
-  "This site does not use cookies, does not track visitors and does not collect data through forms. Here is what happens when you visit it.":
-    "Ce site n'utilise pas de cookies, ne suit pas ses visiteurs et ne collecte pas de données par des formulaires. Voici ce qui se passe quand vous le consultez.",
+  "This site does not use cookies, does not track visitors and does not collect data through forms. Here is what happens when you visit it or write to me.":
+    "Ce site n'utilise pas de cookies, ne suit pas ses visiteurs et ne collecte pas de données par des formulaires. Voici ce qui se passe quand vous le consultez ou m'écrivez.",
   "Last updated":
     "Dernière mise à jour",
   "Who is responsible":
     "Responsable du traitement",
-  "The data controller is Donato Corbacio, Monopoli (Bari), Italy. You can contact me through LinkedIn.":
-    "Le responsable du traitement est Donato Corbacio, Monopoli (Bari), Italie. Vous pouvez me contacter via LinkedIn.",
+  "The data controller is Donato Corbacio, Monopoli (Bari), Italy. You can contact me by email.":
+    "Le responsable du traitement est Donato Corbacio, Monopoli (Bari), Italie. Vous pouvez me contacter par e-mail.",
   "What this site does not do":
     "Ce que ce site ne fait pas",
   "No cookies, no analytics or advertising tools, no social media widgets and no contact forms. Fonts and images are served from this site, so your browser does not contact other services while you read it.":
@@ -589,6 +589,16 @@ const fr: Record<string, string> = {
     "La démo est en italien : BCM est conçu pour les entreprises italiennes.",
   "You start from a contract that is already uploaded, and the request reaches the API.":
     "Vous partez d'un contrat déjà téléversé, et la requête arrive à l'API.",
+  "If you write to me by email":
+    "Si vous m'écrivez par e-mail",
+  "If you write to me, I receive your email address, your name and whatever you put in the message. I use them only to reply and to follow up on your request, not for newsletters or advertising, and I don't pass them to others for their own purposes.":
+    "Si vous m'écrivez, je reçois votre adresse e-mail, votre nom et le contenu de votre message. Je les utilise uniquement pour vous répondre et suivre votre demande, pas pour des newsletters ni de la publicité, et je ne les transmets pas à des tiers pour leurs propres finalités.",
+  "The legal basis is taking steps at your request before a possible contract (art. 6(1)(b) GDPR) or, for other messages, the legitimate interest in replying to you (art. 6(1)(f) GDPR). I keep messages for as long as needed to handle the request and any working relationship that follows; you can ask me to delete them at any time.":
+    "La base juridique est l'exécution de mesures précontractuelles prises à votre demande (art. 6, par. 1, point b du RGPD) ou, pour les autres messages, l'intérêt légitime à vous répondre (art. 6, par. 1, point f du RGPD). Je conserve les messages le temps nécessaire pour traiter la demande et l'éventuelle collaboration qui en découle ; vous pouvez me demander de les supprimer à tout moment.",
+  "The mailbox is provided by Zoho Mail, on an account in Zoho's European data centre region. How Zoho processes data, including any transfers outside the European Union, is described in its privacy policy.":
+    "La boîte mail est fournie par Zoho Mail, avec un compte dans la région européenne des centres de données de Zoho. La manière dont Zoho traite les données, y compris d'éventuels transferts hors de l'Union européenne, est décrite dans sa politique de confidentialité.",
+  "Zoho privacy policy":
+    "Politique de confidentialité de Zoho",
 };
 
 export default fr;

@@ -188,7 +188,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <h2 id="contact-t">{t(contact.title, lang)}</h2>
             <p>{t(contact.text, lang)}</p>
             <div className="actions">
-              <a className="btn b1" href={site.linkedin}>{t(contact.linkedin, lang)}</a>
+              <a className="btn b1" href={`mailto:${site.email}`}>{site.email}</a>
+              <a className="btn b2" href={site.linkedin}>{t(contact.linkedin, lang)}</a>
               <a className="btn b2" href={site.github}>{t(contact.github, lang)}</a>
               {site.cv && <a className="btn b2" href={site.cv}>{t(contact.cv, lang)}</a>}
             </div>

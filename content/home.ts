@@ -283,8 +283,8 @@ export const services = {
     },
   ],
   ctaText: L(
-    "Tell me on LinkedIn what takes up the most time in your company: I'll tell you whether it can be automated, and how.",
-    "Raccontami su LinkedIn cosa fa perdere più tempo nella tua azienda: ti dico se si può automatizzare, e come.",
+    "Write and tell me what takes up the most time in your company: I'll tell you whether it can be automated, and how.",
+    "Scrivimi e raccontami cosa fa perdere più tempo nella tua azienda: ti dico se si può automatizzare, e come.",
   ),
 };
 
@@ -313,8 +313,8 @@ export const about = {
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "Hiring a developer, looking for a partner on a project, or need software for your company? Message me on LinkedIn and we'll set up a call. My full background is there too.",
-    "Cerchi uno sviluppatore da assumere, un collaboratore per un progetto o un software per la tua azienda? Scrivimi su LinkedIn e fissiamo una chiamata. Lì trovi anche il mio percorso completo.",
+    "Hiring a developer, looking for a partner on a project, or need software for your company? Write to me by email or on LinkedIn and we'll set up a call. My full background is on LinkedIn.",
+    "Cerchi uno sviluppatore da assumere, un collaboratore per un progetto o un software per la tua azienda? Scrivimi per email o su LinkedIn e fissiamo una chiamata. Su LinkedIn trovi anche il mio percorso completo.",
   ),
   linkedin: L("Visit my LinkedIn", "Vai al mio LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),

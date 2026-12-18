@@ -205,6 +205,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
             <p>{t(outro.text, lang)}{lang !== "it" && ` ${t(demoLanguageNote, lang)}`}</p>
             <div className="actions">
               <a className="btn b1" href={demoUrl(lang)}>{t(outro.demo, lang)}</a>
+              <a className="btn b2" href={`mailto:${site.email}`}>{site.email}</a>
               <a className="btn b2" href={site.linkedin}>{t(outro.linkedin, lang)}</a>
             </div>
           </div>

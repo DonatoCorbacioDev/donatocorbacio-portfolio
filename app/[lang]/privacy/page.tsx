@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getDictionary } from "@/content/dictionaries";
-import { cloudflarePolicy, privacy, updated } from "@/content/privacy";
+import { cloudflarePolicy, privacy, updated, zohoPolicy } from "@/content/privacy";
 import { person, site } from "@/content/profile";
 import { ogImage } from "@/content/seo";
 import { alternates, dateLocale, hasLocale, ogLocale, t } from "@/lib/i18n";
@@ -62,7 +62,8 @@ export default async function Privacy({ params }: PageProps<"/[lang]/privacy">) 
             <section className="cs-sec" key={i} aria-labelledby={`pv-${i}`}>
               <h2 id={`pv-${i}`}>{t(s.title, lang)}</h2>
               {s.body.map((p, j) => <p key={j}>{t(p, lang)}</p>)}
-              {"linkedin" in s && <p><a href={site.linkedin}>LinkedIn</a></p>}
+              {"email" in s && <p><a href={`mailto:${site.email}`}>{site.email}</a></p>}
+              {"zoho" in s && <p><a href={zohoPolicy}>{t(privacy.zohoLink, lang)}</a></p>}
               {"cloudflare" in s && <p><a href={cloudflarePolicy}>{t(privacy.cloudflareLink, lang)}</a></p>}
             </section>
           ))}
