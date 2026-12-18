@@ -3,11 +3,12 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Icon } from "@/components/Social";
 import TocSpy from "@/components/TocSpy";
 import { BrowserChrome } from "@/components/BrowserChrome";
 import { getDictionary } from "@/content/dictionaries";
 import { ai, architecture, intro, limits, meta, operations, outro, problem, product, security, toc } from "@/content/bcm";
-import { hero } from "@/content/home";
+import { contact, hero } from "@/content/home";
 import { demoLanguageNote, demoUrl, person, site } from "@/content/profile";
 import { ogImage, siteUrl } from "@/content/seo";
 import { type Locale, alternates, hasLocale, ogLocale, t } from "@/lib/i18n";
@@ -205,9 +206,10 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
             <p>{t(outro.text, lang)}{lang !== "it" && ` ${t(demoLanguageNote, lang)}`}</p>
             <div className="actions">
               <a className="btn b1" href={demoUrl(lang)}>{t(outro.demo, lang)}</a>
-              <a className="btn b2" href={`mailto:${site.email}`}>{site.email}</a>
-              <a className="btn b2" href={site.linkedin}>{t(outro.linkedin, lang)}</a>
+              <a className="btn b2" href={`mailto:${site.email}`}><Icon name="Email" />{t(contact.email, lang)}</a>
+              <a className="btn b2" href={site.linkedin}><Icon name="LinkedIn" />{t(outro.linkedin, lang)}</a>
             </div>
+            <p className="mail-line"><a href={`mailto:${site.email}`}>{site.email}</a></p>
           </div>
         </section>
       </main>

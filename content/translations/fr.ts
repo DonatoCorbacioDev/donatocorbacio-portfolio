@@ -599,6 +599,8 @@ const fr: Record<string, string> = {
     "La boîte mail est fournie par Zoho Mail, avec un compte dans la région européenne des centres de données de Zoho. La manière dont Zoho traite les données, y compris d'éventuels transferts hors de l'Union européenne, est décrite dans sa politique de confidentialité.",
   "Zoho privacy policy":
     "Politique de confidentialité de Zoho",
+  "Write me an email":
+    "Écrivez-moi un e-mail",
 };
 
 export default fr;

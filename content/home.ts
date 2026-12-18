@@ -316,6 +316,7 @@ export const contact = {
     "Hiring a developer, looking for a partner on a project, or need software for your company? Write to me by email or on LinkedIn and we'll set up a call. My full background is on LinkedIn.",
     "Cerchi uno sviluppatore da assumere, un collaboratore per un progetto o un software per la tua azienda? Scrivimi per email o su LinkedIn e fissiamo una chiamata. Su LinkedIn trovi anche il mio percorso completo.",
   ),
+  email: L("Write me an email", "Scrivimi un'email"),
   linkedin: L("Visit my LinkedIn", "Vai al mio LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),
   cv: L("Download CV", "Scarica il CV"),

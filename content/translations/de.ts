@@ -599,6 +599,8 @@ const de: Record<string, string> = {
     "Das Postfach wird von Zoho Mail bereitgestellt, mit einem Konto in der europäischen Rechenzentrumsregion von Zoho. Wie Zoho Daten verarbeitet, einschließlich möglicher Übermittlungen außerhalb der Europäischen Union, steht in der Datenschutzerklärung von Zoho.",
   "Zoho privacy policy":
     "Datenschutzerklärung von Zoho",
+  "Write me an email":
+    "Schreiben Sie mir eine E-Mail",
 };
 
 export default de;
