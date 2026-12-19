@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Icon } from "@/components/Social";
+import CopyEmail from "@/components/CopyEmail";
 import TocSpy from "@/components/TocSpy";
 import { BrowserChrome } from "@/components/BrowserChrome";
 import { getDictionary } from "@/content/dictionaries";
@@ -209,7 +210,7 @@ export default async function BcmCaseStudy({ params }: PageProps<"/[lang]/bcm">)
               <a className="btn b2" href={`mailto:${site.email}`}><Icon name="Email" />{t(contact.email, lang)}</a>
               <a className="btn b2" href={site.linkedin}><Icon name="LinkedIn" />{t(outro.linkedin, lang)}</a>
             </div>
-            <p className="mail-line"><a href={`mailto:${site.email}`}>{site.email}</a></p>
+            <CopyEmail email={site.email} label={t(contact.copy, lang)} done={t(contact.copied, lang)} />
           </div>
         </section>
       </main>

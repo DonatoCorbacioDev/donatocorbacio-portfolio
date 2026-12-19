@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Icon } from "@/components/Social";
+import CopyEmail from "@/components/CopyEmail";
 import Hero from "@/components/Hero";
 import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
@@ -194,7 +195,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <a className="btn b2" href={site.github}><Icon name="GitHub" />{t(contact.github, lang)}</a>
               {site.cv && <a className="btn b2" href={site.cv}>{t(contact.cv, lang)}</a>}
             </div>
-            <p className="mail-line"><a href={`mailto:${site.email}`}>{site.email}</a></p>
+            <CopyEmail email={site.email} label={t(contact.copy, lang)} done={t(contact.copied, lang)} />
           </div>
         </section>
       </main>

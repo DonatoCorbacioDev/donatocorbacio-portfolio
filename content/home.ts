@@ -39,8 +39,8 @@ export const hero = {
 export const tour = {
   title: L("BCM remembers the deadlines for you", "BCM ricorda le scadenze al posto tuo"),
   intro: L(
-    "It keeps a small company's contracts and supplier invoices in one place and shows, every morning, what needs doing. I built it on my own, from the database all the way to the server.",
-    "Raccoglie in un unico posto i contratti e le fatture dei fornitori di una piccola azienda e ogni mattina ti mostra cosa c'è da fare. L'ho costruito da solo, dal database fino al server.",
+    "It keeps a small company's contracts and supplier invoices in one place and shows, every morning, what needs doing. I designed and built it myself, from the database all the way to the server.",
+    "Raccoglie in un unico posto i contratti e le fatture dei fornitori di una piccola azienda e ogni mattina ti mostra cosa c'è da fare. L'ho progettato e sviluppato io, dal database fino al server.",
   ),
   tabsLabel: L("BCM screens", "Schermate di BCM"),
   tabs: [
@@ -201,8 +201,8 @@ export const pillars = {
         {
           name: L("BCM", "BCM"),
           text: L(
-            "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Later changes need a new independent test.",
-            "Il metodo che oggi legge i contratti in produzione l'ho scelto in notebook Python, provandolo su contratti reali tenuti separati dallo sviluppo. Le modifiche successive richiedono una nuova prova indipendente.",
+            "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Every significant change has to be checked again on documents it has never seen.",
+            "Il metodo che oggi legge i contratti in produzione l'ho scelto in notebook Python, provandolo su contratti reali tenuti separati dallo sviluppo. Ogni modifica importante va verificata di nuovo su documenti mai visti.",
           ),
         },
         {
@@ -229,8 +229,8 @@ export const services = {
     "Se nella tua azienda qualcuno ricopia dati a mano, segue le scadenze su un foglio Excel o cerca informazioni dentro i PDF, posso realizzare uno strumento che riduce questo lavoro manuale. Partiamo da come lavorate oggi, poi realizzo solo quello che serve.",
   ),
   partners: L(
-    "I also work with web agencies and software houses, as extra hands on backend, integrations and AI.",
-    "Lavoro anche con agenzie web e software house, come supporto su backend, integrazioni e AI.",
+    "I'm also available to work with web agencies and software houses on backend, integrations and AI.",
+    "Sono disponibile anche a collaborare con agenzie web e software house, su backend, integrazioni e AI.",
   ),
   items: [
     {
@@ -283,8 +283,8 @@ export const services = {
     },
   ],
   ctaText: L(
-    "Write and tell me what takes up the most time in your company: I'll tell you whether it can be automated, and how.",
-    "Scrivimi e raccontami cosa fa perdere più tempo nella tua azienda: ti dico se si può automatizzare, e come.",
+    "Tell me which task takes up the most time in your company: we'll work out together whether it can be automated, and how.",
+    "Raccontami quale attività richiede più tempo nella tua azienda: valutiamo insieme se e come automatizzarla.",
   ),
 };
 
@@ -313,10 +313,12 @@ export const about = {
 export const contact = {
   title: L("Let's talk", "Parliamone"),
   text: L(
-    "Hiring a developer, looking for a partner on a project, or need software for your company? Write to me by email or on LinkedIn and we'll set up a call. My full background is on LinkedIn.",
-    "Cerchi uno sviluppatore da assumere, un collaboratore per un progetto o un software per la tua azienda? Scrivimi per email o su LinkedIn e fissiamo una chiamata. Su LinkedIn trovi anche il mio percorso completo.",
+    "Looking for a developer for your team, or have a project to build? Write to me and we'll set up a call.",
+    "Cerchi uno sviluppatore per il tuo team o hai un progetto da realizzare? Scrivimi e fissiamo una chiamata.",
   ),
   email: L("Write me an email", "Scrivimi un'email"),
+  copy: L("Copy email address", "Copia indirizzo email"),
+  copied: L("Address copied", "Indirizzo copiato"),
   linkedin: L("Visit my LinkedIn", "Vai al mio LinkedIn"),
   github: L("See my GitHub", "Vedi il mio GitHub"),
   cv: L("Download CV", "Scarica il CV"),

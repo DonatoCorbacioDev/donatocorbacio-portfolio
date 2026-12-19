@@ -26,10 +26,10 @@ export const intro = {
   demo: L("Try the live demo", "Prova la demo"),
   code: L("Source on GitHub", "Codice su GitHub"),
   facts: [
-    { k: L("Role", "Ruolo"), v: L("Everything, on my own: product, backend, frontend, AI research and the production server", "Tutto, da solo: prodotto, backend, frontend, ricerca sull'AI e server di produzione") },
+    { k: L("Role", "Ruolo"), v: L("Product design, backend, frontend, AI research and running the server", "Progettazione, backend, frontend, ricerca sull'AI e gestione del server") },
     { k: L("Timeline", "Periodo"), v: L("2025 – 2026", "2025 – 2026") },
     { k: L("Stack", "Tecnologie"), v: L("Java, Spring Boot, MySQL, Redis, Next.js, React, Python, Ollama, Docker", "Java, Spring Boot, MySQL, Redis, Next.js, React, Python, Ollama, Docker") },
-    { k: L("Status", "Stato"), v: L("Online and free up to 15 contracts, with no paying customers yet", "Online e gratuito fino a 15 contratti, ancora senza clienti paganti") },
+    { k: L("Status", "Stato"), v: L("Online with a public demo, free up to 15 contracts", "Online con demo pubblica, gratuito fino a 15 contratti") },
   ],
   codeLabel: L("All repositories", "Tutti i repository"),
   repos: [

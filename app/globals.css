@@ -267,9 +267,11 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .contact .actions{justify-content:center}
 .btn .ico{width:18px;height:18px;flex:none}
 .b1:hover .ico{transform:none}
-/* the address in full, to read or copy when no mail app opens */
-.contact .mail-line{margin-top:22px;font-size:17px}
-.mail-line a{display:inline-block;padding:6px 0;color:var(--hero-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+/* copies the address, for when no mail app opens */
+.copy-mail{justify-self:center;margin-top:14px;min-height:44px;display:grid;place-items:center;font-size:15px;color:var(--hero-ink-2)}
+.copy-mail button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.copy-mail button:hover{color:var(--hero-ink);text-decoration:underline;text-underline-offset:4px}
+.copy-mail .ico{width:17px;height:17px;flex:none}
 .foot{padding-bottom:env(safe-area-inset-bottom);background:var(--hero);color:var(--hero-ink-2);font-size:14px;border-top:1px solid var(--b2-line)}
 .foot-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px}
 .foot-r{display:flex;align-items:center;gap:4px 20px;flex-wrap:wrap}

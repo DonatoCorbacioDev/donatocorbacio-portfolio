@@ -73,8 +73,8 @@ const fr: Record<string, string> = {
     "Rien n'entre dans le contrat sans son feu vert",
   "BCM remembers the deadlines for you":
     "BCM retient les échéances à votre place",
-  "It keeps a small company's contracts and supplier invoices in one place and shows, every morning, what needs doing. I built it on my own, from the database all the way to the server.":
-    "Il rassemble au même endroit les contrats et les factures fournisseurs d'une petite entreprise, et montre chaque matin ce qu'il y a à faire. Je l'ai construit seul, de la base de données jusqu'au serveur.",
+  "It keeps a small company's contracts and supplier invoices in one place and shows, every morning, what needs doing. I designed and built it myself, from the database all the way to the server.":
+    "Il rassemble au même endroit les contrats et les factures fournisseurs d'une petite entreprise, et montre chaque matin ce qu'il y a à faire. Je l'ai conçu et développé moi-même, de la base de données jusqu'au serveur.",
   "BCM screens":
     "Écrans de BCM",
   "Home":
@@ -229,8 +229,8 @@ const fr: Record<string, string> = {
     "IA appliquée avec Python",
   "Machine learning and local language models, tested on real data and then built into a product.":
     "Machine learning et modèles de langage locaux, testés sur des données réelles puis intégrés dans un produit.",
-  "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Later changes need a new independent test.":
-    "J'ai sélectionné dans des notebooks Python la méthode qui lit aujourd'hui les contrats en production, en la testant sur de vrais contrats tenus à l'écart du développement. Les modifications ultérieures exigent un nouveau test indépendant.",
+  "I picked the contract-reading method now in production by comparing options in Python notebooks, tested on real contracts kept apart from development. Every significant change has to be checked again on documents it has never seen.":
+    "J'ai sélectionné dans des notebooks Python la méthode qui lit aujourd'hui les contrats en production, en la testant sur de vrais contrats tenus à l'écart du développement. Chaque modification importante doit être vérifiée à nouveau sur des documents jamais vus.",
   "Links Management & Technology, internship":
     "Links Management & Technology, stage",
   "Python pipelines for classifying bioacoustic recordings, and time series forecasting.":
@@ -245,8 +245,8 @@ const fr: Record<string, string> = {
     "Ce que je peux faire pour votre entreprise",
   "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that cuts down that manual work. We start from how you work today, then I build only what you need.":
     "Si quelqu'un dans votre entreprise ressaisit des données à la main, suit les échéances dans un tableur ou cherche des informations dans des PDF, je peux créer un outil qui réduit ce travail manuel. Nous partons de votre façon de travailler actuelle, puis je développe uniquement ce dont vous avez besoin.",
-  "I also work with web agencies and software houses, as extra hands on backend, integrations and AI.":
-    "Je travaille aussi avec des agences web et des éditeurs de logiciels, en renfort sur le backend, les intégrations et l'IA.",
+  "I'm also available to work with web agencies and software houses on backend, integrations and AI.":
+    "Je suis également disponible pour collaborer avec des agences web et des éditeurs de logiciels sur le backend, les intégrations et l'IA.",
   "Deadlines and documents under control":
     "Échéances et documents sous contrôle",
   "Contracts, automatic renewals and supplier invoices in one place, with a reminder before it is too late.":
@@ -275,8 +275,8 @@ const fr: Record<string, string> = {
     "Dans le projet sur les ventes",
   "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.":
     "des prévisions de ventes pour des magasins, des données brutes à un service prêt à l'emploi, avec le code public sur GitHub.",
-  "Write and tell me what takes up the most time in your company: I'll tell you whether it can be automated, and how.":
-    "Écrivez-moi ce qui prend le plus de temps dans votre entreprise : je vous dirai si cela peut être automatisé, et comment.",
+  "Tell me which task takes up the most time in your company: we'll work out together whether it can be automated, and how.":
+    "Dites-moi quelle tâche prend le plus de temps dans votre entreprise : nous verrons ensemble si elle peut être automatisée, et comment.",
   "Write to me on LinkedIn":
     "Écrivez-moi sur LinkedIn",
   "About me":
@@ -303,8 +303,8 @@ const fr: Record<string, string> = {
     "De la première ligne de code à la mise en ligne, aujourd'hui terminé et accessible dans une démo publique.",
   "Let's talk":
     "Parlons-en",
-  "Hiring a developer, looking for a partner on a project, or need software for your company? Write to me by email or on LinkedIn and we'll set up a call. My full background is on LinkedIn.":
-    "Vous cherchez un développeur à recruter, un partenaire pour un projet ou un logiciel pour votre entreprise ? Écrivez-moi par e-mail ou sur LinkedIn et nous fixerons un appel. Mon parcours complet est sur LinkedIn.",
+  "Looking for a developer for your team, or have a project to build? Write to me and we'll set up a call.":
+    "Vous cherchez un développeur pour votre équipe ou vous avez un projet à réaliser ? Écrivez-moi et nous fixerons un appel.",
   "Visit my LinkedIn":
     "Voir mon LinkedIn",
   "See my GitHub":
@@ -329,8 +329,8 @@ const fr: Record<string, string> = {
     "Code sur GitHub",
   "Role":
     "Rôle",
-  "Everything, on my own: product, backend, frontend, AI research and the production server":
-    "Tout, seul : produit, backend, frontend, recherche sur l'IA et serveur de production",
+  "Product design, backend, frontend, AI research and running the server":
+    "Conception, backend, frontend, recherche sur l'IA et gestion du serveur",
   "Timeline":
     "Période",
   "2025 – 2026":
@@ -341,8 +341,8 @@ const fr: Record<string, string> = {
     "Java, Spring Boot, MySQL, Redis, Next.js, React, Python, Ollama, Docker",
   "Status":
     "Statut",
-  "Online and free up to 15 contracts, with no paying customers yet":
-    "En ligne et gratuit jusqu'à 15 contrats, encore sans clients payants",
+  "Online with a public demo, free up to 15 contracts":
+    "En ligne avec une démo publique, gratuit jusqu'à 15 contrats",
   "All repositories":
     "Tous les dépôts",
   "Backend":
@@ -599,6 +599,10 @@ const fr: Record<string, string> = {
     "La boîte mail est fournie par Zoho Mail, avec un compte dans la région européenne des centres de données de Zoho. La manière dont Zoho traite les données, y compris d'éventuels transferts hors de l'Union européenne, est décrite dans sa politique de confidentialité.",
   "Zoho privacy policy":
     "Politique de confidentialité de Zoho",
+  "Copy email address":
+    "Copier l'adresse e-mail",
+  "Address copied":
+    "Adresse copiée",
   "Write me an email":
     "Écrivez-moi un e-mail",
 };
