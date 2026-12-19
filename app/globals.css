@@ -47,7 +47,7 @@ button,[role=tab],summary,label[for]{cursor:pointer}
 /* min-height and wrapping keep the menu readable when only the text is enlarged (WCAG 1.4.4) */
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:600}
-.logo{width:auto;height:46px;aspect-ratio:777/303;flex:none;fill:none;overflow:visible}
+.logo{width:auto;height:46px;aspect-ratio:756/303;flex:none;fill:none;overflow:visible}
 .logo-c{stroke:#3D8BFF;transition:stroke .25s,transform .35s var(--ease)}
 .logo-hit{stroke:#A9D0FF}
 .top.solid .brand{color:var(--hero)}
