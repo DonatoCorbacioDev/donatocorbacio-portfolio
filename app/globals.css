@@ -30,14 +30,16 @@
 }
 
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:color-mix(in srgb,#2F7BF5 22%,transparent)}
+/* scroll-padding: the fixed bar covers the top of the page, so links reached by
+   keyboard and sections reached by a link must stop below it */
+html{scroll-padding-top:var(--bar,68px);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:color-mix(in srgb,#2F7BF5 22%,transparent)}
 /* overflow-wrap: with enlarged text a long word breaks instead of leaving the screen */
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip;overflow-wrap:anywhere}
 img{display:block;max-width:100%;height:auto}
 figure{margin:0}
 a{color:inherit}
 button,[role=tab],summary,label[for]{cursor:pointer}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;scroll-margin-block:12px}
 .top.solid :focus-visible,.skip:focus-visible{outline-color:var(--accent-on-white)}
 .wrap{--gut:32px;max-width:1200px;margin:0 auto;padding:0 max(var(--gut),env(safe-area-inset-right)) 0 max(var(--gut),env(safe-area-inset-left))}
 
@@ -152,7 +154,7 @@ h1 .ln>span{display:inline-block}
 .mnav a{padding:14px 4px;font-size:18px;text-decoration:none;border-bottom:1px solid var(--b2-line)}
 
 /* sections */
-.sec{position:relative;padding:112px 0;scroll-margin-top:var(--bar,68px)}
+.sec{position:relative;padding:112px 0}
 [data-surface="light"] :focus-visible{outline-color:var(--accent-on-white)}
 .sec-head{max-width:720px;margin-bottom:56px}
 h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;letter-spacing:-.03em;text-wrap:balance}
@@ -397,7 +399,7 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .toc a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--ink-2);text-decoration:none;transition:color .2s,border-color .2s}
 .toc a:hover{color:var(--ink)}
 .toc a.on{color:var(--accent-on-white);border-left-color:var(--accent-on-white);font-weight:500}
-.cs-sec{scroll-margin-top:calc(var(--bar,68px) + 28px)}
+.cs-sec{scroll-margin-top:28px}
 .cs-sec+.cs-sec{margin-top:96px}
 .cs-sec h2{font-size:clamp(28px,3vw,38px);margin-bottom:20px}
 /* long German compounds in headings on the narrowest phones */
