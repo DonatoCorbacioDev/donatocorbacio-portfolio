@@ -7,7 +7,7 @@ import { L } from "@/content/l10n";
 
 
 export const hero = {
-  status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile come dipendente o in partita IVA, in sede, ibrido o da remoto"),
+  status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile per un ruolo in azienda o per singoli progetti, in sede, ibrido o da remoto"),
   lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
   lede: L(
     "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
@@ -225,8 +225,8 @@ export const pillars = {
 export const services = {
   title: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
   intro: L(
-    "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that does it for them. First I learn how you work, then I build only what you need.",
-    "Se nella tua azienda qualcuno ricopia dati a mano, segue le scadenze su un foglio Excel o cerca informazioni dentro i PDF, posso costruire uno strumento che lo fa al posto suo. Prima capisco come lavorate, poi costruisco solo quello che serve.",
+    "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that cuts down that manual work. We start from how you work today, then I build only what you need.",
+    "Se nella tua azienda qualcuno ricopia dati a mano, segue le scadenze su un foglio Excel o cerca informazioni dentro i PDF, posso realizzare uno strumento che riduce questo lavoro manuale. Partiamo da come lavorate oggi, poi realizzo solo quello che serve.",
   ),
   partners: L(
     "I also work with web agencies and software houses, as extra hands on backend, integrations and AI.",

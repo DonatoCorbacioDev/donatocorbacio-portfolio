@@ -243,8 +243,8 @@ const fr: Record<string, string> = {
     "Python, scikit-learn, LightGBM, AutoGluon, FastAPI, MLflow, Ollama",
   "What I can do for your company":
     "Ce que je peux faire pour votre entreprise",
-  "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that does it for them. First I learn how you work, then I build only what you need.":
-    "Si quelqu'un dans votre entreprise ressaisit des données à la main, suit les échéances dans un tableur ou cherche des informations dans des PDF, je peux construire un outil qui le fait à sa place. D'abord je comprends comment vous travaillez, ensuite je construis uniquement ce dont vous avez besoin.",
+  "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that cuts down that manual work. We start from how you work today, then I build only what you need.":
+    "Si quelqu'un dans votre entreprise ressaisit des données à la main, suit les échéances dans un tableur ou cherche des informations dans des PDF, je peux créer un outil qui réduit ce travail manuel. Nous partons de votre façon de travailler actuelle, puis je développe uniquement ce dont vous avez besoin.",
   "I also work with web agencies and software houses, as extra hands on backend, integrations and AI.":
     "Je travaille aussi avec des agences web et des éditeurs de logiciels, en renfort sur le backend, les intégrations et l'IA.",
   "Deadlines and documents under control":
