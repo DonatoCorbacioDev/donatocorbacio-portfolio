@@ -13,7 +13,7 @@ export const hero = {
     "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
     "Sono Donato Corbacio, sviluppatore software. Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
   ),
-  ledeStrong: L("BCM, my contract manager, is live: try the demo.", "BCM, il mio gestionale dei contratti, è online: puoi provarlo nella demo."),
+  ledeStrong: L("BCM, my contract manager, is live, and you can try the demo.", "BCM, il mio gestionale dei contratti, è online e puoi provarlo nella demo."),
   primary: L("See how BCM works", "Scopri come funziona BCM"),
   demo: L("Open the live demo", "Apri la demo"),
   stageLabel: L("Screens from BCM", "Schermate di BCM"),
@@ -79,8 +79,8 @@ export const tour = {
       {
         name: "Store sales forecasting",
         text: L(
-          "Sales forecasts for retail stores: AutoML models tracked in MLflow, served by FastAPI, packaged in Docker with CI.",
-          "Previsioni di vendita per negozi: modelli AutoML tracciati con MLflow, serviti da FastAPI, pacchettizzati in Docker con CI.",
+          "Sales forecasts for retail stores, with AutoML models tracked in MLflow, served by FastAPI and packaged in Docker with CI.",
+          "Previsioni di vendita per negozi, con modelli AutoML tracciati in MLflow, serviti da FastAPI e pacchettizzati in Docker con CI.",
         ),
         tech: "Python, AutoML, MLflow, FastAPI, Docker",
         href: "https://github.com/DonatoCorbacioDev/store-sales-project",
@@ -88,8 +88,8 @@ export const tour = {
       {
         name: "Business Contracts Manager (v1)",
         text: L(
-          "My bachelor's thesis, and the first version of BCM: a Spring Boot API with an Angular front end.",
-          "La mia tesi di laurea, nonché la prima versione di BCM: un'API Spring Boot con front end Angular.",
+          "My bachelor's thesis and the first version of BCM, with a Spring Boot API and an Angular front end.",
+          "La mia tesi di laurea e la prima versione di BCM, con un'API Spring Boot e un front end Angular.",
         ),
         tech: "Java, Spring Boot, MySQL, Angular",
         href: "https://github.com/DonatoCorbacioDev/business-contracts-manager",
@@ -155,7 +155,7 @@ export const trace = {
         { at: L("Browser to API", "Dal browser all'API"), hops: ["browser", "caddy", "api"], text: L("You start from a contract that is already uploaded, and the request reaches the API.", "Parti da un contratto già caricato, e la richiesta arriva all'API.") },
         { at: L("Files", "File"), hops: ["api", "files", "api"], text: L("The API reads the text of the stored PDF, with OCR for scanned pages.", "L'API legge il testo del PDF salvato, con l'OCR per le pagine scansionate.") },
         { at: L("Ollama", "Ollama"), hops: ["api", "ollama", "api"], text: L("A model running on the same server suggests renewal, notice period and dates, quoting the clause for each.", "Un modello in esecuzione sullo stesso server suggerisce rinnovo, preavviso e date, citando la clausola di ciascuno.") },
-        { at: L("API", "API"), hops: ["api"], text: L("Meanwhile fixed rules read the same text: the quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.", "Nel frattempo alcune regole fisse controllano lo stesso testo: la citazione deve trovarsi nel PDF e contenere il valore. Se regole e modello non sono d'accordo, il campo resta vuoto.") },
+        { at: L("API", "API"), hops: ["api"], text: L("Meanwhile fixed rules read the same text. The quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.", "Nel frattempo alcune regole fisse controllano lo stesso testo. La citazione deve trovarsi nel PDF e contenere il valore. Se regole e modello non sono d'accordo, il campo resta vuoto.") },
         { at: L("Back to you", "Ritorno a te"), hops: ["api", "caddy", "browser"], text: L("The suggestions appear on screen, each with its quote.", "I suggerimenti compaiono a schermo, ognuno con la sua citazione.") },
         { at: L("MySQL", "MySQL"), hops: ["browser", "caddy", "api", "mysql"], text: L("Saving happens only after someone confirms.", "Il salvataggio avviene solo dopo una conferma umana.") },
       ],
@@ -165,7 +165,7 @@ export const trace = {
 
 export const pillars = {
   title: L("Two things I work on", "Le due cose di cui mi occupo"),
-  intro: L("I often use them together: the backend keeps the data safe, the AI saves time for the people using it.", "Spesso le uso insieme: il backend custodisce i dati, l'AI fa risparmiare tempo a chi li usa."),
+  intro: L("I often use them together. The backend keeps the data safe, and the AI saves time for the people using it.", "Spesso le uso insieme. Il backend custodisce i dati e l'AI fa risparmiare tempo a chi li usa."),
   evidenceTitle: L("Where you can see it", "Dove puoi vederlo"),
   items: [
     {
@@ -272,8 +272,8 @@ export const services = {
     {
       title: L("Forecasts from the data you already have", "Previsioni dai dati che hai già"),
       text: L(
-        "Sales, orders or consumption: a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.",
-        "Vendite, ordini o consumi: un modello impara dallo storico e stima cosa servirà nei prossimi mesi, così acquisti e magazzino si pianificano sui numeri.",
+        "For sales, orders or consumption, a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.",
+        "Per vendite, ordini o consumi, un modello impara dallo storico e stima cosa servirà nei prossimi mesi, così acquisti e magazzino si pianificano sui numeri.",
       ),
       label: L("In the sales project", "Nel progetto sulle vendite"),
       proof: L(
@@ -283,8 +283,8 @@ export const services = {
     },
   ],
   ctaText: L(
-    "Tell me which task takes up the most time in your company: we'll work out together whether it can be automated, and how.",
-    "Raccontami quale attività richiede più tempo nella tua azienda: valutiamo insieme se e come automatizzarla.",
+    "Tell me which task takes up the most time in your company, and we'll work out together whether it can be automated, and how.",
+    "Raccontami quale attività richiede più tempo nella tua azienda e valutiamo insieme se e come automatizzarla.",
   ),
 };
 
@@ -297,8 +297,8 @@ export const about = {
       "Sono laureato in Informatica e Tecnologie per la Produzione del Software all'Università di Bari. Dopo la laurea ho scelto di specializzarmi in Python e AI generativa con un percorso IFTS. Vivo a Monopoli.",
     ),
     L(
-      "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.",
-      "Prima del software, dal 2011 al 2020, ho fatto il tecnico meccatronico, a contatto con i clienti ogni giorno. Da lì vengono due abitudini: capire come lavora davvero un'azienda tecnica e cercare la causa di un guasto prima di cambiare i pezzi, che è ancora il modo in cui affronto i bug.",
+      "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where I learned to understand how a technical business really works, and to look for the cause of a fault before replacing parts. I still treat bugs the same way.",
+      "Prima del software, dal 2011 al 2020, ho fatto il tecnico meccatronico, a contatto con i clienti ogni giorno. Lì ho imparato a capire come lavora davvero un'azienda tecnica e a cercare la causa di un guasto prima di cambiare i pezzi. Affronto i bug ancora così.",
     ),
   ],
   timelineLabel: L("Work and study", "Lavoro e studio"),

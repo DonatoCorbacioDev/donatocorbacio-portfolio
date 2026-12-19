@@ -18,7 +18,7 @@ export const meta = {
 export const intro = {
   back: L("Back to the homepage", "Torna alla homepage"),
   kicker: L("Case study", "Caso di studio"),
-  title: L("BCM: the last day to cancel, before the contract renews itself", "BCM: l'ultimo giorno per disdire, prima che il contratto si rinnovi da solo"),
+  title: L("BCM tells you the last day to cancel, before the contract renews itself", "BCM ti dice l'ultimo giorno per disdire, prima che il contratto si rinnovi da solo"),
   lede: L(
     "A web app for small Italian companies that works out when each contract must be cancelled, sends a reminder in time, checks supplier e-invoices against the contract and keeps an invoice out of the payment file when its IBAN has changed.",
     "Un'applicazione web per piccole aziende italiane che calcola entro quando va disdetto ogni contratto, avvisa in tempo, confronta le fatture elettroniche dei fornitori con il contratto e tiene fuori dal file dei pagamenti una fattura il cui IBAN è cambiato.",
@@ -118,16 +118,16 @@ export const ai = {
   evalTitle: L("How it was measured", "Come è stata misurata"),
   eval: [
     L(
-      "29 real Italian contracts, anonymised and labelled by hand, split into sets once, before any model was tried: development sets for tuning, and blind sets that were never tuned on.",
-      "29 contratti italiani reali, anonimizzati ed etichettati a mano, suddivisi in set una volta sola, prima di provare qualsiasi modello: set di sviluppo su cui regolare il sistema, e set ciechi mai usati per regolarlo.",
+      "29 real Italian contracts, anonymised and labelled by hand, split into sets once, before any model was tried. The development sets are for tuning, and the blind sets were never tuned on.",
+      "29 contratti italiani reali, anonimizzati ed etichettati a mano, suddivisi in set una volta sola, prima di provare qualsiasi modello. I set di sviluppo servono a regolare il sistema, mentre quelli ciechi non sono mai stati usati per regolarlo.",
     ),
     L(
       "The decision rule was fixed before the blind runs. On the blind sets the system proposed no wrong value on the fields that move a deadline, but it found only part of the values, from about a fifth to four fifths depending on the set. When it is unsure, it leaves the field empty.",
       "La regola di decisione è stata fissata prima delle prove alla cieca. Sui set ciechi il sistema non ha proposto nessun valore sbagliato sui campi che spostano una scadenza, ma ha trovato solo una parte dei valori, da circa un quinto a quattro quinti a seconda del set. Quando non è sicuro, lascia il campo vuoto.",
     ),
     L(
-      "A later repetition gave one critical error: the model is not fully deterministic, and later fixes were written looking at documents already seen, so a new blind set is needed before claiming an error rate again.",
-      "Una ripetizione successiva ha dato un errore critico: il modello non è del tutto deterministico, e le correzioni successive sono state scritte guardando documenti già visti, quindi serve un nuovo set cieco prima di dichiarare di nuovo un tasso di errore.",
+      "A later repetition gave one critical error. The model is not fully deterministic, and later fixes were written looking at documents already seen, so a new blind set is needed before claiming an error rate again.",
+      "Una ripetizione successiva ha dato un errore critico. Il modello non è del tutto deterministico, e le correzioni successive sono state scritte guardando documenti già visti, quindi serve un nuovo set cieco prima di dichiarare di nuovo un tasso di errore.",
     ),
   ],
   evalDate: L("Measured in December 2026. Method, data splits and results are in the bcm-v2-ml repository.", "Misure di dicembre 2026. Metodo, suddivisione dei dati e risultati sono nel repository bcm-v2-ml."),
@@ -194,22 +194,22 @@ export const operations = {
   ],
   reviewTitle: L("How I used AI review tools", "Come ho usato gli strumenti di revisione con AI"),
   review: L(
-    "I reviewed the code repeatedly with AI code-review tools, and for each finding I reproduced the problem, wrote a test that fails without the fix, then fixed and deployed it. One example: uploading a file while its contract was being deleted could leave an orphan file, which a row lock fixed, with an integration test that runs both orders.",
-    "Ho rivisto il codice più volte con strumenti di revisione basati sull'AI, e per ogni segnalazione ho riprodotto il problema, scritto un test che fallisce senza la correzione, poi corretto e rilasciato. Un esempio: caricare un file mentre il suo contratto veniva eliminato poteva lasciare un file orfano. L'ho risolto con un lock sulla riga, e un test di integrazione prova entrambi gli ordini.",
+    "I reviewed the code repeatedly with AI code-review tools, and for each finding I reproduced the problem, wrote a test that fails without the fix, then fixed and deployed it. For example, uploading a file while its contract was being deleted could leave an orphan file, which a row lock fixed, with an integration test that runs both orders.",
+    "Ho rivisto il codice più volte con strumenti di revisione basati sull'AI, e per ogni segnalazione ho riprodotto il problema, scritto un test che fallisce senza la correzione, poi corretto e rilasciato. Per esempio, caricare un file mentre il suo contratto veniva eliminato poteva lasciare un file orfano. L'ho risolto con un lock sulla riga, e un test di integrazione prova entrambi gli ordini.",
   ),
 };
 
 export const limits = {
   title: L("What is still missing", "Cosa manca ancora"),
   items: [
-    L("No paying customers yet: BCM has been used by me and in live tests, not by companies at scale.", "Nessun cliente pagante per ora: BCM l'ho usato io e nei test dal vivo, non aziende su larga scala."),
+    L("No paying customers yet. BCM has been used by me and in live tests, not by companies at scale.", "Nessun cliente pagante per ora. BCM l'ho usato io e nei test dal vivo, non aziende su larga scala."),
     L("The AI reads only renewal terms, and on hard contracts it finds a modest share of values. Other AI features, such as forecasts and a risk score, exist but stay switched off until they are reliable.", "L'AI legge solo le condizioni di rinnovo, e sui contratti difficili trova una parte modesta dei valori. Altre funzioni di AI, come previsioni e punteggio di rischio, esistono ma restano spente finché non saranno affidabili."),
     L("Invoices are uploaded by hand. The next step would be receiving them directly from the Italian exchange system (SdI).", "Le fatture si caricano a mano. Il passo successivo sarebbe riceverle direttamente dal Sistema di Interscambio (SdI)."),
     L("One server and no failover. Restoring data is rehearsed, while the full rebuild on a new machine is written down, to be rehearsed before the first paying customer.", "Un solo server, senza failover. Il ripristino dei dati è provato, mentre la ricostruzione completa su una nuova macchina è scritta passo per passo, da provare prima del primo cliente pagante."),
   ],
   license: L(
-    "The source code is public for evaluation under a restrictive licence: it is not open source, and commercial use needs written permission.",
-    "Il codice sorgente è pubblico per la valutazione con una licenza restrittiva: non è open source, e l'uso commerciale richiede un permesso scritto.",
+    "The source code is public for evaluation under a restrictive licence. It is not open source, and commercial use needs written permission.",
+    "Il codice sorgente è pubblico per la valutazione con una licenza restrittiva. Non è open source, e l'uso commerciale richiede un permesso scritto.",
   ),
 };
 

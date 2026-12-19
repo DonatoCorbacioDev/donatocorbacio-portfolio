@@ -74,7 +74,7 @@ export const experiences: Experience[] = [
     location: "Bari",
     period: { start: "2026-02", end: "2026-05" },
     highlights: [
-      L("Applied research on recognising sounds in bioacoustic recordings: Python pipelines to prepare balanced datasets and train neural networks.", "Ricerca applicata sul riconoscimento dei suoni in registrazioni bioacustiche: pipeline Python per preparare dataset bilanciati e addestrare reti neurali."),
+      L("Applied research on recognising sounds in bioacoustic recordings, with Python pipelines to prepare balanced datasets and train neural networks.", "Ricerca applicata sul riconoscimento dei suoni in registrazioni bioacustiche, con pipeline Python per preparare dataset bilanciati e addestrare reti neurali."),
       L("Compared the models I trained from scratch with an existing pre-trained one, using accuracy and F1-score.", "Confronto tra i modelli addestrati da zero e uno già addestrato, con accuracy e F1-score."),
       L("Time series forecasting, on Linux with Docker.", "Previsione di serie temporali, su Linux con Docker."),
     ],
@@ -101,7 +101,7 @@ export const experiences: Experience[] = [
     location: "Monopoli",
     period: { start: "2011-11", end: "2020-02" },
     highlights: [
-      L("Electronic and software diagnostics on multi-brand vehicles: finding the root cause before replacing parts.", "Diagnosi elettronica e software su veicoli multimarca: trovare la causa prima di sostituire componenti."),
+      L("Electronic and software diagnostics on multi-brand vehicles, finding the root cause before replacing parts.", "Diagnosi elettronica e software su veicoli multimarca, per trovare la causa prima di sostituire componenti."),
       L("Scheduled and unscheduled repairs carried out independently, with direct customer contact.", "Manutenzione ordinaria e straordinaria in autonomia, con gestione diretta dei clienti."),
     ],
     technologies: [],
@@ -113,7 +113,7 @@ export const education: Education[] = [
   {
     id: "mtm",
     institution: "MTM Project",
-    title: L("IFTS programme: Python and Generative AI", "Percorso IFTS: Python e AI Generativa"),
+    title: L("IFTS programme in Python and Generative AI", "Percorso IFTS in Python e AI Generativa"),
     period: { start: "2025-10", end: "2026-06" },
     verified: true,
   },
@@ -144,7 +144,7 @@ export const education: Education[] = [
 
 // Shown next to the demo on non-Italian pages: /en has an English landing page,
 // but the app behind "Try the demo" is in Italian (checked 2026-12-19).
-export const demoLanguageNote = L("The demo opens on an English introduction, but the app itself is in Italian: BCM is built for Italian companies.", "La demo è in italiano: BCM è pensato per le aziende italiane.");
+export const demoLanguageNote = L("The demo opens on an English introduction, but the app itself is in Italian, because BCM is built for Italian companies.", "La demo è in italiano perché BCM è pensato per le aziende italiane.");
 
 // The BCM demo exists in Italian and English: Italian pages open the Italian
 // one, every other language the English one.

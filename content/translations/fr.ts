@@ -9,8 +9,8 @@ const fr: Record<string, string> = {
     "Ouvert aux postes en développement logiciel et aux collaborations professionnelles.",
   "Machine Learning Intern":
     "Stagiaire en Machine Learning",
-  "Applied research on recognising sounds in bioacoustic recordings: Python pipelines to prepare balanced datasets and train neural networks.":
-    "Recherche appliquée sur la reconnaissance de sons dans des enregistrements bioacoustiques : pipelines Python pour préparer des jeux de données équilibrés et entraîner des réseaux de neurones.",
+  "Applied research on recognising sounds in bioacoustic recordings, with Python pipelines to prepare balanced datasets and train neural networks.":
+    "Recherche appliquée sur la reconnaissance de sons dans des enregistrements bioacoustiques, avec des pipelines Python pour préparer des jeux de données équilibrés et entraîner des réseaux de neurones.",
   "Compared the models I trained from scratch with an existing pre-trained one, using accuracy and F1-score.":
     "Comparaison des modèles entraînés de zéro avec un modèle déjà entraîné, à l'aide de l'accuracy et du score F1.",
   "Time series forecasting, on Linux with Docker.":
@@ -23,12 +23,12 @@ const fr: Record<string, string> = {
     "Schéma MySQL avec deux niveaux d'accès pour les utilisateurs, composants Angular et vérification des API avec Postman.",
   "Mechatronics Technician":
     "Technicien mécatronicien",
-  "Electronic and software diagnostics on multi-brand vehicles: finding the root cause before replacing parts.":
-    "Diagnostic électronique et logiciel sur des véhicules multimarques : trouver la cause avant de remplacer des pièces.",
+  "Electronic and software diagnostics on multi-brand vehicles, finding the root cause before replacing parts.":
+    "Diagnostic électronique et logiciel sur des véhicules multimarques, pour trouver la cause avant de remplacer des pièces.",
   "Scheduled and unscheduled repairs carried out independently, with direct customer contact.":
     "Entretien courant et réparations réalisés en autonomie, en contact direct avec les clients.",
-  "IFTS programme: Python and Generative AI":
-    "Formation IFTS : Python et IA générative",
+  "IFTS programme in Python and Generative AI":
+    "Formation IFTS en Python et IA générative",
   "Bachelor's degree in Computer Science and Software Production Technologies":
     "Licence en informatique et technologies de production logicielle",
   "Technical high school diploma in industrial electronics":
@@ -43,8 +43,8 @@ const fr: Record<string, string> = {
     "avec une IA qu'une personne vérifie.",
   "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
     "Je suis Donato Corbacio, développeur logiciel. Je construis des backends en Java et Spring Boot, avec la sécurité et les tests intégrés dès le départ. Avec Python, je travaille sur le machine learning et les modèles de langage locaux, et je mesure leurs performances avant qu'ils n'arrivent aux utilisateurs.",
-  "BCM, my contract manager, is live: try the demo.":
-    "BCM, mon logiciel de gestion des contrats, est en ligne : essayez la démo.",
+  "BCM, my contract manager, is live, and you can try the demo.":
+    "BCM, mon logiciel de gestion des contrats, est en ligne, et vous pouvez essayer la démo.",
   "See how BCM works":
     "Découvrir comment fonctionne BCM",
   "Open the live demo":
@@ -109,10 +109,10 @@ const fr: Record<string, string> = {
     "Ouvrir l'image en taille réelle",
   "Also on GitHub":
     "Aussi sur GitHub",
-  "Sales forecasts for retail stores: AutoML models tracked in MLflow, served by FastAPI, packaged in Docker with CI.":
-    "Prévisions de ventes pour des magasins : modèles AutoML suivis dans MLflow, servis par FastAPI, empaquetés avec Docker, avec CI.",
-  "My bachelor's thesis, and the first version of BCM: a Spring Boot API with an Angular front end.":
-    "Mon mémoire de licence, et la première version de BCM : une API Spring Boot avec un front-end Angular.",
+  "Sales forecasts for retail stores, with AutoML models tracked in MLflow, served by FastAPI and packaged in Docker with CI.":
+    "Prévisions de ventes pour des magasins, avec des modèles AutoML suivis dans MLflow, servis par FastAPI et empaquetés dans Docker avec CI.",
+  "My bachelor's thesis and the first version of BCM, with a Spring Boot API and an Angular front end.":
+    "Mon mémoire de licence et la première version de BCM, avec une API Spring Boot et un front-end Angular.",
   "View on GitHub":
     "Voir sur GitHub",
   "Follow a request through BCM":
@@ -199,16 +199,16 @@ const fr: Record<string, string> = {
     "L'API lit le texte du PDF enregistré, avec l'OCR pour les pages numérisées.",
   "A model running on the same server suggests renewal, notice period and dates, quoting the clause for each.":
     "Un modèle qui tourne sur le même serveur suggère le renouvellement, le préavis et les dates, en citant la clause de chacun.",
-  "Meanwhile fixed rules read the same text: the quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.":
-    "Pendant ce temps, des règles fixes lisent le même texte : la citation doit figurer dans le PDF et contenir la valeur. Si les règles et le modèle ne sont pas d'accord, le champ reste vide.",
+  "Meanwhile fixed rules read the same text. The quote has to exist in the PDF and contain the value, and if rules and model disagree the field stays empty.":
+    "Pendant ce temps, des règles fixes lisent le même texte. La citation doit figurer dans le PDF et contenir la valeur. Si les règles et le modèle ne sont pas d'accord, le champ reste vide.",
   "The suggestions appear on screen, each with its quote.":
     "Les suggestions s'affichent à l'écran, chacune avec sa citation.",
   "Saving happens only after someone confirms.":
     "L'enregistrement n'a lieu qu'après une confirmation humaine.",
   "Two things I work on":
     "Les deux domaines sur lesquels je travaille",
-  "I often use them together: the backend keeps the data safe, the AI saves time for the people using it.":
-    "Je les utilise souvent ensemble : le backend protège les données, l'IA fait gagner du temps à ceux qui les utilisent.",
+  "I often use them together. The backend keeps the data safe, and the AI saves time for the people using it.":
+    "Je les utilise souvent ensemble. Le backend protège les données et l'IA fait gagner du temps à ceux qui les utilisent.",
   "Where you can see it":
     "Où le voir",
   "Backend with Java":
@@ -269,14 +269,14 @@ const fr: Record<string, string> = {
     "un modèle local lit chaque contrat et en propose les dates ; rien n'est enregistré tant que l'administrateur n'a pas validé.",
   "Forecasts from the data you already have":
     "Des prévisions à partir des données que vous avez déjà",
-  "Sales, orders or consumption: a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.":
-    "Ventes, commandes ou consommations : un modèle apprend de votre historique et estime les besoins des prochains mois, pour planifier achats et stocks sur la base de chiffres concrets.",
+  "For sales, orders or consumption, a model learns from your history and estimates what the coming months will need, so purchases and stock are planned on numbers.":
+    "Pour les ventes, les commandes ou les consommations, un modèle apprend de votre historique et estime les besoins des prochains mois, pour planifier achats et stocks sur la base de chiffres concrets.",
   "In the sales project":
     "Dans le projet sur les ventes",
   "sales forecasts for retail stores, from raw data to a ready-to-use service, with the code public on GitHub.":
     "des prévisions de ventes pour des magasins, des données brutes à un service prêt à l'emploi, avec le code public sur GitHub.",
-  "Tell me which task takes up the most time in your company: we'll work out together whether it can be automated, and how.":
-    "Dites-moi quelle tâche prend le plus de temps dans votre entreprise : nous verrons ensemble si elle peut être automatisée, et comment.",
+  "Tell me which task takes up the most time in your company, and we'll work out together whether it can be automated, and how.":
+    "Dites-moi quelle tâche prend le plus de temps dans votre entreprise, et nous verrons ensemble si elle peut être automatisée, et comment.",
   "Write to me on LinkedIn":
     "Écrivez-moi sur LinkedIn",
   "About me":
@@ -285,8 +285,8 @@ const fr: Record<string, string> = {
     "Donato Corbacio",
   "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme. I live in Monopoli.":
     "Je suis diplômé en informatique et technologies de production logicielle de l'Université de Bari. Après ma licence, j'ai choisi de me spécialiser en Python et en IA générative avec une formation IFTS. Je vis à Monopoli.",
-  "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where two habits come from: understanding how a technical business really works, and looking for the cause of a fault before replacing parts, which is how I still treat bugs.":
-    "Avant le logiciel, de 2011 à 2020, j'ai été technicien mécatronicien, en contact avec les clients chaque jour. C'est de là que viennent deux habitudes : comprendre comment fonctionne vraiment une entreprise technique, et chercher la cause d'une panne avant de changer des pièces. C'est toujours ainsi que j'aborde les bugs.",
+  "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where I learned to understand how a technical business really works, and to look for the cause of a fault before replacing parts. I still treat bugs the same way.":
+    "Avant le logiciel, de 2011 à 2020, j'ai été technicien mécatronicien, en contact avec les clients chaque jour. J'y ai appris à comprendre comment fonctionne vraiment une entreprise technique et à chercher la cause d'une panne avant de changer des pièces. C'est toujours ainsi que j'aborde les bugs.",
   "Work and study":
     "Parcours",
   "now":
@@ -319,8 +319,8 @@ const fr: Record<string, string> = {
     "Retour à l'accueil",
   "Case study":
     "Étude de cas",
-  "BCM: the last day to cancel, before the contract renews itself":
-    "BCM : le dernier jour pour résilier, avant que le contrat ne se renouvelle tout seul",
+  "BCM tells you the last day to cancel, before the contract renews itself":
+    "BCM vous indique le dernier jour pour résilier, avant que le contrat ne se renouvelle tout seul",
   "A web app for small Italian companies that works out when each contract must be cancelled, sends a reminder in time, checks supplier e-invoices against the contract and keeps an invoice out of the payment file when its IBAN has changed.":
     "Une application web pour les petites entreprises italiennes qui calcule jusqu'à quand chaque contrat doit être résilié, prévient à temps, compare les factures électroniques des fournisseurs au contrat et écarte du fichier de paiement une facture dont l'IBAN a changé.",
   "Try the live demo":
@@ -433,12 +433,12 @@ const fr: Record<string, string> = {
     "L'utilisateur voit chaque suggestion à côté de sa clause, et rien n'est enregistré tant qu'il ne confirme pas.",
   "How it was measured":
     "Comment elle a été mesurée",
-  "29 real Italian contracts, anonymised and labelled by hand, split into sets once, before any model was tried: development sets for tuning, and blind sets that were never tuned on.":
-    "29 vrais contrats italiens, anonymisés et annotés à la main, répartis en ensembles une seule fois, avant d'essayer le moindre modèle : des ensembles de développement pour l'ajustement, et des ensembles à l'aveugle jamais utilisés pour ajuster.",
+  "29 real Italian contracts, anonymised and labelled by hand, split into sets once, before any model was tried. The development sets are for tuning, and the blind sets were never tuned on.":
+    "29 vrais contrats italiens, anonymisés et annotés à la main, répartis en ensembles une seule fois, avant d'essayer le moindre modèle. Les ensembles de développement servent à l'ajustement, et les ensembles à l'aveugle n'ont jamais été utilisés pour ajuster.",
   "The decision rule was fixed before the blind runs. On the blind sets the system proposed no wrong value on the fields that move a deadline, but it found only part of the values, from about a fifth to four fifths depending on the set. When it is unsure, it leaves the field empty.":
     "La règle de décision a été fixée avant les essais à l'aveugle. Sur les ensembles à l'aveugle, le système n'a proposé aucune valeur fausse sur les champs qui déplacent une échéance, mais il n'a trouvé qu'une partie des valeurs, d'environ un cinquième à quatre cinquièmes selon l'ensemble. Quand il n'est pas sûr, il laisse le champ vide.",
-  "A later repetition gave one critical error: the model is not fully deterministic, and later fixes were written looking at documents already seen, so a new blind set is needed before claiming an error rate again.":
-    "Une nouvelle exécution a produit une erreur critique : le modèle n'est pas entièrement déterministe, et les corrections suivantes ont été écrites en regardant des documents déjà vus. Il faut donc un nouvel ensemble à l'aveugle avant d'annoncer à nouveau un taux d'erreur.",
+  "A later repetition gave one critical error. The model is not fully deterministic, and later fixes were written looking at documents already seen, so a new blind set is needed before claiming an error rate again.":
+    "Une nouvelle exécution a produit une erreur critique. Le modèle n'est pas entièrement déterministe, et les corrections suivantes ont été écrites en regardant des documents déjà vus. Il faut donc un nouvel ensemble à l'aveugle avant d'annoncer à nouveau un taux d'erreur.",
   "Measured in December 2026. Method, data splits and results are in the bcm-v2-ml repository.":
     "Mesures de décembre 2026. La méthode, la répartition des données et les résultats sont dans le dépôt bcm-v2-ml.",
   "The model runs on BCM's own server, so contract text is never sent to an external AI provider.":
@@ -529,20 +529,20 @@ const fr: Record<string, string> = {
     "Contrôles externes de disponibilité du site et de l'API, avec alertes",
   "How I used AI review tools":
     "Comment j'ai utilisé les outils de revue par IA",
-  "I reviewed the code repeatedly with AI code-review tools, and for each finding I reproduced the problem, wrote a test that fails without the fix, then fixed and deployed it. One example: uploading a file while its contract was being deleted could leave an orphan file, which a row lock fixed, with an integration test that runs both orders.":
-    "J'ai relu le code à plusieurs reprises avec des outils de revue de code par IA, et pour chaque remarque j'ai reproduit le problème, écrit un test qui échoue sans la correction, puis corrigé et déployé. Un exemple : importer un fichier pendant la suppression de son contrat pouvait laisser un fichier orphelin. Un verrou sur la ligne l'a corrigé, et un test d'intégration vérifie les deux ordres.",
+  "I reviewed the code repeatedly with AI code-review tools, and for each finding I reproduced the problem, wrote a test that fails without the fix, then fixed and deployed it. For example, uploading a file while its contract was being deleted could leave an orphan file, which a row lock fixed, with an integration test that runs both orders.":
+    "J'ai relu le code à plusieurs reprises avec des outils de revue de code par IA, et pour chaque remarque j'ai reproduit le problème, écrit un test qui échoue sans la correction, puis corrigé et déployé. Par exemple, importer un fichier pendant la suppression de son contrat pouvait laisser un fichier orphelin. Un verrou sur la ligne l'a corrigé, et un test d'intégration vérifie les deux ordres.",
   "What is still missing":
     "Ce qui manque encore",
-  "No paying customers yet: BCM has been used by me and in live tests, not by companies at scale.":
-    "Pas encore de clients payants : BCM a été utilisé par moi et lors de tests réels, pas par des entreprises à grande échelle.",
+  "No paying customers yet. BCM has been used by me and in live tests, not by companies at scale.":
+    "Pas encore de clients payants. BCM a été utilisé par moi et lors de tests réels, pas par des entreprises à grande échelle.",
   "The AI reads only renewal terms, and on hard contracts it finds a modest share of values. Other AI features, such as forecasts and a risk score, exist but stay switched off until they are reliable.":
     "L'IA ne lit que les conditions de renouvellement, et sur les contrats difficiles elle trouve une part modeste des valeurs. D'autres fonctions d'IA, comme les prévisions et un score de risque, existent mais restent désactivées tant qu'elles ne sont pas fiables.",
   "Invoices are uploaded by hand. The next step would be receiving them directly from the Italian exchange system (SdI).":
     "Les factures sont importées à la main. L'étape suivante serait de les recevoir directement du système d'échange italien (SdI).",
   "One server and no failover. Restoring data is rehearsed, while the full rebuild on a new machine is written down, to be rehearsed before the first paying customer.":
     "Un seul serveur, sans failover. La restauration des données est testée, tandis que la reconstruction complète sur une nouvelle machine est décrite pas à pas, à tester avant le premier client payant.",
-  "The source code is public for evaluation under a restrictive licence: it is not open source, and commercial use needs written permission.":
-    "Le code source est public pour évaluation sous une licence restrictive : il n'est pas open source, et toute utilisation commerciale nécessite une autorisation écrite.",
+  "The source code is public for evaluation under a restrictive licence. It is not open source, and commercial use needs written permission.":
+    "Le code source est public pour évaluation sous une licence restrictive. Il n'est pas open source, et toute utilisation commerciale nécessite une autorisation écrite.",
   "Try it yourself":
     "Essayez vous-même",
   "The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me by email or on LinkedIn.":
@@ -585,8 +585,8 @@ const fr: Record<string, string> = {
     "Confidentialité",
   "Cloudflare privacy policy":
     "Politique de confidentialité de Cloudflare",
-  "The demo opens on an English introduction, but the app itself is in Italian: BCM is built for Italian companies.":
-    "La démo s'ouvre sur une présentation en anglais, mais l'application elle-même est en italien : BCM est conçu pour les entreprises italiennes.",
+  "The demo opens on an English introduction, but the app itself is in Italian, because BCM is built for Italian companies.":
+    "La démo s'ouvre sur une présentation en anglais, mais l'application elle-même est en italien, car BCM est conçu pour les entreprises italiennes.",
   "You start from a contract that is already uploaded, and the request reaches the API.":
     "Vous partez d'un contrat déjà téléversé, et la requête arrive à l'API.",
   "If you write to me by email":
