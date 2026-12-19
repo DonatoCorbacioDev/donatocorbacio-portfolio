@@ -88,7 +88,7 @@ export const experiences: Experience[] = [
     location: "Bari",
     period: { start: "2024-05", end: "2024-08" },
     highlights: [
-      L("Built a contract management web application, with more than 10 REST APIs in Java and Spring Boot.", "Ho sviluppato un'applicazione web per la gestione dei contratti, con oltre 10 API REST in Java e Spring Boot."),
+      L("Built a contract management web application, with more than 10 REST endpoints in Java and Spring Boot.", "Ho sviluppato un'applicazione web per la gestione dei contratti, con oltre 10 endpoint REST in Java e Spring Boot."),
       L("MySQL data model with two levels of user access, Angular components and API checks with Postman.", "Schema MySQL con due livelli di accesso per gli utenti, componenti Angular e verifica delle API con Postman."),
     ],
     technologies: ["Java", "Spring Boot", "Angular", "MySQL", "REST API"],

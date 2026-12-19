@@ -17,8 +17,8 @@ const de: Record<string, string> = {
     "Zeitreihenprognosen unter Linux mit Docker.",
   "Full Stack Developer Intern":
     "Praktikant Full Stack Developer",
-  "Built a contract management web application, with more than 10 REST APIs in Java and Spring Boot.":
-    "Entwicklung einer Webanwendung zur Vertragsverwaltung mit mehr als 10 REST-APIs in Java und Spring Boot.",
+  "Built a contract management web application, with more than 10 REST endpoints in Java and Spring Boot.":
+    "Entwicklung einer Webanwendung zur Vertragsverwaltung mit mehr als 10 REST-Endpunkten in Java und Spring Boot.",
   "MySQL data model with two levels of user access, Angular components and API checks with Postman.":
     "MySQL-Datenmodell mit zwei Zugriffsebenen für Benutzer, Angular-Komponenten und Prüfung der APIs mit Postman.",
   "Mechatronics Technician":
@@ -111,8 +111,8 @@ const de: Record<string, string> = {
     "Außerdem auf GitHub",
   "Sales forecasts for retail stores, with AutoML models tracked in MLflow, served by FastAPI and packaged in Docker with CI.":
     "Umsatzprognosen für Einzelhandelsgeschäfte mit AutoML-Modellen, in MLflow nachverfolgt, über FastAPI bereitgestellt und mit CI in Docker verpackt.",
-  "My bachelor's thesis and the first version of BCM, with a Spring Boot API and an Angular front end.":
-    "Meine Bachelorarbeit und die erste Version von BCM, mit einer Spring-Boot-API und einem Angular-Frontend.",
+  "My bachelor's thesis and the first version of BCM, with a Spring Boot API and an Angular front end. I later developed the current version on my own.":
+    "Meine Bachelorarbeit und die erste Version von BCM, mit einer Spring-Boot-API und einem Angular-Frontend. Die aktuelle Version habe ich später allein entwickelt.",
   "View on GitHub":
     "Auf GitHub ansehen",
   "Follow a request through BCM":

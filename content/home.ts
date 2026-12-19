@@ -88,8 +88,8 @@ export const tour = {
       {
         name: "Business Contracts Manager (v1)",
         text: L(
-          "My bachelor's thesis and the first version of BCM, with a Spring Boot API and an Angular front end.",
-          "La mia tesi di laurea e la prima versione di BCM, con un'API Spring Boot e un front end Angular.",
+          "My bachelor's thesis and the first version of BCM, with a Spring Boot API and an Angular front end. I later developed the current version on my own.",
+          "La mia tesi di laurea e la prima versione di BCM, con un'API Spring Boot e un front end Angular. La versione attuale l'ho sviluppata dopo, da solo.",
         ),
         tech: "Java, Spring Boot, MySQL, Angular",
         href: "https://github.com/DonatoCorbacioDev/business-contracts-manager",
