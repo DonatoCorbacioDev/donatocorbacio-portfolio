@@ -6,6 +6,7 @@ import { languageNames, switcherOrder, type Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
 import Social from "@/components/Social";
 import Flag from "@/components/Flag";
+import Logo from "@/components/Logo";
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
 // `contactOnPage` is true when the page has its own #contact section.
@@ -100,15 +101,8 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     <header ref={ref} className={`top${open ? " menu-open" : ""}`}>
       <div className="wrap">
         <a className="brand" href={`/${lang}/`}>
-          <svg className="mark" viewBox="4 8 56 48" aria-hidden="true" focusable="false">
-            <mask id="mark-cut">
-              <rect x="0" y="0" width="64" height="64" fill="#fff" />
-              <path d="M48 20.5a14 14 0 1 0 0 23" fill="none" stroke="#000" strokeWidth="13" />
-            </mask>
-            <path d="M8 12h14a20 20 0 0 1 0 40H8z" mask="url(#mark-cut)" />
-            <path className="mark-c" d="M48 20.5a14 14 0 1 0 0 23" />
-          </svg>
-          {person.name}
+          <Logo />
+          <span className="sr-only">{person.name}</span>
         </a>
         <nav className="nav" aria-label={dict.mainNav}>
           {items.map((i) => (

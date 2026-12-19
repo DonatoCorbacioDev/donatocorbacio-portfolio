@@ -47,9 +47,13 @@ button,[role=tab],summary,label[for]{cursor:pointer}
 /* min-height and wrapping keep the menu readable when only the text is enlarged (WCAG 1.4.4) */
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:600}
-.mark{width:35px;height:30px;flex:none;fill:none;stroke:currentColor;stroke-width:7}
-.mark-c{stroke:var(--accent);transition:stroke .25s}
-.top.solid .mark-c{stroke:var(--accent-on-white)}
+.logo{width:auto;height:46px;aspect-ratio:777/303;flex:none;fill:none;overflow:visible}
+.logo-c{stroke:#3D8BFF;transition:stroke .25s,transform .35s var(--ease)}
+.logo-hit{stroke:#A9D0FF}
+.top.solid .brand{color:var(--hero)}
+.top.solid .logo-c{stroke:#2F7BFF}
+.top.solid .logo-hit{stroke:#8EC1FF}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.brand:hover .logo-c{transform:translate(-14px,-10px)}}
 .nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
 .nav a{white-space:nowrap;font-size:15px;text-decoration:none;padding:8px 12px;border-radius:8px;opacity:.82;transition:opacity .15s,background-color .15s}
 .nav a:hover{opacity:1;background:color-mix(in srgb,currentColor 9%,transparent)}
