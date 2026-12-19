@@ -21,9 +21,10 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
 
   useEffect(() => {
     const top = ref.current!;
+    const bar = top.querySelector<HTMLElement>(".wrap")!;
     let ticking = false;
     const update = () => {
-      const under = document.elementFromPoint(innerWidth / 2, 70);
+      const under = document.elementFromPoint(innerWidth / 2, bar.offsetHeight + 2);
       const light = !!under?.closest('[data-surface="light"]');
       top.classList.toggle("solid", light);
       top.classList.toggle("over", !light && scrollY > 8);
@@ -37,10 +38,18 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
     };
     addEventListener("scroll", onScroll, { passive: true });
     addEventListener("resize", onScroll);
+    // The bar grows when the visitor enlarges the text: its real height also
+    // sets where the page stops when a link jumps to a section.
+    const size = new ResizeObserver(() => {
+      document.documentElement.style.setProperty("--bar", `${bar.offsetHeight}px`);
+      onScroll();
+    });
+    size.observe(bar);
     update();
     return () => {
       removeEventListener("scroll", onScroll);
       removeEventListener("resize", onScroll);
+      size.disconnect();
     };
   }, []);
 
