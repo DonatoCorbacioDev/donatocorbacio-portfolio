@@ -55,7 +55,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/donato-corbacio",
   github: "https://github.com/DonatoCorbacioDev",
   cv: null as string | null, // the CV is never committed; how it is served is still open
-  // The photo is kept out of the repo (.gitignore) until Donato decides.
+  // Plain file in public/, tracked in the repo.
   photo: "/img/donato.webp" as string | null,
 };
 
@@ -74,9 +74,9 @@ export const experiences: Experience[] = [
     location: "Bari",
     period: { start: "2026-02", end: "2026-05" },
     highlights: [
-      L("Python pipelines for classifying bioacoustic recordings, plus time series forecasting work.", "Pipeline Python per la classificazione di registrazioni bioacustiche e attività di Time Series Forecasting."),
-      L("Data preprocessing, augmentation and model evaluation (precision, recall, F1; MAE, RMSE).", "Preprocessing e augmentation dei dati, valutazione dei modelli (precision, recall, F1; MAE, RMSE)."),
-      L("Batch inference scripts with logging, on Linux/WSL with Docker and Git.", "Script di inferenza batch con logging, su Linux/WSL con Docker e Git."),
+      L("Applied research on recognising sounds in bioacoustic recordings: Python pipelines to prepare balanced datasets and train neural networks.", "Ricerca applicata sul riconoscimento dei suoni in registrazioni bioacustiche: pipeline Python per preparare dataset bilanciati e addestrare reti neurali."),
+      L("Compared the models I trained from scratch with an existing pre-trained one, using accuracy and F1-score.", "Confronto tra i modelli addestrati da zero e uno già addestrato, con accuracy e F1-score."),
+      L("Time series forecasting, on Linux with Docker.", "Previsione di serie temporali, su Linux con Docker."),
     ],
     technologies: ["Python", "Machine Learning", "Docker", "Linux", "WSL"],
     verified: true,
@@ -88,8 +88,8 @@ export const experiences: Experience[] = [
     location: "Bari",
     period: { start: "2024-05", end: "2024-08" },
     highlights: [
-      L("Built an end-to-end web application for contract management, back end and front end.", "Ho realizzato un'applicazione web end-to-end per la gestione dei contratti, back-end e front-end."),
-      L("Relational data model on MySQL, role-based users and permissions, REST services tested with Postman.", "Modello dati relazionale su MySQL, utenti e permessi per ruolo, servizi REST verificati con Postman."),
+      L("Built a contract management web application, with more than 10 REST APIs in Java and Spring Boot.", "Ho sviluppato un'applicazione web per la gestione dei contratti, con oltre 10 API REST in Java e Spring Boot."),
+      L("MySQL data model with two levels of user access, Angular components and API checks with Postman.", "Schema MySQL con due livelli di accesso per gli utenti, componenti Angular e verifica delle API con Postman."),
     ],
     technologies: ["Java", "Spring Boot", "Angular", "MySQL", "REST API"],
     verified: true,
@@ -142,8 +142,9 @@ export const education: Education[] = [
   },
 ];
 
-// Shown next to the demo on non-Italian pages: the app itself is in Italian.
-export const demoLanguageNote = L("The demo app is in Italian: BCM is built for Italian companies.", "La demo è in italiano: BCM è pensato per le aziende italiane.");
+// Shown next to the demo on non-Italian pages: /en has an English landing page,
+// but the app behind "Try the demo" is in Italian (checked 2026-12-19).
+export const demoLanguageNote = L("The demo opens on an English introduction, but the app itself is in Italian: BCM is built for Italian companies.", "La demo è in italiano: BCM è pensato per le aziende italiane.");
 
 // The BCM demo exists in Italian and English: Italian pages open the Italian
 // one, every other language the English one.

@@ -9,18 +9,18 @@ const fr: Record<string, string> = {
     "Ouvert aux postes en développement logiciel et aux collaborations professionnelles.",
   "Machine Learning Intern":
     "Stagiaire en Machine Learning",
-  "Python pipelines for classifying bioacoustic recordings, plus time series forecasting work.":
-    "Pipelines Python pour classer des enregistrements bioacoustiques, et travaux de prévision de séries temporelles.",
-  "Data preprocessing, augmentation and model evaluation (precision, recall, F1; MAE, RMSE).":
-    "Prétraitement et augmentation des données, évaluation des modèles (précision, rappel, F1 ; MAE, RMSE).",
-  "Batch inference scripts with logging, on Linux/WSL with Docker and Git.":
-    "Scripts d'inférence par lots avec journalisation, sous Linux/WSL avec Docker et Git.",
+  "Applied research on recognising sounds in bioacoustic recordings: Python pipelines to prepare balanced datasets and train neural networks.":
+    "Recherche appliquée sur la reconnaissance de sons dans des enregistrements bioacoustiques : pipelines Python pour préparer des jeux de données équilibrés et entraîner des réseaux de neurones.",
+  "Compared the models I trained from scratch with an existing pre-trained one, using accuracy and F1-score.":
+    "Comparaison des modèles entraînés de zéro avec un modèle déjà entraîné, à l'aide de l'accuracy et du score F1.",
+  "Time series forecasting, on Linux with Docker.":
+    "Prévision de séries temporelles, sous Linux avec Docker.",
   "Full Stack Developer Intern":
     "Stagiaire développeur full stack",
-  "Built an end-to-end web application for contract management, back end and front end.":
-    "Réalisation d'une application web complète de gestion des contrats, back-end et front-end.",
-  "Relational data model on MySQL, role-based users and permissions, REST services tested with Postman.":
-    "Modèle de données relationnel sur MySQL, utilisateurs et droits par rôle, services REST testés avec Postman.",
+  "Built a contract management web application, with more than 10 REST APIs in Java and Spring Boot.":
+    "Développement d'une application web de gestion des contrats, avec plus de 10 API REST en Java et Spring Boot.",
+  "MySQL data model with two levels of user access, Angular components and API checks with Postman.":
+    "Schéma MySQL avec deux niveaux d'accès pour les utilisateurs, composants Angular et vérification des API avec Postman.",
   "Mechatronics Technician":
     "Technicien mécatronicien",
   "Electronic and software diagnostics on multi-brand vehicles: finding the root cause before replacing parts.":
@@ -299,8 +299,8 @@ const fr: Record<string, string> = {
     "Stage",
   "Study":
     "Études",
-  "From the first line of code to going live, now finished and open to try in a public demo.":
-    "De la première ligne de code à la mise en ligne, aujourd'hui terminé et accessible dans une démo publique.",
+  "From the first line of code to going live, with a public demo anyone can try.":
+    "De la première ligne de code à la mise en ligne, avec une démo publique que chacun peut essayer.",
   "Let's talk":
     "Parlons-en",
   "Looking for a developer for your team, or have a project to build? Write to me and we'll set up a call.":
@@ -565,8 +565,8 @@ const fr: Record<string, string> = {
     "Le responsable du traitement est Donato Corbacio, Monopoli (Bari), Italie. Vous pouvez me contacter par e-mail.",
   "What this site does not do":
     "Ce que ce site ne fait pas",
-  "No cookies, no analytics or advertising tools, no social media widgets and no contact forms. Fonts and images are served from this site, so your browser does not contact other services while you read it.":
-    "Pas de cookies, pas d'outils de statistiques ni de publicité, pas de widgets de réseaux sociaux et pas de formulaires de contact. Les polices et les images sont servies par ce site, donc votre navigateur ne contacte pas d'autres services pendant que vous lisez.",
+  "No cookies, no analytics or advertising tools, no social media widgets and no contact forms. Fonts and images are served from this site, so your browser does not load content from other services while you read it.":
+    "Pas de cookies, pas d'outils de statistiques ni de publicité, pas de widgets de réseaux sociaux et pas de formulaires de contact. Les polices et les images sont servies par ce site, donc votre navigateur ne charge aucun contenu d'autres services pendant que vous lisez.",
   "Technical data from hosting":
     "Données techniques de l'hébergement",
   "The site is hosted by Cloudflare, Inc. To deliver the pages and protect the site from attacks, Cloudflare processes the technical data that every browser sends: IP address, browser type, page requested, date and time.":
@@ -579,22 +579,24 @@ const fr: Record<string, string> = {
     "Le site contient des liens vers LinkedIn, GitHub et la démo de BCM. Dès que vous les ouvrez, leurs propres politiques de confidentialité s'appliquent.",
   "Your rights":
     "Vos droits",
-  "You can ask for access to your data, correction, deletion or restriction of processing, and you can object to it (articles 15 to 21 GDPR). You also have the right to lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali, garanteprivacy.it).":
-    "Vous pouvez demander l'accès à vos données, leur rectification, leur effacement ou la limitation du traitement, et vous pouvez vous y opposer (articles 15 à 21 du RGPD). Vous avez aussi le droit d'introduire une réclamation auprès de l'autorité italienne de protection des données (Garante per la protezione dei dati personali, garanteprivacy.it).",
+  "You can ask for access to your data, correction, deletion or restriction of processing, a copy to take elsewhere where the law provides for it (portability), and you can object to the processing (articles 15 to 21 GDPR). You also have the right to lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali, garanteprivacy.it).":
+    "Vous pouvez demander l'accès à vos données, leur rectification, leur effacement ou la limitation du traitement, une copie à transférer ailleurs lorsque la loi le prévoit (portabilité), et vous pouvez vous opposer au traitement (articles 15 à 21 du RGPD). Vous avez aussi le droit d'introduire une réclamation auprès de l'autorité italienne de protection des données (Garante per la protezione dei dati personali, garanteprivacy.it).",
   "Privacy":
     "Confidentialité",
   "Cloudflare privacy policy":
     "Politique de confidentialité de Cloudflare",
-  "The demo app is in Italian: BCM is built for Italian companies.":
-    "La démo est en italien : BCM est conçu pour les entreprises italiennes.",
+  "The demo opens on an English introduction, but the app itself is in Italian: BCM is built for Italian companies.":
+    "La démo s'ouvre sur une présentation en anglais, mais l'application elle-même est en italien : BCM est conçu pour les entreprises italiennes.",
   "You start from a contract that is already uploaded, and the request reaches the API.":
     "Vous partez d'un contrat déjà téléversé, et la requête arrive à l'API.",
   "If you write to me by email":
     "Si vous m'écrivez par e-mail",
+  "If the connection to the site fails, some browsers can send Cloudflare a short technical report about the error (Network Error Logging), at a Cloudflare address. It is used to find network problems, on the same legal basis. According to Cloudflare, your IP address is dropped as soon as the report has been processed.":
+    "Si la connexion au site échoue, certains navigateurs peuvent envoyer à Cloudflare un court rapport technique sur l'erreur (Network Error Logging), à une adresse de Cloudflare. Il sert à repérer les problèmes de réseau, sur la même base juridique. Selon Cloudflare, votre adresse IP est supprimée dès que le rapport a été traité.",
   "If you write to me, I receive your email address, your name and whatever you put in the message. I use them only to reply and to follow up on your request, not for newsletters or advertising, and I don't pass them to others for their own purposes.":
     "Si vous m'écrivez, je reçois votre adresse e-mail, votre nom et le contenu de votre message. Je les utilise uniquement pour vous répondre et suivre votre demande, pas pour des newsletters ni de la publicité, et je ne les transmets pas à des tiers pour leurs propres finalités.",
-  "The legal basis is taking steps at your request before a possible contract (art. 6(1)(b) GDPR) or, for other messages, the legitimate interest in replying to you (art. 6(1)(f) GDPR). I keep messages for as long as needed to handle the request and any working relationship that follows; you can ask me to delete them at any time.":
-    "La base juridique est l'exécution de mesures précontractuelles prises à votre demande (art. 6, par. 1, point b du RGPD) ou, pour les autres messages, l'intérêt légitime à vous répondre (art. 6, par. 1, point f du RGPD). Je conserve les messages le temps nécessaire pour traiter la demande et l'éventuelle collaboration qui en découle ; vous pouvez me demander de les supprimer à tout moment.",
+  "The legal basis is taking steps at your request before a possible contract (art. 6(1)(b) GDPR) or, for other messages, the legitimate interest in replying to you (art. 6(1)(f) GDPR). I delete messages within 12 months of the last one. I keep longer only those about a working relationship, for as long as it lasts, and those the law requires me to keep. You can ask me to delete yours at any time. Writing to me is up to you, but without your email address I can't reply.":
+    "La base juridique est l'exécution de mesures précontractuelles prises à votre demande (art. 6, par. 1, point b du RGPD) ou, pour les autres messages, l'intérêt légitime à vous répondre (art. 6, par. 1, point f du RGPD). Je supprime les messages dans les 12 mois qui suivent le dernier. Je ne conserve plus longtemps que ceux liés à une collaboration, tant qu'elle dure, et ceux que la loi m'oblige à garder. Vous pouvez me demander de supprimer les vôtres à tout moment. Vous êtes libre de m'écrire ou non, mais sans votre adresse e-mail je ne peux pas vous répondre.",
   "The mailbox is provided by Zoho Mail, on an account in Zoho's European data centre region. How Zoho processes data, including any transfers outside the European Union, is described in its privacy policy.":
     "La boîte mail est fournie par Zoho Mail, avec un compte dans la région européenne des centres de données de Zoho. La manière dont Zoho traite les données, y compris d'éventuels transferts hors de l'Union européenne, est décrite dans sa politique de confidentialité.",
   "Zoho privacy policy":

@@ -9,7 +9,7 @@ import Trace from "@/components/Trace";
 import { getDictionary } from "@/content/dictionaries";
 import { about, contact, pillars, services, tour, trace, type NodeId } from "@/content/home";
 import { demoLanguageNote, demoUrl, education, experiences, site, type Period } from "@/content/profile";
-import { hasLocale, t, type Locale } from "@/lib/i18n";
+import { dateLocale, hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
 import imgHome from "@/assets/img/bcm-home.webp";
 import imgContracts from "@/assets/img/bcm-contracts.webp";
@@ -18,11 +18,15 @@ import imgAi from "@/assets/img/bcm-ai-panel.webp";
 
 const tourImages = { home: { img: imgHome }, contracts: { img: imgContracts }, invoices: { img: imgInvoices, fit: true }, ai: { img: imgAi, fit: true } };
 
-const year = (ym: string) => ym.slice(0, 4);
-const span = (p: Period, now: string) => {
-  const a = year(p.start);
-  const b = p.end ? year(p.end) : now;
-  return a === b ? a : `${a} – ${b}`;
+// "Feb – May 2026" within one year, "Oct 2025 – Jun 2026" across years.
+// Month and year stay on the same line.
+const span = (p: Period, now: string, lang: Locale) => {
+  const part = (ym: string, opts: Intl.DateTimeFormatOptions) =>
+    new Date(`${ym}-01T00:00:00Z`).toLocaleDateString(dateLocale[lang], { ...opts, timeZone: "UTC" });
+  const full = (ym: string) => part(ym, { month: "short", year: "numeric" }).replace(/ /g, "\u00a0");
+  if (!p.end) return `${full(p.start)} – ${now}`;
+  const sameYear = p.start.slice(0, 4) === p.end.slice(0, 4);
+  return `${sameYear ? part(p.start, { month: "short" }) : full(p.start)} – ${full(p.end)}`;
 };
 
 const PillarIcon = ({ kind }: { kind: "server" | "nodes" }) =>
@@ -37,15 +41,15 @@ const PillarIcon = ({ kind }: { kind: "server" | "nodes" }) =>
 function timeline(lang: Locale) {
   const now = t(about.now, lang);
   const work = experiences.filter((e) => e.verified).map((e) => ({
-    id: e.id, period: e.period, title: t(e.role, lang), text: e.highlights[0] ? t(e.highlights[0], lang) : "", kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
+    id: e.id, period: e.period, title: t(e.role, lang), points: e.highlights.map((h) => t(h, lang)), kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
   }));
   const study = education.filter((e) => e.verified && e.id !== "diploma" && e.period).map((e) => ({
-    id: e.id, period: e.period as Period, title: t(e.title, lang), text: "", kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
+    id: e.id, period: e.period as Period, title: t(e.title, lang), points: [] as string[], kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
   }));
   const rows = [...work, ...study].sort((a, b) => (b.period.end ?? "9999").localeCompare(a.period.end ?? "9999"));
   return [
-    { id: "bcm", when: "2025 – 2026", title: t(about.bcm.title, lang), kind: t(about.kinds.project, lang), text: t(about.bcm.text, lang), past: false },
-    ...rows.map((r) => ({ id: r.id, when: span(r.period, now), title: r.title, kind: r.kind, text: r.text, past: r.past })),
+    { id: "bcm", when: span({ start: "2025-10", end: "2026-12" }, now, lang), title: t(about.bcm.title, lang), kind: t(about.kinds.project, lang), points: [t(about.bcm.text, lang)], past: false },
+    ...rows.map((r) => ({ id: r.id, when: span(r.period, now, lang), title: r.title, kind: r.kind, points: r.points, past: r.past })),
   ];
 }
 
@@ -141,7 +145,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <div className="wrap about-grid">
             <div className="about-text">
               {site.photo && (
-                // Plain <img>: the photo lives in public/ and is not part of the repo.
+                // Plain <img>: the photo is a small file served from public/.
                 // eslint-disable-next-line @next/next/no-img-element
                 <img className="photo" src={site.photo} alt={t(about.photoAlt, lang)} width={112} height={112} loading="lazy" />
               )}
@@ -155,7 +159,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   <div>
                     <b>{r.title}</b>
                     <span className="kind">{r.kind}</span>
-                    {r.text && <p>{r.text}</p>}
+                    {r.points.length === 1 && <p>{r.points[0]}</p>}
+                    {r.points.length > 1 && <ul>{r.points.map((p, i) => <li key={i}>{p}</li>)}</ul>}
                   </div>
                 </li>
               ))}

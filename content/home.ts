@@ -306,7 +306,7 @@ export const about = {
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), internship: L("Internship", "Tirocinio"), study: L("Study", "Studio") },
   bcm: {
     title: L("BCM", "BCM"),
-    text: L("From the first line of code to going live, now finished and open to try in a public demo.", "Dalla prima riga di codice alla messa online, oggi completo e provabile in una demo pubblica."),
+    text: L("From the first line of code to going live, with a public demo anyone can try.", "Dalla prima riga di codice alla messa online, con una demo pubblica che chiunque può provare."),
   },
 };
 
