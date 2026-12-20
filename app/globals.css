@@ -51,12 +51,31 @@ button,[role=tab],summary,label[for]{cursor:pointer}
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;font-weight:600}
 .logo{width:auto;height:46px;aspect-ratio:756/303;flex:none;fill:none;overflow:visible}
-.logo-c{stroke:#3D8BFF;transition:stroke .25s,transform .35s var(--ease)}
-.logo-hit{stroke:#A9D0FF}
+.logo-c{stroke:#3D8BFF;transition:stroke .25s}
+.logo-hit .logo-c{stroke:#A9D0FF}
 .top.solid .brand{color:var(--hero)}
 .top.solid .logo-c{stroke:#2F7BFF}
-.top.solid .logo-hit{stroke:#8EC1FF}
-@media (hover:hover) and (prefers-reduced-motion:no-preference){.brand:hover .logo-c{transform:translate(-14px,-10px)}}
+.top.solid .logo-hit .logo-c{stroke:#8EC1FF}
+.lt{--near:0;fill:color-mix(in srgb,#3D8BFF calc(var(--near)*100%),currentColor);transform:translateY(calc(var(--near)*var(--lift)));transition:transform .18s var(--ease)}
+@media (prefers-reduced-motion:no-preference){
+  .logo-d{animation:logo-left .7s var(--ease) both}
+  .logo-c{animation:logo-corner .75s .3s cubic-bezier(.25,1.35,.45,1) both}
+  .logo-hit{animation:logo-appear .5s .95s both}
+  .logo .in{animation:logo-letter .45s calc(.75s + var(--i)*45ms) var(--ease) both}
+  .logo .dot-i{animation:logo-drop .9s 1.45s both}
+}
+@keyframes logo-left{from{transform:translateX(-90px);opacity:0}}
+@keyframes logo-corner{from{transform:translate(150px,90px);opacity:0}}
+@keyframes logo-appear{from{opacity:0}}
+@keyframes logo-letter{from{transform:translateX(-26px);opacity:0}}
+@keyframes logo-drop{
+  0%{transform:translateY(-130px);opacity:0;animation-timing-function:ease-in}
+  45%{transform:none;opacity:1;animation-timing-function:ease-out}
+  65%{transform:translateY(-30px);animation-timing-function:ease-in}
+  82%{transform:none;animation-timing-function:ease-out}
+  91%{transform:translateY(-8px);animation-timing-function:ease-in}
+  100%{transform:none}
+}
 .nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
 .nav a{white-space:nowrap;font-size:15px;text-decoration:none;padding:8px 12px;border-radius:8px;opacity:.82;transition:opacity .15s,background-color .15s}
 .nav a:hover{opacity:1;background:color-mix(in srgb,currentColor 9%,transparent)}
