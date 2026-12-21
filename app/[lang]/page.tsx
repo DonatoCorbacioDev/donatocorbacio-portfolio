@@ -130,14 +130,14 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </ul>
           </div>
 
-          <div className="wrap srv-more">
+          <div className="wrap srv-more" id="examples">
             <h3>{t(examples.title, lang)}</h3>
             <p>{t(examples.intro, lang)}</p>
             <Examples
               label={t(examples.title, lang)}
               items={[
                 {
-                  id: "jobs", name: t(examples.jobs, lang), intro: t(jobsExample.intro, lang),
+                  id: "jobs", kind: t(examples.software, lang), name: t(examples.jobs, lang), intro: t(jobsExample.intro, lang),
                   panel: (
                     <Jobs
                       phone={t(jobsExample.phone, lang)}
@@ -151,7 +151,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   ),
                 },
                 {
-                  id: "order", name: t(examples.order, lang), intro: t(orderExample.intro, lang),
+                  id: "order", kind: t(examples.software, lang), name: t(examples.order, lang), intro: t(orderExample.intro, lang),
                   panel: <OrderExample locale={dateLocale[lang]} priceCents={orderExample.priceCents} stock={orderExample.stock} text={{
                     title: t(orderExample.title, lang), customerLabel: t(orderExample.customerLabel, lang), customer: t(orderExample.customer, lang),
                     itemLabel: t(orderExample.itemLabel, lang), item: t(orderExample.item, lang), qtyLabel: t(orderExample.qtyLabel, lang),
@@ -161,7 +161,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   }} />,
                 },
                 {
-                  id: "request", name: t(examples.request, lang), intro: t(requestExample.intro, lang),
+                  id: "request", kind: t(examples.withAi, lang), name: t(examples.request, lang), intro: t(requestExample.intro, lang),
                   panel: <RequestExample
                     href={`/${lang}/bcm/`}
                     message={requestExample.message.map((m) => ({ before: t(m.before, lang), marked: t(m.marked, lang) }))}

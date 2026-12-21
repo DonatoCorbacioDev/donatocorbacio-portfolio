@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
-import { person } from "@/content/profile";
+import { askText, questions, type AskText } from "@/content/ask";
+import { demoUrl, person, site } from "@/content/profile";
 import { description, ogImage, siteUrl } from "@/content/seo";
 import { alternates, hasLocale, locales, ogLocale, t } from "@/lib/i18n";
+import Ask from "@/components/Ask";
 import GridGlow from "@/components/GridGlow";
 import "../globals.css";
 
@@ -71,6 +73,17 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html lang={lang} className={plex.variable}>
       <body>
         {children}
+        <Ask
+          text={Object.fromEntries(Object.entries(askText).map(([k, v]) => [k, t(v, lang)])) as AskText<string>}
+          questions={questions.map(({ id, q, a, link }) => ({
+            id,
+            q: t(q, lang),
+            a: t(a, lang),
+            link: link && { label: t(link.label, lang), href: link.href === "demo" ? demoUrl(lang) : `/${lang}/${link.href}` },
+          }))}
+          whatsapp={site.whatsapp}
+          contactHref={`/${lang}/#contact`}
+        />
         <GridGlow />
       </body>
     </html>

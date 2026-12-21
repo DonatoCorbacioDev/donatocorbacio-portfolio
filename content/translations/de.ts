@@ -799,6 +799,62 @@ const de: Record<string, string> = {
     "So setze ich KI in BCM ein",
   "It takes about 30 minutes, Monday to Friday from 9 to 18, Italian time. I will confirm by email, with the link for the call.":
     "Es dauert etwa 30 Minuten, Montag bis Freitag von 9 bis 18 Uhr, italienische Zeit. Ich bestätige per E-Mail, mit dem Link zum Gespräch.",
+  "Answers":
+    "Antworten",
+  "Any questions?":
+    "Haben Sie eine Frage?",
+  "Are you open to a job?":
+    "Sind Sie offen für eine Festanstellung?",
+  "Can I see something you've built?":
+    "Kann ich eine Ihrer Arbeiten sehen?",
+  "Choose a question. The answers are already written, this is not an AI chat.":
+    "Wählen Sie eine Frage. Die Antworten sind bereits geschrieben, dies ist kein KI-Chat.",
+  "Close":
+    "Schließen",
+  "Do you only work locally?":
+    "Arbeiten Sie nur in Ihrer Region?",
+  "Do you work with agencies and software houses?":
+    "Arbeiten Sie mit Agenturen und Softwarehäusern zusammen?",
+  "How do you use AI?":
+    "Wie setzen Sie KI ein?",
+  "How much does it cost?":
+    "Was kostet das?",
+  "I build tools that cut down manual work, such as data retyped by hand, deadlines tracked in a spreadsheet or information buried in PDFs. We start from how you work today, then I build only what you need.":
+    "Ich entwickle Werkzeuge, die Handarbeit reduzieren, zum Beispiel von Hand abgetippte Daten, Fristen in einer Tabelle oder Informationen, die in PDFs gesucht werden müssen. Ausgangspunkt ist, wie Sie heute arbeiten. Dann entwickle ich nur, was Sie brauchen.",
+  "I'll reply within two working days.":
+    "Ich antworte innerhalb von zwei Werktagen.",
+  "It depends on what you need, so we talk about it directly, once I have understood the problem. The first conversation is free, even just in writing.":
+    "Das hängt davon ab, was Sie brauchen, deshalb besprechen wir das direkt, sobald ich das Problem verstanden habe. Das erste Gespräch ist kostenlos, auch nur schriftlich.",
+  "No, I can work remotely with companies all over Italy. If you are near Monopoli or Bari, we can also meet in person.":
+    "Nein, ich kann remote mit Unternehmen in ganz Italien arbeiten. Wenn Sie in der Nähe von Monopoli oder Bari sind, können wir uns auch persönlich treffen.",
+  "Questions and answers":
+    "Fragen und Antworten",
+  "Questions":
+    "Fragen",
+  "See how it works in BCM":
+    "So funktioniert es in BCM",
+  "See some examples":
+    "Beispiele ansehen",
+  "Send a message":
+    "Nachricht senden",
+  "Software and AI":
+    "Software und KI",
+  "Software":
+    "Software",
+  "To read documents and suggest information. It shows where it found each piece, and a person decides. In BCM the model runs on my own server, so contracts are not sent to outside AI services.":
+    "Um Dokumente zu lesen und Angaben vorzuschlagen. Die KI zeigt, woher sie stammen, und ein Mensch entscheidet. In BCM läuft das Modell auf meinem eigenen Server, die Verträge gehen also nicht an externe KI-Dienste.",
+  "What can you do for my company?":
+    "Was können Sie für mein Unternehmen tun?",
+  "Would you rather write to me?":
+    "Möchten Sie mir lieber schreiben?",
+  "Yes, on backend, integrations and AI.":
+    "Ja, bei Backend, Integrationen und KI.",
+  "Yes, on-site, hybrid or remote. I work mainly with Java and Spring Boot on the backend, and with Python on applied AI.":
+    "Ja, vor Ort, hybrid oder remote. Ich arbeite vor allem mit Java und Spring Boot im Backend und mit Python an angewandter KI.",
+  "Yes. BCM manages contracts and supplier invoices, and I designed and built it myself. The demo is online, with data from a fictional company.":
+    "Ja. BCM verwaltet Verträge und Lieferantenrechnungen, ich habe es selbst entworfen und entwickelt. Die Demo ist online, mit den Daten eines erfundenen Unternehmens.",
+  "You asked:":
+    "Ihre Frage:",
 };
 
 export default de;

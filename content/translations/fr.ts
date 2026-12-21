@@ -799,6 +799,62 @@ const fr: Record<string, string> = {
     "Voir comment j'utilise l'IA dans BCM",
   "It takes about 30 minutes, Monday to Friday from 9 to 18, Italian time. I will confirm by email, with the link for the call.":
     "Il dure environ 30 minutes, du lundi au vendredi de 9 h à 18 h, heure italienne. Je confirme par e-mail, avec le lien pour l'appel.",
+  "Answers":
+    "Réponses",
+  "Any questions?":
+    "Vous avez une question ?",
+  "Are you open to a job?":
+    "Êtes-vous disponible pour un poste en entreprise ?",
+  "Can I see something you've built?":
+    "Puis-je voir l'une de vos réalisations ?",
+  "Choose a question. The answers are already written, this is not an AI chat.":
+    "Choisissez une question. Les réponses sont déjà écrites, ce n'est pas un chat avec une IA.",
+  "Close":
+    "Fermer",
+  "Do you only work locally?":
+    "Travaillez-vous uniquement dans votre région ?",
+  "Do you work with agencies and software houses?":
+    "Travaillez-vous avec des agences et des éditeurs de logiciels ?",
+  "How do you use AI?":
+    "Comment utilisez-vous l'IA ?",
+  "How much does it cost?":
+    "Combien ça coûte ?",
+  "I build tools that cut down manual work, such as data retyped by hand, deadlines tracked in a spreadsheet or information buried in PDFs. We start from how you work today, then I build only what you need.":
+    "Je crée des outils qui réduisent le travail manuel, comme les données ressaisies à la main, les échéances suivies dans un tableur ou les informations à chercher dans des PDF. Nous partons de votre façon de travailler actuelle, puis je développe uniquement ce dont vous avez besoin.",
+  "I'll reply within two working days.":
+    "Je vous réponds sous deux jours ouvrés.",
+  "It depends on what you need, so we talk about it directly, once I have understood the problem. The first conversation is free, even just in writing.":
+    "Cela dépend de vos besoins, nous en parlons donc directement, une fois que j'ai compris le problème. Le premier échange est gratuit, même simplement par écrit.",
+  "No, I can work remotely with companies all over Italy. If you are near Monopoli or Bari, we can also meet in person.":
+    "Non, je peux travailler à distance avec des entreprises de toute l'Italie. Si vous êtes près de Monopoli ou de Bari, nous pouvons aussi nous rencontrer.",
+  "Questions and answers":
+    "Questions et réponses",
+  "Questions":
+    "Questions",
+  "See how it works in BCM":
+    "Voir comment cela fonctionne dans BCM",
+  "See some examples":
+    "Voir quelques exemples",
+  "Send a message":
+    "Laisser un message",
+  "Software and AI":
+    "Logiciel et IA",
+  "Software":
+    "Logiciel",
+  "To read documents and suggest information. It shows where it found each piece, and a person decides. In BCM the model runs on my own server, so contracts are not sent to outside AI services.":
+    "Pour lire des documents et proposer des informations. L'IA montre d'où elles viennent, et c'est une personne qui décide. Dans BCM, le modèle tourne sur mon propre serveur : les contrats ne sont donc pas envoyés à des services d'IA externes.",
+  "What can you do for my company?":
+    "Que pouvez-vous faire pour mon entreprise ?",
+  "Would you rather write to me?":
+    "Vous préférez m'écrire ?",
+  "Yes, on backend, integrations and AI.":
+    "Oui, sur le backend, les intégrations et l'IA.",
+  "Yes, on-site, hybrid or remote. I work mainly with Java and Spring Boot on the backend, and with Python on applied AI.":
+    "Oui, sur site, en hybride ou à distance. Je travaille surtout avec Java et Spring Boot côté backend, et avec Python pour l'IA appliquée.",
+  "Yes. BCM manages contracts and supplier invoices, and I designed and built it myself. The demo is online, with data from a fictional company.":
+    "Oui. BCM gère les contrats et les factures des fournisseurs, je l'ai conçu et développé moi-même. La démo est en ligne, avec les données d'une entreprise fictive.",
+  "You asked:":
+    "Votre question :",
 };
 
 export default fr;

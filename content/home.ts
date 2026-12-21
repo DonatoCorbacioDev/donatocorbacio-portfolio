@@ -297,6 +297,8 @@ export const services = {
 export const examples = {
   title: L("Three examples to try", "Tre esempi da provare"),
   intro: L("Three everyday situations in a company, and what software can change. They are simulations with invented data.", "Tre situazioni di tutti i giorni in azienda, e cosa può cambiare con un software. Sono simulazioni, con dati inventati."),
+  software: L("Software", "Software"),
+  withAi: L("Software and AI", "Software e AI"),
   jobs: L("Jobs and deadlines", "Interventi e scadenze"),
   order: L("Orders entered once", "Ordini scritti una volta sola"),
   request: L("Emails read by AI", "Email lette dall'AI"),
