@@ -68,6 +68,7 @@ export default function ContactForm({ text: t, privacyHref, locale }: Props) {
 
   return (
     <form className="form-card" method="post" action="/api/contact" aria-label={t.label} onSubmit={submit}>
+      <noscript><p>{t.noScript}</p></noscript>
       <label htmlFor="f-message">{t.message}</label>
       <p id="f-hint">{t[hint]}</p>
       <textarea ref={message} id="f-message" name="message" rows={4} maxLength={3000} aria-describedby="f-hint" required />
@@ -109,7 +110,6 @@ export default function ContactForm({ text: t, privacyHref, locale }: Props) {
         {state === "sending" ? t.sending : t.send}
       </button>
       <p className="form-error" role="alert">{state === "failed" ? t.failed : ""}</p>
-      <noscript><p>{t.noScript}</p></noscript>
     </form>
   );
 }

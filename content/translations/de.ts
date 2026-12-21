@@ -37,10 +37,10 @@ const de: Record<string, string> = {
     "ReadyForIT-Programm: AI & Business Automation",
   "Open to employment or freelance work, on-site, hybrid or remote":
     "Offen für eine Festanstellung oder freie Mitarbeit, vor Ort, hybrid oder remote",
-  "with AI a person can check.":
-    "mit KI-Ergebnissen, die ein Mensch prüft.",
-  "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
-    "Ich bin Donato Corbacio, Softwareentwickler in Monopoli bei Bari. Ich baue Backends mit Java und Spring Boot, mit Sicherheit und Tests von Anfang an. Mit Python arbeite ich an Machine Learning und lokalen Sprachmodellen und messe, wie gut sie funktionieren, bevor sie bei den Nutzern ankommen.",
+  "Java, Python and applied AI":
+    "Java, Python und angewandte KI",
+  "I'm Donato Corbacio, from Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
+    "Ich bin Donato Corbacio aus Monopoli bei Bari. Ich baue Backends mit Java und Spring Boot, mit Sicherheit und Tests von Anfang an. Mit Python arbeite ich an Machine Learning und lokalen Sprachmodellen und messe, wie gut sie funktionieren, bevor sie bei den Nutzern ankommen.",
   "Open the live demo":
     "Live-Demo öffnen",
   "Screens from BCM":
@@ -715,8 +715,8 @@ const de: Record<string, string> = {
     "Kein Gespräch",
   "Any time":
     "Jede Uhrzeit",
-  "I build software for companies,":
-    "Ich entwickle Software für Unternehmen,",
+  "Software developer for":
+    "Softwareentwickler für",
   "Write to me wherever suits you best":
     "Schreiben Sie mir, wo es für Sie am bequemsten ist",
   "Three examples to try":
@@ -855,6 +855,8 @@ const de: Record<string, string> = {
     "Ja. BCM verwaltet Verträge und Lieferantenrechnungen, ich habe es selbst entworfen und entwickelt. Die Demo ist online, mit den Daten eines erfundenen Unternehmens.",
   "You asked:":
     "Ihre Frage:",
+  "See my projects":
+    "Projekte ansehen",
 };
 
 export default de;

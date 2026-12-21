@@ -276,7 +276,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <span>{t(contact.direct, lang)}</span>
               <a href={site.whatsapp}><Icon name="WhatsApp" />WhatsApp</a>
               <a href={site.linkedin}><Icon name="LinkedIn" />LinkedIn</a>
-              <a href={mailto(lang)}><Icon name="Email" />Email</a>
+              <a href={mailto(lang)}><Icon name="Email" />{site.email}</a>
               {site.cv && <a href={site.cv}>{t(contact.cv, lang)}</a>}
             </p>
             <ContactForm

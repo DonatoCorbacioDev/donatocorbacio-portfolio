@@ -37,10 +37,10 @@ const fr: Record<string, string> = {
     "Programme ReadyForIT : AI & Business Automation",
   "Open to employment or freelance work, on-site, hybrid or remote":
     "Disponible en CDI ou en freelance, sur site, en hybride ou à distance",
-  "with AI a person can check.":
-    "avec une IA qu'une personne vérifie.",
-  "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
-    "Je suis Donato Corbacio, développeur logiciel à Monopoli, près de Bari. Je construis des backends en Java et Spring Boot, avec la sécurité et les tests intégrés dès le départ. Avec Python, je travaille sur le machine learning et les modèles de langage locaux, et je mesure leurs performances avant qu'ils n'arrivent aux utilisateurs.",
+  "Java, Python and applied AI":
+    "Java, Python et IA appliquée",
+  "I'm Donato Corbacio, from Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
+    "Je suis Donato Corbacio, de Monopoli, près de Bari. Je construis des backends en Java et Spring Boot, avec la sécurité et les tests intégrés dès le départ. Avec Python, je travaille sur le machine learning et les modèles de langage locaux, et je mesure leurs performances avant qu'ils n'arrivent aux utilisateurs.",
   "Open the live demo":
     "Ouvrir la démo",
   "Screens from BCM":
@@ -715,8 +715,8 @@ const fr: Record<string, string> = {
     "Pas d'appel",
   "Any time":
     "N'importe quelle heure",
-  "I build software for companies,":
-    "Je développe des logiciels pour les entreprises,",
+  "Software developer for":
+    "Développeur logiciel",
   "Write to me wherever suits you best":
     "Écrivez-moi là où c'est le plus pratique pour vous",
   "Three examples to try":
@@ -855,6 +855,8 @@ const fr: Record<string, string> = {
     "Oui. BCM gère les contrats et les factures des fournisseurs, je l'ai conçu et développé moi-même. La démo est en ligne, avec les données d'une entreprise fictive.",
   "You asked:":
     "Votre question :",
+  "See my projects":
+    "Voir les projets",
 };
 
 export default fr;

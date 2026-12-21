@@ -1,21 +1,21 @@
 import type { Localized } from "@/content/profile";
 import { L } from "@/content/l10n";
 
-// Homepage copy in both languages. Positioning (2026-12-21): software for
-// companies, with AI a person can check. Every technical claim
+// Homepage copy in both languages. Positioning (2026-12-21): the role
+// comes first, for people who hire; companies have their own section below. Every technical claim
 // here is checked against the BCM repositories.
 
 
 export const hero = {
   status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile per un ruolo in azienda o per singoli progetti, in sede, ibrido o da remoto"),
-  lines: [L("I build software for companies,", "Sviluppo software per le aziende,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
+  lines: [L("Software developer for", "Sviluppatore software"), L("Java, Python and applied AI", "Java, Python e AI applicata")],
   lede: L(
-    "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
-    "Sono Donato Corbacio, sviluppatore software a Monopoli (Bari). Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
+    "I'm Donato Corbacio, from Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
+    "Sono Donato Corbacio, di Monopoli (Bari). Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
   ),
   ledeStrong: L("BCM, my contract manager, is live.", "BCM, il mio gestionale dei contratti, è online."),
-  primary: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
-  profile: L("Experience and studies", "Esperienza e studi"),
+  primary: L("See my projects", "Guarda i progetti"),
+  cv: L("Request my CV", "Richiedi il CV"),
   demo: L("Try the demo", "Prova la demo"),
   stageLabel: L("Screens from BCM", "Schermate di BCM"),
   alts: {

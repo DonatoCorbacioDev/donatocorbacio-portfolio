@@ -35,8 +35,8 @@ export default function Hero({ lang }: { lang: Locale }) {
           {t(hero.lede, lang)} <b>{t(hero.ledeStrong, lang)} <a href={demoUrl(lang)}>{t(hero.demo, lang)}</a></b>
         </p>
         <div className="actions in-fade" style={{ animationDelay: ".45s" }}>
-          <a className="btn b1" href="#services">{t(hero.primary, lang)}</a>
-          <a className="btn b2" href="#about">{t(hero.profile, lang)}</a>
+          <a className="btn b1" href="#work">{t(hero.primary, lang)}</a>
+          <a className="btn b2" href="#contact" data-topic="cv">{t(hero.cv, lang)}</a>
         </div>
       </div>
       <div className="stage" role="group" aria-label={t(hero.stageLabel, lang)}>
