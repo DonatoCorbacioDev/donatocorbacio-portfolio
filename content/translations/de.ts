@@ -255,10 +255,10 @@ const de: Record<string, string> = {
     "Daten fließen von selbst zwischen Warenwirtschaft, E-Rechnungen und Tabellen, statt von Hand übertragen zu werden. Wenn Sie bereits ein Programm nutzen, setze ich dort an und prüfe zuerst, ob es sich verbinden lässt.",
   "FatturaPA e-invoices are read, validated and matched to the right contract without retyping anything.":
     "Italienische E-Rechnungen im Format FatturaPA werden gelesen, validiert und dem richtigen Vertrag zugeordnet, ohne etwas abzutippen.",
-  "Documents read by AI, inside your company":
-    "Dokumente, von KI gelesen, im eigenen Unternehmen",
-  "An AI model running on your own server reads PDFs and pulls out the information you need. Documents are not sent to outside AI services, you don't pay a cloud service for every page, and a person confirms every value.":
-    "Ein KI-Modell auf Ihrem eigenen Server liest PDFs und holt die Informationen heraus, die Sie brauchen. Die Dokumente gehen an keinen externen KI-Dienst, Sie zahlen keinen Cloud-Dienst pro Seite, und ein Mensch bestätigt jeden Wert.",
+  "Generative AI on your documents":
+    "Generative KI für Ihre Dokumente",
+  "A language model, the same kind of technology behind ChatGPT, runs on your own server. It reads PDFs, pulls out the information you need and can prepare a draft to review. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Documents are not sent to outside AI services, and a person confirms every value.":
+    "Ein Sprachmodell, die gleiche Art von Technologie wie hinter ChatGPT, läuft auf einem Server in Ihrem Unternehmen. Es liest PDFs, entnimmt die Informationen, die Sie brauchen, und kann einen Entwurf zum Prüfen vorbereiten. Dieselbe Methode lässt sich auch mit Fotos und Sprachnachrichten erproben, zum Beispiel mit einem Lieferschein oder der Notiz eines Technikers. Die Dokumente gehen nicht an externe KI-Dienste, und ein Mensch bestätigt jede Angabe.",
   "a local model reads each contract and proposes its dates; nothing is saved until the administrator approves.":
     "Ein lokales Modell liest jeden Vertrag und schlägt seine Daten vor; nichts wird gespeichert, bevor der Administrator zustimmt.",
   "Forecasts from the data you already have":

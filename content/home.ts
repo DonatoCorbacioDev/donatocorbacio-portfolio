@@ -262,10 +262,10 @@ export const services = {
       ),
     },
     {
-      title: L("Documents read by AI, inside your company", "Documenti letti dall'AI, dentro l'azienda"),
+      title: L("Generative AI on your documents", "AI generativa sui tuoi documenti"),
       text: L(
-        "An AI model running on your own server reads PDFs and pulls out the information you need. Documents are not sent to outside AI services, you don't pay a cloud service for every page, and a person confirms every value.",
-        "Un modello di AI che gira su un server della tua azienda legge i PDF e ne estrae le informazioni che ti servono. I documenti non vengono inviati a servizi AI esterni, non paghi un servizio cloud per ogni pagina letta e una persona conferma ogni dato.",
+        "A language model, the same kind of technology behind ChatGPT, runs on your own server. It reads PDFs, pulls out the information you need and can prepare a draft to review. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Documents are not sent to outside AI services, and a person confirms every value.",
+        "Un modello linguistico, la stessa tecnologia alla base di ChatGPT, gira su un server della tua azienda. Legge i PDF, ne estrae le informazioni che ti servono e può preparare una bozza da rivedere. Lo stesso metodo si può provare anche su foto e messaggi vocali, per esempio una bolla o la nota di un tecnico. I documenti non vengono inviati a servizi AI esterni e una persona conferma ogni dato.",
       ),
       label: L("In BCM", "In BCM"),
       proof: L(

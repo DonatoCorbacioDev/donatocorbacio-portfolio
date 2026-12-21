@@ -255,10 +255,10 @@ const fr: Record<string, string> = {
     "Les données passent toutes seules entre le logiciel de gestion, les factures électroniques et les tableurs, au lieu d'être recopiées à la main. Si vous avez déjà un logiciel, je pars de là et je vérifie d'abord s'il peut être relié.",
   "FatturaPA e-invoices are read, validated and matched to the right contract without retyping anything.":
     "les factures électroniques italiennes FatturaPA sont lues, validées et rattachées au bon contrat sans rien ressaisir.",
-  "Documents read by AI, inside your company":
-    "Des documents lus par l'IA, au sein de l'entreprise",
-  "An AI model running on your own server reads PDFs and pulls out the information you need. Documents are not sent to outside AI services, you don't pay a cloud service for every page, and a person confirms every value.":
-    "Un modèle d'IA qui tourne sur votre propre serveur lit les PDF et en extrait les informations dont vous avez besoin. Les documents ne sont pas envoyés à des services d'IA externes, vous ne payez pas un service cloud à la page, et une personne confirme chaque valeur.",
+  "Generative AI on your documents":
+    "IA générative sur vos documents",
+  "A language model, the same kind of technology behind ChatGPT, runs on your own server. It reads PDFs, pulls out the information you need and can prepare a draft to review. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Documents are not sent to outside AI services, and a person confirms every value.":
+    "Un modèle de langage, le même type de technologie que derrière ChatGPT, tourne sur un serveur de votre entreprise. Il lit les PDF, en extrait les informations dont vous avez besoin et peut préparer un brouillon à relire. La même méthode peut être essayée sur des photos et des messages vocaux, par exemple un bon de livraison ou la note d'un technicien. Les documents ne sont pas envoyés à des services d'IA externes, et une personne confirme chaque donnée.",
   "a local model reads each contract and proposes its dates; nothing is saved until the administrator approves.":
     "un modèle local lit chaque contrat et en propose les dates ; rien n'est enregistré tant que l'administrateur n'a pas validé.",
   "Forecasts from the data you already have":
