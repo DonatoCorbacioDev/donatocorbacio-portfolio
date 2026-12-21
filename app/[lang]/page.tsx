@@ -244,11 +244,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               )}
               <h2 id="about-t">{t(about.title, lang)}</h2>
               {about.paragraphs.map((p, i) => <p key={i}>{t(p, lang)}</p>)}
-              <div className="row-links">
-                <a className="btn b-ink" href="#contact" data-topic="cv">{t(about.cv, lang)}</a>
-                <a className="btn b-line" href={site.linkedin}><Icon name="LinkedIn" />LinkedIn</a>
-                <a className="btn b-line" href={site.github}><Icon name="GitHub" />GitHub</a>
-              </div>
             </div>
             <ol className="tl" aria-label={t(about.timelineLabel, lang)}>
               {timeline(lang).map((r) => (

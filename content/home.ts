@@ -385,7 +385,6 @@ export const about = {
       "Prima del software, dal 2011 al 2020, ho fatto il tecnico meccatronico, a contatto con i clienti ogni giorno. Lì ho imparato a capire come lavora davvero un'azienda tecnica e a cercare la causa di un guasto prima di cambiare i pezzi. Affronto i bug ancora così.",
     ),
   ],
-  cv: L("Request my CV", "Richiedi il CV"),
   timelineLabel: L("Work and study", "Lavoro e studio"),
   now: L("now", "oggi"),
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), internship: L("Internship", "Tirocinio"), study: L("Study", "Studio") },
