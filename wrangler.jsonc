@@ -1,5 +1,5 @@
 // Cloudflare Workers config: serves the static export in ./out, plus a small
-// Worker that only answers the contact form. It needs the secret BREVO_API_KEY,
+// Worker that answers the contact form and Google's ownership check. It needs the secret BREVO_API_KEY,
 // set in the Cloudflare dashboard and never in this repository.
 {
   "name": "donatocorbacio-portfolio",
@@ -8,7 +8,7 @@
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"],
+    "run_worker_first": ["/api/*", "/google1945b7bbeb197863.html"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },

@@ -107,3 +107,9 @@ test("leaves every other address to the static site", async () => {
   const res = await worker.fetch(new Request(`${SITE}/privacy/`), { ASSETS: { fetch: async () => new Response("page") } });
   assert.equal(await res.text(), "page");
 });
+
+test("answers Google's ownership check without a redirect", async () => {
+  const res = await worker.fetch(new Request(`${SITE}/google1945b7bbeb197863.html`), {});
+  assert.equal(res.status, 200);
+  assert.equal(await res.text(), "google-site-verification: google1945b7bbeb197863.html");
+});

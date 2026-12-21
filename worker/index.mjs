@@ -76,9 +76,18 @@ async function contact(request, env) {
   }
 }
 
+// Proves to Google Search Console who owns the site. It must stay online. It is
+// answered here because the static files redirect addresses ending in .html.
+const GOOGLE_FILE = "google1945b7bbeb197863.html";
+
 const worker = {
   fetch(request, env) {
-    return new URL(request.url).pathname === "/api/contact" ? contact(request, env) : env.ASSETS.fetch(request);
+    const { pathname } = new URL(request.url);
+    if (pathname === "/api/contact") return contact(request, env);
+    if (pathname === `/${GOOGLE_FILE}`) {
+      return new Response(`google-site-verification: ${GOOGLE_FILE}`, { headers: { "Content-Type": "text/html; charset=utf-8", "X-Content-Type-Options": "nosniff" } });
+    }
+    return env.ASSETS.fetch(request);
   },
 };
 
