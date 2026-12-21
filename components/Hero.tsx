@@ -32,14 +32,11 @@ export default function Hero({ lang }: { lang: Locale }) {
           ))}
         </h1>
         <p className="lede in-fade" style={{ animationDelay: ".35s" }}>
-          {t(hero.lede, lang)} <b>{t(hero.ledeStrong, lang)}</b>
+          {t(hero.lede, lang)} <b>{t(hero.ledeStrong, lang)} <a href={demoUrl(lang)}>{t(hero.demo, lang)}</a></b>
         </p>
         <div className="actions in-fade" style={{ animationDelay: ".45s" }}>
-          <a className="btn b1" href="#work">
-            {t(hero.primary, lang)}
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" /></svg>
-          </a>
-          <a className="btn b2" href={demoUrl(lang)}>{t(hero.demo, lang)}</a>
+          <a className="btn b1" href="#services">{t(hero.primary, lang)}</a>
+          <a className="btn b2" href="#about">{t(hero.profile, lang)}</a>
         </div>
       </div>
       <div className="stage" role="group" aria-label={t(hero.stageLabel, lang)}>

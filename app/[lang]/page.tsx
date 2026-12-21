@@ -1,13 +1,14 @@
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Icon } from "@/components/Social";
-import CopyEmail from "@/components/CopyEmail";
+import Icon from "@/components/Icon";
+import { mailto } from "@/components/Social";
+import ContactForm from "@/components/ContactForm";
 import Hero from "@/components/Hero";
 import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
 import { getDictionary } from "@/content/dictionaries";
-import { about, contact, pillars, services, tour, trace, type NodeId } from "@/content/home";
+import { about, contact, form, pillars, services, tour, trace, type NodeId } from "@/content/home";
 import { demoLanguageNote, demoUrl, education, experiences, site, type Period } from "@/content/profile";
 import { dateLocale, hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
@@ -104,6 +105,29 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
+        <section className="sec services" id="services" data-surface="light" aria-labelledby="srv-t">
+          <div className="wrap srv-grid">
+            <div className="srv-head">
+              <h2 id="srv-t">{t(services.title, lang)}</h2>
+              <p>{t(services.intro, lang)}</p>
+              <p>{t(services.method, lang)}</p>
+              <p>{t(services.partners, lang)}</p>
+              <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
+              <a className="btn b-ink" href="#contact" data-topic="project">{t(services.cta, lang)}</a>
+              <p className="srv-free">{t(services.free, lang)}</p>
+            </div>
+            <ul className="srv-list">
+              {services.items.map((s, i) => (
+                <li key={i}>
+                  <h3>{t(s.title, lang)}</h3>
+                  <p>{t(s.text, lang)}</p>
+                  <p className="srv-proof"><b>{t(s.label, lang)}:</b> {t(s.proof, lang)}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="sec trace" data-glow id="how" aria-labelledby="how-t">
           <div className="grid" aria-hidden="true" />
           <div className="grid-hot" aria-hidden="true" />
@@ -151,6 +175,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               )}
               <h2 id="about-t">{t(about.title, lang)}</h2>
               {about.paragraphs.map((p, i) => <p key={i}>{t(p, lang)}</p>)}
+              <div className="row-links">
+                <a className="btn b-line" href={site.linkedin}><Icon name="LinkedIn" />LinkedIn</a>
+                <a className="btn b-line" href={site.github}><Icon name="GitHub" />GitHub</a>
+              </div>
             </div>
             <ol className="tl" aria-label={t(about.timelineLabel, lang)}>
               {timeline(lang).map((r) => (
@@ -168,39 +196,22 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="sec services" id="services" data-surface="light" aria-labelledby="srv-t">
-          <div className="wrap srv-grid">
-            <div className="srv-head">
-              <h2 id="srv-t">{t(services.title, lang)}</h2>
-              <p>{t(services.intro, lang)}</p>
-              <p>{t(services.partners, lang)}</p>
-              <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
-            </div>
-            <ul className="srv-list">
-              {services.items.map((s, i) => (
-                <li key={i}>
-                  <h3>{t(s.title, lang)}</h3>
-                  <p>{t(s.text, lang)}</p>
-                  <p className="srv-proof"><b>{t(s.label, lang)}:</b> {t(s.proof, lang)}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
         <section className="sec contact" data-glow id="contact" aria-labelledby="contact-t">
           <div className="grid" aria-hidden="true" />
           <div className="grid-hot" aria-hidden="true" />
           <div className="wrap contact-in">
             <h2 id="contact-t">{t(contact.title, lang)}</h2>
             <p>{t(contact.text, lang)}</p>
-            <div className="actions">
-              <a className="btn b1" href={`mailto:${site.email}`}><Icon name="Email" />{t(contact.email, lang)}</a>
-              <a className="btn b2" href={site.linkedin}><Icon name="LinkedIn" />{t(contact.linkedin, lang)}</a>
-              <a className="btn b2" href={site.github}><Icon name="GitHub" />{t(contact.github, lang)}</a>
-              {site.cv && <a className="btn b2" href={site.cv}>{t(contact.cv, lang)}</a>}
-            </div>
-            <CopyEmail email={site.email} label={t(contact.copy, lang)} done={t(contact.copied, lang)} />
+            <ContactForm
+              text={Object.fromEntries(Object.entries(form).map(([k, v]) => [k, t(v, lang)])) as Record<keyof typeof form, string>}
+              privacyHref={`/${lang}/privacy/`}
+            />
+            <p className="contact-more">
+              <span>{t(contact.direct, lang)}</span>
+              <a href={site.whatsapp}><Icon name="WhatsApp" />WhatsApp</a>
+              <a href={mailto(lang)}><Icon name="Email" />Email</a>
+              {site.cv && <a href={site.cv}>{t(contact.cv, lang)}</a>}
+            </p>
           </div>
         </section>
       </main>

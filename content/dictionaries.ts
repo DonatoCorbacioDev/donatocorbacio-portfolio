@@ -12,6 +12,7 @@ const en = {
     services: "For companies",
     about: "About",
     contact: "Contact",
+    write: "Contact me",
   },
   cv: "Download CV",
 };
@@ -29,6 +30,7 @@ const it: Dictionary = {
     services: "Per le aziende",
     about: "Chi sono",
     contact: "Contatti",
+    write: "Contattami",
   },
   cv: "Scarica il CV",
 };
@@ -43,6 +45,7 @@ const de: Dictionary = {
     services: "Für Unternehmen",
     about: "Über mich",
     contact: "Kontakt",
+    write: "Kontakt",
   },
   cv: "Lebenslauf herunterladen",
 };
@@ -57,6 +60,7 @@ const fr: Dictionary = {
     services: "Entreprises",
     about: "À propos",
     contact: "Contact",
+    write: "Me contacter",
   },
   cv: "Télécharger le CV",
 };

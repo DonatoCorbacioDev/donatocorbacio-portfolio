@@ -4,17 +4,16 @@ import { useEffect, useRef, useState } from "react";
 import type { Dictionary } from "@/content/dictionaries";
 import { languageNames, switcherOrder, type Locale } from "@/lib/i18n";
 import { person, site } from "@/content/profile";
-import Social from "@/components/Social";
+import Icon from "@/components/Icon";
 import Flag from "@/components/Flag";
 import Logo from "@/components/Logo";
 
 // `path` is the page below the language folder ("" for the homepage, "bcm/" for the case study).
-// `contactOnPage` is true when the page has its own #contact section.
-type Props = { dict: Dictionary; lang: Locale; path?: string; contactOnPage?: boolean };
+type Props = { dict: Dictionary; lang: Locale; path?: string };
 
 // Fixed header. It reads the section underneath it: over a light section it
 // turns white, over the blue ones it stays blue with a blur.
-export default function Header({ dict, lang, path = "", contactOnPage = false }: Props) {
+export default function Header({ dict, lang, path = "" }: Props) {
   const ref = useRef<HTMLElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
@@ -83,10 +82,9 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
 
   const items = [
     { href: `/${lang}/#work`, label: dict.nav.work },
+    { href: `/${lang}/#services`, label: dict.nav.services },
     { href: `/${lang}/#how`, label: dict.nav.how },
     { href: `/${lang}/#about`, label: dict.nav.about },
-    { href: `/${lang}/#services`, label: dict.nav.services },
-    { href: contactOnPage ? "#contact" : `/${lang}/#contact`, label: dict.nav.contact },
   ];
   const langLink = (
     <span className="langs">
@@ -126,7 +124,11 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
             </a>
           )}
         </nav>
-        <Social lang={lang} className="social top-social" />
+        <span className="social top-social">
+          <a href={site.linkedin} title="LinkedIn"><Icon name="LinkedIn" /><span className="sr-only">LinkedIn</span></a>
+          <a href={site.github} title="GitHub"><Icon name="GitHub" /><span className="sr-only">GitHub</span></a>
+        </span>
+        <a className="top-cta" href={`/${lang}/#contact`}>{dict.nav.write}</a>
         <button
           ref={btn}
           className="menu-btn"
@@ -136,7 +138,7 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
           onClick={() => setOpen((o) => !o)}
         >
           <span className="bars" aria-hidden="true" />
-          {dict.menu}
+          <span className="menu-t">{dict.menu}</span>
         </button>
       </div>
       <nav className="mnav" id="mnav" aria-label={dict.mainNav} hidden={!open} onClick={(e) => (e.target as Element).closest("a") && setOpen(false)}>
@@ -145,9 +147,9 @@ export default function Header({ dict, lang, path = "", contactOnPage = false }:
             {i.label}
           </a>
         ))}
+        <a href={`/${lang}/#contact`}>{dict.nav.contact}</a>
         {langLink}
         {site.cv && <a href={site.cv}>{dict.cv}</a>}
-        <Social lang={lang} className="social mnav-social" />
       </nav>
       {/* Without JavaScript the Menu button can't open anything: on small screens
           the header then scrolls with the page and shows the links as a list.

@@ -52,6 +52,8 @@ export const person = {
 export const site = {
   liveDemo: "https://bcm.donatocorbacio.dev",
   email: "dc@donatocorbacio.dev",
+  // WhatsApp Business short link: it does not contain the phone number.
+  whatsapp: "https://wa.me/message/MIA6BKE5AMZPF1",
   linkedin: "https://www.linkedin.com/in/donato-corbacio",
   github: "https://github.com/DonatoCorbacioDev",
   cv: null as string | null, // the CV is never committed; how it is served is still open

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getDictionary } from "@/content/dictionaries";
-import { cloudflarePolicy, privacy, updated, zohoPolicy } from "@/content/privacy";
+import { brevoPolicy, cloudflarePolicy, privacy, updated, whatsappPolicy, zohoPolicy } from "@/content/privacy";
 import { person, site } from "@/content/profile";
 import { ogImage } from "@/content/seo";
 import { alternates, dateLocale, hasLocale, ogLocale, t } from "@/lib/i18n";
@@ -64,6 +64,8 @@ export default async function Privacy({ params }: PageProps<"/[lang]/privacy">) 
               {s.body.map((p, j) => <p key={j}>{t(p, lang)}</p>)}
               {"email" in s && <p><a href={`mailto:${site.email}`}>{site.email}</a></p>}
               {"zoho" in s && <p><a href={zohoPolicy}>{t(privacy.zohoLink, lang)}</a></p>}
+              {"brevo" in s && <p><a href={brevoPolicy}>{t(privacy.brevoLink, lang)}</a></p>}
+              {"whatsapp" in s && <p><a href={whatsappPolicy}>{t(privacy.whatsappLink, lang)}</a></p>}
               {"cloudflare" in s && <p><a href={cloudflarePolicy}>{t(privacy.cloudflareLink, lang)}</a></p>}
             </section>
           ))}

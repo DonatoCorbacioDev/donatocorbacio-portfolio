@@ -215,10 +215,6 @@ export const limits = {
 
 export const outro = {
   title: L("Try it yourself", "Provalo tu"),
-  text: L(
-    "The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me by email or on LinkedIn.",
-    "La demo non richiede registrazione e usa dati inventati che si azzerano ogni notte. Se vuoi parlare di BCM o di un tuo progetto, scrivimi per email o su LinkedIn.",
-  ),
+  text: L("The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me.", "La demo non richiede registrazione e usa dati inventati che si azzerano ogni notte. Se vuoi parlare di BCM o di un tuo progetto, scrivimi."),
   demo: L("Open the demo", "Apri la demo"),
-  linkedin: L("Write to me on LinkedIn", "Scrivimi su LinkedIn"),
 };

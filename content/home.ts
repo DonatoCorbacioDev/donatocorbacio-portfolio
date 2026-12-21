@@ -13,9 +13,10 @@ export const hero = {
     "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
     "Sono Donato Corbacio, sviluppatore software. Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
   ),
-  ledeStrong: L("BCM, my contract manager, is live, and you can try the demo.", "BCM, il mio gestionale dei contratti, è online e puoi provarlo nella demo."),
-  primary: L("See how BCM works", "Scopri come funziona BCM"),
-  demo: L("Open the live demo", "Apri la demo"),
+  ledeStrong: L("BCM, my contract manager, is live.", "BCM, il mio gestionale dei contratti, è online."),
+  primary: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
+  profile: L("Experience and studies", "Esperienza e studi"),
+  demo: L("Try the demo", "Prova la demo"),
   stageLabel: L("Screens from BCM", "Schermate di BCM"),
   alts: {
     home: L(
@@ -223,6 +224,9 @@ export const pillars = {
 // public project really does (checked 2026-12-16 against content/bcm.ts). No prices here:
 // they belong to the future DonatoLayer site.
 export const services = {
+  free: L("The first conversation is free, even just in writing.", "Il primo confronto è gratuito, anche solo per iscritto."),
+  method: L("I worked in a garage for over eight years, looking for the cause before replacing parts. I do the same with software: first I understand the problem, then I write the code.", "Ho lavorato per oltre otto anni in officina, cercando la causa prima di cambiare i pezzi. Con il software faccio lo stesso: prima capisco il problema, poi scrivo il codice."),
+  cta: L("Tell me about your case", "Raccontami il tuo caso"),
   title: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
   intro: L(
     "If someone in your company retypes data by hand, tracks deadlines in a spreadsheet or hunts for information inside PDFs, I can build a tool that cuts down that manual work. We start from how you work today, then I build only what you need.",
@@ -310,16 +314,30 @@ export const about = {
   },
 };
 
+export const form = {
+  label: L("Contact form", "Modulo di contatto"),
+  projectHint: L("Which task takes up your time, and which tools do you use today? A few lines are enough.", "Quale attività vi porta via tempo, e con quali strumenti la fate oggi? Bastano poche righe."),
+  message: L("How can I help?", "Come posso aiutarti?"),
+  hint: L("A task that takes up your time, a role to offer or a collaboration. A few lines are enough.", "Un lavoro che vi porta via tempo, un ruolo da proporre o una collaborazione. Bastano poche righe."),
+  email: L("Your email", "La tua email"),
+  name: L("Name (optional)", "Nome (facoltativo)"),
+  trap: L("Leave this field empty", "Non compilare"),
+  privacy: L("I use this data only to reply to you. Please don't send documents or your customers' data for now.", "Uso questi dati solo per risponderti. Per ora non inviare documenti o dati dei tuoi clienti."),
+  privacyLink: L("Read the privacy notice", "Leggi l'informativa"),
+  send: L("Send the message", "Invia il messaggio"),
+  sending: L("Sending", "Invio in corso"),
+  sentTitle: L("Message sent", "Messaggio inviato"),
+  sentText: L("Thank you. I'll reply within two working days, to the email address you gave.", "Grazie. Ti rispondo entro due giorni lavorativi, all'indirizzo email che hai indicato."),
+  failed: L("The message was not sent. Your text is still here: you can try again or write me an email.", "Il messaggio non è partito. Il testo è ancora qui, puoi riprovare o scrivermi per email."),
+  noScript: L("The form needs JavaScript. You can also write me an email.", "Per usare il modulo serve JavaScript. In alternativa scrivimi per email."),
+};
+
 export const contact = {
   title: L("Let's talk", "Parliamone"),
-  text: L(
-    "Looking for a developer for your team, or have a project to build? Write to me and we'll set up a call.",
-    "Cerchi uno sviluppatore per il tuo team o hai un progetto da realizzare? Scrivimi e fissiamo una chiamata.",
-  ),
-  email: L("Write me an email", "Scrivimi un'email"),
-  copy: L("Copy email address", "Copia indirizzo email"),
-  copied: L("Address copied", "Indirizzo copiato"),
-  linkedin: L("Visit my LinkedIn", "Vai al mio LinkedIn"),
-  github: L("See my GitHub", "Vedi il mio GitHub"),
+  text: L("Looking for a developer for your team, or have a project to build? A few lines are enough. I'll reply by email within two working days.", "Cerchi uno sviluppatore per il tuo team o hai un progetto da realizzare? Bastano poche righe, ti rispondo per email entro due giorni lavorativi."),
+  direct: L("Prefer another way?", "Preferisci un altro modo?"),
+  // Subject and first lines of the email, already written in the visitor's mail app.
+  mailSubject: L("Message from your website", "Messaggio dal tuo sito"),
+  mailBody: L("Hi Donato,\n\nI'm writing from your website. ", "Ciao Donato,\n\nti scrivo dal tuo sito. "),
   cv: L("Download CV", "Scarica il CV"),
 };

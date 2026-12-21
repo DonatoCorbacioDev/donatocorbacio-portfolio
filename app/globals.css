@@ -98,6 +98,8 @@ h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 h1 .ln>span{display:inline-block}
 .lede{margin:26px 0 0;max-width:58ch;font-size:19px;color:var(--hero-ink-2)}
 .lede b{color:var(--hero-ink);font-weight:500}
+.lede a{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
+.lede a:hover{color:var(--accent)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 24px;border-radius:999px;font:500 16px var(--font);text-decoration:none;transition:transform .15s var(--ease),box-shadow .2s,background-color .2s}
 .btn:active{transform:scale(.97)}
@@ -160,6 +162,10 @@ h1 .ln>span{display:inline-block}
 @media (max-width:1100px){.ai,.phone,.browser,.feed{translate:none}}
 
 /* mobile menu */
+.top-cta{display:inline-flex;align-items:center;min-height:44px;padding:6px 20px;border:1px solid color-mix(in srgb,currentColor 38%,transparent);border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap;transition:background-color .2s}
+.top-cta:hover{background:var(--b1);color:var(--b1-ink)}
+.top.solid .top-cta:hover{background:var(--hero);color:#fff}
+@media (max-width:1023px){.top-cta{margin-left:auto;margin-right:10px}}
 .menu-btn{display:none;align-items:center;gap:10px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);background:transparent;color:inherit;font:500 15px var(--font)}
 .bars,.bars::before,.bars::after{display:block;width:14px;height:1.5px;background:currentColor;border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
 .bars{position:relative}.bars::before,.bars::after{content:"";position:absolute;left:0}.bars::before{top:-5px}.bars::after{top:5px}
@@ -279,6 +285,7 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .srv-head p{margin:20px 0 0;max-width:48ch;font-size:18px;color:var(--ink-2)}
 .srv-head .srv-cta-text{color:var(--ink);font-weight:500}
 .srv-head .btn{margin-top:28px}
+.srv-head .srv-free{margin-top:14px;font-size:16px}
 .srv-list{list-style:none;margin:0;padding:0}
 .srv-list li{padding:32px 0;border-top:1px solid var(--line-2)}
 .srv-list li:first-child{padding-top:4px;border-top:0}
@@ -297,11 +304,26 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .contact .actions{justify-content:center}
 .btn .ico{width:18px;height:18px;flex:none}
 .b1:hover .ico{transform:none}
-/* copies the address, for when no mail app opens */
-.copy-mail{justify-self:center;margin-top:14px;min-height:44px;display:grid;place-items:center;font-size:15px;color:var(--hero-ink-2)}
-.copy-mail button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
-.copy-mail button:hover{color:var(--hero-ink);text-decoration:underline;text-underline-offset:4px}
-.copy-mail .ico{width:17px;height:17px;flex:none}
+.form-card{position:relative;width:100%;max-width:640px;margin:40px 0 32px;padding:clamp(22px,3vw,32px);border-radius:18px;background:#fff;color:var(--ink);text-align:left}
+.form-card :focus-visible,.form-card:focus-visible{outline-color:var(--accent-on-white)}
+.form-card h3{margin:0;font-size:22px;font-weight:600;color:var(--hero)}
+.form-card p,.form-card label{margin:0;max-width:none;font-size:16px;color:var(--ink-2)}
+.form-card h3+p{margin-top:8px}
+.form-card label{display:block;margin-bottom:6px;font-weight:600;color:var(--hero)}
+.form-card label+p{margin-bottom:10px}
+.form-card input,.form-card textarea{display:block;width:100%;min-height:48px;margin-bottom:18px;padding:11px 13px;border:1.5px solid #6F86A3;border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.form-card textarea{resize:vertical}
+.form-card a{display:inline-block;padding-block:10px;text-decoration:underline;color:var(--accent-on-white);font-weight:600;text-underline-offset:4px}
+.form-card .btn{width:100%;margin-top:8px;border:0;background:var(--hero);color:#fff;cursor:pointer}
+.form-card .btn:hover{background:var(--accent-on-white)}
+.form-card .btn[aria-disabled=true]{opacity:.75;cursor:progress}
+.form-card .form-error:not(:empty){margin-top:14px;font-weight:600;color:#A3201D}
+.trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.contact .contact-more{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 20px;margin:0;font-size:17px}
+.contact-more a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--hero-ink);font-weight:500;text-decoration:underline;text-decoration-color:var(--b2-line);text-underline-offset:5px}
+.contact-more a:hover{text-decoration-color:currentColor}
+.about-text .row-links{margin-top:28px}
+.contact-more .ico{width:17px;height:17px;flex:none}
 .foot{padding-bottom:env(safe-area-inset-bottom);background:var(--hero);color:var(--hero-ink-2);font-size:14px;border-top:1px solid var(--b2-line)}
 .foot-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px}
 .foot-r{display:flex;align-items:center;gap:4px 20px;flex-wrap:wrap}
@@ -339,6 +361,12 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
   .map{display:none}
   .steps li b{font-size:14px}
 }
+/* phones: the menu button becomes an icon, so the contact button stays in view */
+@media (max-width:479px){
+  .top-cta{margin-right:8px;padding:6px 15px}
+  .menu-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .menu-btn{justify-content:center;width:44px;min-height:44px;padding:0}
+}
 @media (max-width:640px){
   .wrap{--gut:20px}
   .nav a:not(.cv){display:none}
@@ -366,6 +394,8 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
   .tl>li::after{left:0;top:6px}
   .when{text-align:left}
   .contact-in{text-align:left;justify-items:start}
+  .contact .contact-more{justify-content:start}
+  .contact-more span{flex-basis:100%}
   .foot-in{flex-direction:column;align-items:flex-start;gap:4px}
 }
 
@@ -485,14 +515,12 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:inherit;opacity:.72;transition:opacity .2s}
 .social a:hover{opacity:1}
 .social svg{width:19px;height:19px}
-.top-social{margin-left:8px}
+/* LinkedIn and GitHub next to the contact button, only where there is room */
+.top-social{margin-right:14px}
+@media (min-width:1200px){.top .nav{margin-inline:auto}}
+@media (max-width:1199px){.top-social{display:none}}
 .foot .social a{text-decoration:none;padding:0}
-@media (max-width:1100px){.top-social{display:none}}
 .brand{white-space:nowrap}
-.mnav-social{padding:14px 0 4px;gap:8px}
-.mnav-social a{width:44px;height:44px;padding:0;border:1px solid var(--b2-line);border-radius:10px;opacity:.9}
-@media (min-width:480px) and (max-width:1023px){.top-social{display:inline-flex;margin-left:auto;margin-right:6px}.mnav-social{display:none}}
-@media (min-width:1024px){.mnav-social{display:none}}
 @media (pointer:coarse){.social a{width:44px;height:44px}}
 .langs{display:inline-flex;align-items:center;gap:2px}
 .nav .lang,.mnav .lang{display:inline-flex;align-items:center;justify-content:center;padding:8px}

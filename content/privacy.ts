@@ -1,25 +1,19 @@
 import { L } from "@/content/l10n";
 
 // Privacy notice (GDPR art. 13). Facts checked 2026-12-16 against the live
-// site: no cookies, no analytics, no forms, no third-party requests (fonts are
+// site: no cookies, no analytics, no third-party requests (fonts are
 // self-hosted). Hosting and DNS: Cloudflare. Mailbox: Zoho Mail, EU region
-// (checked 2026-12-18). Update `updated` on any change.
+// (checked 2026-12-18). Contact form: sent through Brevo by worker/index.mjs. Update `updated` on any change.
 
 
-export const updated = "2026-12-19";
+export const updated = "2026-12-21";
 
 export const privacy = {
   metaTitle: L("Privacy notice", "Informativa sulla privacy"),
-  metaDescription: L(
-    "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the hosting provider's technical logs and the emails you choose to send me.",
-    "Come donatocorbacio.dev tratta i dati personali: nessun cookie, nessuno strumento di tracciamento o di statistica, solo i log tecnici del fornitore di hosting e le email che scegli di mandarmi.",
-  ),
+  metaDescription: L("How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the hosting provider's technical logs and the messages you choose to send me.", "Come donatocorbacio.dev tratta i dati personali: nessun cookie, nessuno strumento di tracciamento o di statistica, solo i log tecnici del fornitore di hosting e i messaggi che scegli di mandarmi."),
   back: L("Back to the home page", "Torna alla home"),
   title: L("Privacy notice", "Informativa sulla privacy"),
-  lede: L(
-    "This site does not use cookies, does not track visitors and does not collect data through forms. Here is what happens when you visit it or write to me.",
-    "Questo sito non usa cookie, non traccia chi lo visita e non raccoglie dati con moduli. Ecco cosa succede quando lo apri o mi scrivi.",
-  ),
+  lede: L("This site does not use cookies and does not track visitors. Here is which technical data is needed to show you the pages, and what happens if you write to me.", "Questo sito non usa cookie e non traccia chi lo visita. Qui trovi quali dati tecnici servono per mostrarti le pagine e cosa succede se mi scrivi."),
   updatedLabel: L("Last updated", "Ultimo aggiornamento"),
   sections: [
     {
@@ -35,10 +29,7 @@ export const privacy = {
     {
       title: L("What this site does not do", "Cosa questo sito non fa"),
       body: [
-        L(
-          "No cookies, no analytics or advertising tools, no social media widgets and no contact forms. Fonts and images are served from this site, so your browser does not load content from other services while you read it.",
-          "Niente cookie, niente strumenti di statistica o pubblicità, niente widget dei social e niente moduli di contatto. Font e immagini sono serviti da questo sito, quindi mentre leggi il browser non carica contenuti da altri servizi.",
-        ),
+        L("No cookies, no analytics or advertising tools and no social media widgets. Fonts and images are served from this site, so your browser does not load content from other services while you read it.", "Niente cookie, niente strumenti di statistica o pubblicità e niente widget dei social. Font e immagini sono serviti da questo sito, quindi mentre leggi il browser non carica contenuti da altri servizi."),
       ],
     },
     {
@@ -78,6 +69,24 @@ export const privacy = {
       zoho: true,
     },
     {
+      title: L("If you use the contact form", "Se usi il modulo di contatto"),
+      body: [
+        L("The form sends me your email address, your message and, if you give it, your name. The data passes through Cloudflare, which hosts the site, and Brevo, which delivers the message to my mailbox. The site does not store it.", "Il modulo mi invia l'email, il messaggio e, se lo scrivi, il nome. I dati passano da Cloudflare, che ospita il sito, e da Brevo, che consegna il messaggio alla mia casella. Il sito non li salva."),
+        L("I use them only to reply and to follow up on your request, on the same legal bases and with the same storage periods as emails. Your email address and message are needed for me to reply; your name is optional. If you prefer not to use the form, you can write me an email.", "Li uso solo per risponderti e per seguire la tua richiesta, con le stesse basi giuridiche e gli stessi tempi di conservazione delle email. Email e messaggio sono necessari per poterti rispondere, il nome è facoltativo. Se preferisci non usare il modulo, puoi scrivermi per email."),
+        L("Brevo is a service of Sendinblue SAS, a French company. It may keep the delivery data and a copy of the message for some time, as described in its privacy policy.", "Brevo è un servizio di Sendinblue SAS, società francese. Può conservare per un certo periodo i dati dell'invio e una copia del messaggio, come descritto nella sua informativa."),
+      ],
+      brevo: true,
+    },
+    {
+      title: L("If you write to me on WhatsApp", "Se mi scrivi su WhatsApp"),
+      body: [
+        L("The button is a plain link, so the site sends nothing to WhatsApp until you open it. If you write to me, I receive your number, your profile name and photo if you have made them visible, and whatever you put in the message. I use them only to reply and to follow up on your request, on the same legal bases as emails.", "Il pulsante è un semplice link, quindi finché non lo apri il sito non invia niente a WhatsApp. Se mi scrivi, ricevo il tuo numero, il nome e la foto del tuo profilo se li hai resi visibili, e quello che metti nel messaggio. Li uso solo per risponderti e per seguire la tua richiesta, con le stesse basi giuridiche delle email."),
+        L("I delete chats within 12 months of the last message. I keep longer only those about a working relationship, for as long as it lasts, and those the law requires me to keep. You can ask me to delete them at any time.", "Cancello le conversazioni entro 12 mesi dall'ultimo messaggio. Conservo più a lungo solo quelle legate a un rapporto di lavoro, finché dura, e quelle che la legge mi obbliga a tenere. Puoi chiedermi di cancellarle in qualsiasi momento."),
+        L("In the European Union the service is provided by WhatsApp Ireland Limited, part of the Meta group, which processes your account data under its own privacy policy, including any transfers outside the European Union. If you prefer not to use it, write me an email. Please don't send confidential documents on WhatsApp.", "Nell'Unione europea il servizio è fornito da WhatsApp Ireland Limited, del gruppo Meta, che tratta i dati del tuo account secondo la propria informativa, compresi eventuali trasferimenti fuori dall'Unione europea. Se preferisci non usarlo, scrivimi per email. Ti chiedo di non mandare documenti riservati su WhatsApp."),
+      ],
+      whatsapp: true,
+    },
+    {
       title: L("Links to other sites", "Link ad altri siti"),
       body: [
         L(
@@ -98,8 +107,12 @@ export const privacy = {
   ],
   footerLink: L("Privacy", "Privacy"),
   cloudflareLink: L("Cloudflare privacy policy", "Informativa privacy di Cloudflare"),
+  brevoLink: L("Brevo privacy policy", "Informativa privacy di Brevo"),
+  whatsappLink: L("WhatsApp privacy policy", "Informativa privacy di WhatsApp"),
   zohoLink: L("Zoho privacy policy", "Informativa privacy di Zoho"),
 };
 
 export const cloudflarePolicy = "https://www.cloudflare.com/privacypolicy/";
+export const brevoPolicy = "https://www.brevo.com/legal/privacypolicy/";
+export const whatsappPolicy = "https://www.whatsapp.com/legal/privacy-policy-eea";
 export const zohoPolicy = "https://www.zoho.com/privacy.html";

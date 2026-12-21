@@ -43,10 +43,6 @@ const de: Record<string, string> = {
     "mit KI-Ergebnissen, die ein Mensch prüft.",
   "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
     "Ich bin Donato Corbacio, Softwareentwickler. Ich baue Backends mit Java und Spring Boot, mit Sicherheit und Tests von Anfang an. Mit Python arbeite ich an Machine Learning und lokalen Sprachmodellen und messe, wie gut sie funktionieren, bevor sie bei den Nutzern ankommen.",
-  "BCM, my contract manager, is live, and you can try the demo.":
-    "BCM, meine Vertragsverwaltung, ist online, und Sie können die Demo ausprobieren.",
-  "See how BCM works":
-    "So funktioniert BCM",
   "Open the live demo":
     "Live-Demo öffnen",
   "Screens from BCM":
@@ -277,8 +273,6 @@ const de: Record<string, string> = {
     "Umsatzprognosen für Einzelhandelsgeschäfte, von den Rohdaten bis zu einem einsatzbereiten Dienst, mit öffentlichem Code auf GitHub.",
   "Tell me which task takes up the most time in your company, and we'll work out together whether it can be automated, and how.":
     "Erzählen Sie mir, welche Aufgabe in Ihrem Unternehmen am meisten Zeit kostet, und wir klären gemeinsam, ob und wie sie sich automatisieren lässt.",
-  "Write to me on LinkedIn":
-    "Schreiben Sie mir auf LinkedIn",
   "About me":
     "Über mich",
   "Donato Corbacio":
@@ -303,12 +297,6 @@ const de: Record<string, string> = {
     "Von der ersten Codezeile bis zum Livegang, mit einer öffentlichen Demo, die jeder ausprobieren kann.",
   "Let's talk":
     "Sprechen wir darüber",
-  "Looking for a developer for your team, or have a project to build? Write to me and we'll set up a call.":
-    "Suchen Sie einen Entwickler für Ihr Team oder möchten Sie ein Projekt umsetzen? Schreiben Sie mir, und wir vereinbaren ein Gespräch.",
-  "Visit my LinkedIn":
-    "Zu meinem LinkedIn",
-  "See my GitHub":
-    "Mein GitHub ansehen",
   "Download CV":
     "Lebenslauf herunterladen",
   "BCM case study":
@@ -545,18 +533,12 @@ const de: Record<string, string> = {
     "Der Quellcode ist zur Begutachtung unter einer restriktiven Lizenz öffentlich. Er ist nicht Open Source, und eine kommerzielle Nutzung erfordert eine schriftliche Erlaubnis.",
   "Try it yourself":
     "Probieren Sie es selbst",
-  "The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me by email or on LinkedIn.":
-    "Die Demo braucht keine Registrierung und läuft mit erfundenen Daten, die jede Nacht zurückgesetzt werden. Wenn Sie über BCM oder ein eigenes Projekt sprechen möchten, schreiben Sie mir per E-Mail oder auf LinkedIn.",
   "Open the demo":
     "Demo öffnen",
   "Privacy notice":
     "Datenschutzerklärung",
-  "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the hosting provider's technical logs and the emails you choose to send me.":
-    "Wie donatocorbacio.dev mit personenbezogenen Daten umgeht: keine Cookies, keine Tracking- oder Statistikwerkzeuge, nur die technischen Logs des Hosting-Anbieters und die E-Mails, die Sie mir schicken.",
   "Back to the home page":
     "Zurück zur Startseite",
-  "This site does not use cookies, does not track visitors and does not collect data through forms. Here is what happens when you visit it or write to me.":
-    "Diese Website verwendet keine Cookies, verfolgt keine Besucher und erhebt keine Daten über Formulare. Hier erfahren Sie, was passiert, wenn Sie sie besuchen oder mir schreiben.",
   "Last updated":
     "Zuletzt aktualisiert",
   "Who is responsible":
@@ -565,8 +547,6 @@ const de: Record<string, string> = {
     "Verantwortlicher ist Donato Corbacio, Monopoli (Bari), Italien. Sie erreichen mich per E-Mail.",
   "What this site does not do":
     "Was diese Website nicht tut",
-  "No cookies, no analytics or advertising tools, no social media widgets and no contact forms. Fonts and images are served from this site, so your browser does not load content from other services while you read it.":
-    "Keine Cookies, keine Statistik- oder Werbewerkzeuge, keine Social-Media-Widgets und keine Kontaktformulare. Schriften und Bilder kommen von dieser Website, sodass Ihr Browser beim Lesen keine Inhalte von anderen Diensten lädt.",
   "Technical data from hosting":
     "Technische Daten des Hostings",
   "The site is hosted by Cloudflare, Inc. To deliver the pages and protect the site from attacks, Cloudflare processes the technical data that every browser sends: IP address, browser type, page requested, date and time.":
@@ -601,12 +581,84 @@ const de: Record<string, string> = {
     "Das Postfach wird von Zoho Mail bereitgestellt, mit einem Konto in der europäischen Rechenzentrumsregion von Zoho. Wie Zoho Daten verarbeitet, einschließlich möglicher Übermittlungen außerhalb der Europäischen Union, steht in der Datenschutzerklärung von Zoho.",
   "Zoho privacy policy":
     "Datenschutzerklärung von Zoho",
-  "Copy email address":
-    "E-Mail-Adresse kopieren",
-  "Address copied":
-    "Adresse kopiert",
-  "Write me an email":
-    "Schreiben Sie mir eine E-Mail",
+  "Prefer another way?":
+    "Lieber auf einem anderen Weg?",
+  "Contact form":
+    "Kontaktformular",
+  "Your email":
+    "Ihre E-Mail-Adresse",
+  "Name (optional)":
+    "Name (optional)",
+  "Leave this field empty":
+    "Dieses Feld leer lassen",
+  "Read the privacy notice":
+    "Datenschutzerklärung lesen",
+  "Send the message":
+    "Nachricht senden",
+  "Sending":
+    "Wird gesendet",
+  "Message sent":
+    "Nachricht gesendet",
+  "The message was not sent. Your text is still here: you can try again or write me an email.":
+    "Die Nachricht wurde nicht gesendet. Ihr Text ist noch da: Versuchen Sie es erneut oder schreiben Sie mir eine E-Mail.",
+  "The form needs JavaScript. You can also write me an email.":
+    "Das Formular benötigt JavaScript. Sie können mir auch eine E-Mail schreiben.",
+  "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the hosting provider's technical logs and the messages you choose to send me.":
+    "Wie donatocorbacio.dev mit personenbezogenen Daten umgeht: keine Cookies, keine Tracking- oder Statistikwerkzeuge, nur die technischen Logs des Hosting-Anbieters und die Nachrichten, die Sie mir schicken.",
+  "This site does not use cookies and does not track visitors. Here is which technical data is needed to show you the pages, and what happens if you write to me.":
+    "Diese Website verwendet keine Cookies und verfolgt keine Besucher. Hier erfahren Sie, welche technischen Daten zum Anzeigen der Seiten nötig sind und was passiert, wenn Sie mir schreiben.",
+  "No cookies, no analytics or advertising tools and no social media widgets. Fonts and images are served from this site, so your browser does not load content from other services while you read it.":
+    "Keine Cookies, keine Statistik- oder Werbewerkzeuge und keine Social-Media-Widgets. Schriften und Bilder werden von dieser Website geliefert, Ihr Browser lädt beim Lesen also keine Inhalte von anderen Diensten.",
+  "If you use the contact form":
+    "Wenn Sie das Kontaktformular verwenden",
+  "I use them only to reply and to follow up on your request, on the same legal bases and with the same storage periods as emails. Your email address and message are needed for me to reply; your name is optional. If you prefer not to use the form, you can write me an email.":
+    "Ich verwende sie nur, um Ihnen zu antworten und Ihre Anfrage zu bearbeiten, auf denselben Rechtsgrundlagen und mit denselben Speicherfristen wie bei E-Mails. E-Mail-Adresse und Nachricht sind nötig, damit ich antworten kann, der Name ist freiwillig. Wenn Sie das Formular nicht nutzen möchten, können Sie mir eine E-Mail schreiben.",
+  "Brevo is a service of Sendinblue SAS, a French company. It may keep the delivery data and a copy of the message for some time, as described in its privacy policy.":
+    "Brevo ist ein Dienst der französischen Gesellschaft Sendinblue SAS. Er kann die Versanddaten und eine Kopie der Nachricht für eine gewisse Zeit speichern, wie in seiner Datenschutzerklärung beschrieben.",
+  "If you write to me on WhatsApp":
+    "Wenn Sie mir auf WhatsApp schreiben",
+  "The button is a plain link, so the site sends nothing to WhatsApp until you open it. If you write to me, I receive your number, your profile name and photo if you have made them visible, and whatever you put in the message. I use them only to reply and to follow up on your request, on the same legal bases as emails.":
+    "Die Schaltfläche ist ein einfacher Link, die Website sendet also nichts an WhatsApp, solange Sie ihn nicht öffnen. Wenn Sie mir schreiben, erhalte ich Ihre Nummer, Ihren Profilnamen und Ihr Profilbild, falls sichtbar, und den Inhalt Ihrer Nachricht. Ich verwende diese Daten nur, um Ihnen zu antworten und Ihre Anfrage zu bearbeiten, auf denselben Rechtsgrundlagen wie bei E-Mails.",
+  "I delete chats within 12 months of the last message. I keep longer only those about a working relationship, for as long as it lasts, and those the law requires me to keep. You can ask me to delete them at any time.":
+    "Ich lösche Chats innerhalb von 12 Monaten nach der letzten Nachricht. Länger bewahre ich nur solche zu einer Zusammenarbeit auf, solange sie dauert, und solche, die ich gesetzlich aufbewahren muss. Sie können jederzeit die Löschung verlangen.",
+  "In the European Union the service is provided by WhatsApp Ireland Limited, part of the Meta group, which processes your account data under its own privacy policy, including any transfers outside the European Union. If you prefer not to use it, write me an email. Please don't send confidential documents on WhatsApp.":
+    "In der Europäischen Union wird der Dienst von WhatsApp Ireland Limited aus dem Meta-Konzern angeboten, die Ihre Kontodaten nach ihrer eigenen Datenschutzerklärung verarbeitet, einschließlich etwaiger Übermittlungen außerhalb der Europäischen Union. Wenn Sie den Dienst nicht nutzen möchten, schreiben Sie mir eine E-Mail. Bitte senden Sie keine vertraulichen Dokumente über WhatsApp.",
+  "Brevo privacy policy":
+    "Datenschutzerklärung von Brevo",
+  "WhatsApp privacy policy":
+    "Datenschutzerklärung von WhatsApp",
+  "Message from your website":
+    "Nachricht über Ihre Website",
+  "Hi Donato,\n\nI'm writing from your website. ":
+    "Guten Tag Donato Corbacio,\n\nich schreibe Ihnen über Ihre Website. ",
+  "Looking for a developer for your team, or have a project to build? A few lines are enough. I'll reply by email within two working days.":
+    "Suchen Sie einen Entwickler für Ihr Team oder möchten Sie ein Projekt umsetzen? Ein paar Zeilen genügen, ich antworte Ihnen innerhalb von zwei Werktagen per E-Mail.",
+  "Thank you. I'll reply within two working days, to the email address you gave.":
+    "Vielen Dank. Ich antworte innerhalb von zwei Werktagen an die angegebene E-Mail-Adresse.",
+  "The demo needs no sign-up and runs on invented data that resets every night. If you'd like to talk about BCM or a project of yours, write to me.":
+    "Die Demo braucht keine Registrierung und läuft mit erfundenen Daten, die jede Nacht zurückgesetzt werden. Wenn Sie über BCM oder ein eigenes Projekt sprechen möchten, schreiben Sie mir.",
+  "Tell me about your case":
+    "Schildern Sie mir Ihren Fall",
+  "How can I help?":
+    "Wie kann ich Ihnen helfen?",
+  "A task that takes up your time, a role to offer or a collaboration. A few lines are enough.":
+    "Eine Aufgabe, die Sie Zeit kostet, eine Stelle oder eine Zusammenarbeit. Ein paar Zeilen genügen.",
+  "Which task takes up your time, and which tools do you use today? A few lines are enough.":
+    "Welche Aufgabe kostet Sie Zeit, und mit welchen Werkzeugen erledigen Sie sie heute? Ein paar Zeilen genügen.",
+  "I use this data only to reply to you. Please don't send documents or your customers' data for now.":
+    "Ich verwende diese Daten nur, um Ihnen zu antworten. Bitte senden Sie vorerst keine Dokumente oder Daten Ihrer Kunden.",
+  "The form sends me your email address, your message and, if you give it, your name. The data passes through Cloudflare, which hosts the site, and Brevo, which delivers the message to my mailbox. The site does not store it.":
+    "Das Formular sendet mir Ihre E-Mail-Adresse, Ihre Nachricht und, falls angegeben, Ihren Namen. Die Daten laufen über Cloudflare, das die Website hostet, und über Brevo, das die Nachricht an mein Postfach zustellt. Die Website speichert sie nicht.",
+  "The first conversation is free, even just in writing.":
+    "Das erste Gespräch ist kostenlos, auch nur schriftlich.",
+  "I worked in a garage for over eight years, looking for the cause before replacing parts. I do the same with software: first I understand the problem, then I write the code.":
+    "Ich habe über acht Jahre in einer Kfz-Werkstatt gearbeitet und nach der Ursache gesucht, bevor ich Teile getauscht habe. Bei Software mache ich es genauso: Erst verstehe ich das Problem, dann schreibe ich den Code.",
+  "BCM, my contract manager, is live.":
+    "BCM, meine Vertragsverwaltung, ist online.",
+  "Try the demo":
+    "Demo ausprobieren",
+  "Experience and studies":
+    "Erfahrung und Ausbildung",
 };
 
 export default de;
