@@ -1,14 +1,14 @@
 import type { Localized } from "@/content/profile";
 import { L } from "@/content/l10n";
 
-// Homepage copy in both languages. Positioning (2026-12-16): software that
-// holds up in production, with AI a person can check. Every technical claim
+// Homepage copy in both languages. Positioning (2026-12-21): software for
+// companies, with AI a person can check. Every technical claim
 // here is checked against the BCM repositories.
 
 
 export const hero = {
   status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile per un ruolo in azienda o per singoli progetti, in sede, ibrido o da remoto"),
-  lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
+  lines: [L("I build software for companies,", "Sviluppo software per le aziende,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
   lede: L(
     "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
     "Sono Donato Corbacio, sviluppatore software a Monopoli (Bari). Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
@@ -294,15 +294,64 @@ export const services = {
 
 // Invented example, shown under the services: the technician closes a job on
 // the phone and the office sees it. Dates are formatted for each language.
+export const examples = {
+  title: L("Three examples to try", "Tre esempi da provare"),
+  intro: L("Three everyday situations in a company, and what software can change. They are simulations with invented data.", "Tre situazioni di tutti i giorni in azienda, e cosa può cambiare con un software. Sono simulazioni, con dati inventati."),
+  jobs: L("Jobs and deadlines", "Interventi e scadenze"),
+  order: L("Orders entered once", "Ordini scritti una volta sola"),
+  request: L("Emails read by AI", "Email lette dall'AI"),
+};
+
+export const orderExample = {
+  intro: L("The same order often gets copied into the warehouse, the delivery note and the invoice. Here you write it once. Change the quantity and see what follows.", "Lo stesso ordine spesso si ricopia in magazzino, nel documento di trasporto e in fattura. Qui lo scrivi una volta sola. Cambia la quantità e guarda cosa si aggiorna."),
+  title: L("New order", "Nuovo ordine"),
+  customerLabel: L("Customer", "Cliente"),
+  customer: L("Example Garage", "Officina Esempio"),
+  itemLabel: L("Item", "Articolo"),
+  item: L("Air filter", "Filtro aria"),
+  priceCents: 1800,
+  stock: 60,
+  qtyLabel: L("Quantity", "Quantità"),
+  less: L("One less", "Togli un pezzo"),
+  more: L("One more", "Aggiungi un pezzo"),
+  resultTitle: L("Updated automatically", "Si aggiorna da solo"),
+  stockLabel: L("Pieces left in stock", "Pezzi rimasti in magazzino"),
+  deliveryLabel: L("Pieces on the delivery note", "Pezzi nel documento di trasporto"),
+  invoiceLabel: L("Draft invoice, VAT excluded", "Bozza di fattura, IVA esclusa"),
+  note: L("In a real project I start from the programs you already use, and check whether they can be connected.", "In un progetto vero parto dai programmi che usi già, e verifico se si possono collegare."),
+};
+
+export const requestExample = {
+  intro: L("AI reads the request and shows which words each piece of information comes from. Nothing starts until a person approves.", "L'AI legge la richiesta e mostra da quali parole ha preso ogni dato. Non parte niente finché una persona non approva."),
+  title: L("An email from Demo Bakery", "Un'email da Panificio Demo"),
+  // "marked" is the part the reading comes from.
+  message: [
+    { before: L("Good morning, since yesterday", "Buongiorno, da ieri"), marked: L("the cold room won't go below 8 degrees.", "la cella frigo non scende sotto gli 8 gradi.") },
+    { before: L("Could you come by", "Riuscite a passare"), marked: L("on Thursday morning?", "giovedì mattina?") },
+  ],
+  resultTitle: L("What the AI understood", "Cosa ha capito l'AI"),
+  facts: [
+    { name: L("Problem", "Problema"), value: L("Cold room at 8 degrees", "Cella frigo a 8 gradi") },
+    { name: L("When", "Quando"), value: L("Thursday morning", "Giovedì mattina") },
+  ],
+  jobLabel: L("Job", "Intervento"),
+  replyLabel: L("Reply to the customer", "Risposta al cliente"),
+  waiting: L("Waiting for your approval", "In attesa della tua approvazione"),
+  created: L("Created, technician notified", "Creato, tecnico avvisato"),
+  ready: L("Draft ready to reread", "Bozza pronta da rileggere"),
+  approve: L("Approve", "Approva"),
+  again: L("Start again", "Ricomincia"),
+  note: L("In this example the reading was prepared in advance. No AI model runs on this page and no email is sent.", "In questo esempio la lettura è preparata prima. In questa pagina non gira nessun modello di AI e non parte nessuna email."),
+  link: L("See how I use AI in BCM", "Guarda come uso l'AI in BCM"),
+};
+
 export const jobsExample = {
-  title: L("An example for a maintenance company", "Un esempio per chi fa manutenzioni"),
   intro: L("Instead of messages and spreadsheets, technicians and office look at the same list, and the next check is not forgotten. Mark a job as done and see what changes.", "Al posto di messaggi e fogli Excel, tecnici e ufficio guardano lo stesso elenco, e il prossimo controllo non si dimentica. Segna un intervento come fatto e guarda cosa cambia."),
   phone: L("The technician's phone", "Il telefono del tecnico"),
   office: L("The office screen", "Lo schermo dell'ufficio"),
   done: L("Done", "Fatto"),
   planned: L("To do on", "Da fare il"),
   next: L("Done. Next one on", "Fatto. Prossimo il"),
-  note: L("This is a simulation with invented data.", "È una simulazione, con dati inventati."),
   jobs: [
     { id: "a", customer: L("Example Hotel", "Hotel Esempio"), work: L("Boiler check", "Controllo caldaia"), date: "2027-01-12", next: "2028-01-12" },
     { id: "b", customer: L("Sample Apartments", "Condominio Prova"), work: L("Water pump service", "Revisione autoclave"), date: "2027-01-14", next: "2027-07-14" },
@@ -353,8 +402,12 @@ export const form = {
   hint: L("A task that takes up your time, a role to offer or a collaboration. A few lines are enough.", "Un lavoro che vi porta via tempo, un ruolo da proporre o una collaborazione. Bastano poche righe."),
   email: L("Your email", "La tua email"),
   name: L("Name (optional)", "Nome (facoltativo)"),
-  call: L("Prefer a call? Suggest a day and time (optional)", "Preferisci una chiamata? Proponi giorno e orario (facoltativo)"),
-  callHint: L("For example, Tuesday or Thursday after 5 pm. I'll confirm by email.", "Per esempio martedì o giovedì dopo le 17. Ti confermo io per email."),
+  call: L("Prefer a call? (optional)", "Preferisci una chiamata? (facoltativo)"),
+  callHint: L("It takes about 30 minutes, Monday to Friday from 9 to 18, Italian time. I will confirm by email, with the link for the call.", "Dura circa 30 minuti, dal lunedì al venerdì dalle 9 alle 18. Ti confermo io per email, con il link per la chiamata."),
+  callDay: L("Day", "Giorno"),
+  callTime: L("Time", "Orario"),
+  callNone: L("No call", "Nessuna chiamata"),
+  callAny: L("Any time", "Qualsiasi orario"),
   trap: L("Leave this field empty", "Non compilare"),
   privacy: L("I use this data only to reply to you. Please don't send documents or your customers' data for now.", "Uso questi dati solo per risponderti. Per ora non inviare documenti o dati dei tuoi clienti."),
   privacyLink: L("Read the privacy notice", "Leggi l'informativa"),
@@ -368,8 +421,8 @@ export const form = {
 
 export const contact = {
   title: L("Let's talk", "Parliamone"),
-  text: L("Looking for a developer for your team, or have a project to build? A few lines are enough. I'll reply by email within two working days.", "Cerchi uno sviluppatore per il tuo team o hai un progetto da realizzare? Bastano poche righe, ti rispondo per email entro due giorni lavorativi."),
-  direct: L("Prefer another way?", "Preferisci un altro modo?"),
+  text: L("Looking for a developer for your team, or have a project to build? A few lines are enough. I'll reply within two working days.", "Cerchi uno sviluppatore per il tuo team o hai un progetto da realizzare? Bastano poche righe, ti rispondo entro due giorni lavorativi."),
+  direct: L("Write to me wherever suits you best", "Scrivimi dove ti è più comodo"),
   // Subject and first lines of the email, already written in the visitor's mail app.
   mailSubject: L("Message from your website", "Messaggio dal tuo sito"),
   mailBody: L("Hi Donato,\n\nI'm writing from your website. ", "Ciao Donato,\n\nti scrivo dal tuo sito. "),

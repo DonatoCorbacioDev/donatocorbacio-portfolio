@@ -1,16 +1,24 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { form } from "@/content/home";
+import { callDays, callTimes } from "@/lib/callDays";
 
-type Props = { text: Record<keyof typeof form, string>; privacyHref: string };
+type Props = { text: Record<keyof typeof form, string>; privacyHref: string; locale: string };
+
+const never = () => () => {};
+const todayInItaly = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
+const longDay = (d: Date, locale: string) => d.toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
 
 // Sends the message to worker/index.mjs. If it fails, the text stays in the
 // fields and the visitor is told to use email instead.
-export default function ContactForm({ text: t, privacyHref }: Props) {
+export default function ContactForm({ text: t, privacyHref, locale }: Props) {
   const [state, setState] = useState<"idle" | "sending" | "sent" | "failed">("idle");
   const [hint, setHint] = useState<"hint" | "projectHint" | "cvHint">("hint");
   const message = useRef<HTMLTextAreaElement>(null);
+  const [day, setDay] = useState("");
+  // The page is built in advance, so the days are worked out in the browser.
+  const today = useSyncExternalStore(never, todayInItaly, () => "");
   const done = useRef<HTMLDivElement>(null);
 
   // Some buttons change the hint, so visitors know what to write about. The CV
@@ -34,7 +42,8 @@ export default function ContactForm({ text: t, privacyHref }: Props) {
   async function submit(e: React.SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
     if (state === "sending") return;
-    const data = Object.fromEntries(new FormData(e.currentTarget));
+    const { callDay, callTime, ...data } = Object.fromEntries(new FormData(e.currentTarget));
+    if (callDay) data.call = `${longDay(new Date(String(callDay)), "it-IT")}, ${callTime || "qualsiasi orario"} (ora italiana)`;
     setState("sending");
     try {
       const res = await fetch("/api/contact", {
@@ -66,9 +75,31 @@ export default function ContactForm({ text: t, privacyHref }: Props) {
       <input id="f-email" name="email" type="email" autoComplete="email" maxLength={254} required />
       <label htmlFor="f-name">{t.name}</label>
       <input id="f-name" name="name" type="text" autoComplete="name" maxLength={70} />
-      <label htmlFor="f-call">{t.call}</label>
-      <p id="f-call-hint">{t.callHint}</p>
-      <input id="f-call" name="call" type="text" autoComplete="off" maxLength={120} aria-describedby="f-call-hint" />
+      <fieldset aria-describedby="f-call-hint">
+        <legend>{t.call}</legend>
+        <p id="f-call-hint">{t.callHint}</p>
+        <div className="call">
+          <div>
+            <label htmlFor="f-day">{t.callDay}</label>
+            <select id="f-day" name="callDay" value={day} onChange={(e) => setDay(e.target.value)}>
+              <option value="">{t.callNone}</option>
+              {today && callDays(today).map((d) => {
+                const value = d.toISOString().slice(0, 10);
+                return <option key={value} value={value}>{longDay(d, locale)}</option>;
+              })}
+            </select>
+          </div>
+          {day && (
+            <div>
+              <label htmlFor="f-time">{t.callTime}</label>
+              <select id="f-time" name="callTime">
+                <option value="">{t.callAny}</option>
+                {callTimes.map((time) => <option key={time}>{time}</option>)}
+              </select>
+            </div>
+          )}
+        </div>
+      </fieldset>
       <div className="trap" aria-hidden="true">
         <label htmlFor="f-website">{t.trap}</label>
         <input id="f-website" name="website" type="text" tabIndex={-1} autoComplete="off" />

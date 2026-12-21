@@ -37,8 +37,6 @@ const fr: Record<string, string> = {
     "Programme ReadyForIT : AI & Business Automation",
   "Open to employment or freelance work, on-site, hybrid or remote":
     "Disponible en CDI ou en freelance, sur site, en hybride ou à distance",
-  "Software that holds up in production,":
-    "Des logiciels qui tiennent en production,",
   "with AI a person can check.":
     "avec une IA qu'une personne vérifie.",
   "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
@@ -581,8 +579,6 @@ const fr: Record<string, string> = {
     "La boîte mail est fournie par Zoho Mail, avec un compte dans la région européenne des centres de données de Zoho. La manière dont Zoho traite les données, y compris d'éventuels transferts hors de l'Union européenne, est décrite dans sa politique de confidentialité.",
   "Zoho privacy policy":
     "Politique de confidentialité de Zoho",
-  "Prefer another way?":
-    "Vous préférez un autre moyen ?",
   "Contact form":
     "Formulaire de contact",
   "Your email":
@@ -631,7 +627,7 @@ const fr: Record<string, string> = {
     "Message depuis votre site",
   "Hi Donato,\n\nI'm writing from your website. ":
     "Bonjour Donato,\n\nje vous écris depuis votre site. ",
-  "Looking for a developer for your team, or have a project to build? A few lines are enough. I'll reply by email within two working days.":
+  "Looking for a developer for your team, or have a project to build? A few lines are enough. I'll reply within two working days.":
     "Vous cherchez un développeur pour votre équipe ou vous avez un projet à réaliser ? Quelques lignes suffisent, je vous répondrai par e-mail sous deux jours ouvrés.",
   "Thank you. I'll reply within two working days, to the email address you gave.":
     "Merci. Je vous répondrai sous deux jours ouvrés, à l'adresse e-mail indiquée.",
@@ -659,12 +655,6 @@ const fr: Record<string, string> = {
     "Essayer la démo",
   "Experience and studies":
     "Expérience et formation",
-  "Prefer a call? Suggest a day and time (optional)":
-    "Vous préférez un appel ? Proposez un jour et une heure (facultatif)",
-  "For example, Tuesday or Thursday after 5 pm. I'll confirm by email.":
-    "Par exemple, mardi ou jeudi après 17 h. Je confirme par e-mail.",
-  "An example for a maintenance company":
-    "Un exemple pour une entreprise de maintenance",
   "Instead of messages and spreadsheets, technicians and office look at the same list, and the next check is not forgotten. Mark a job as done and see what changes.":
     "Au lieu de messages et de tableurs, les techniciens et le bureau regardent la même liste, et le prochain contrôle n'est pas oublié. Marquez une intervention comme faite et regardez ce qui change.",
   "The technician's phone":
@@ -677,8 +667,6 @@ const fr: Record<string, string> = {
     "À faire le",
   "Done. Next one on":
     "Fait. Prochain le",
-  "This is a simulation with invented data.":
-    "C'est une simulation, avec des données inventées.",
   "Example Hotel":
     "Hôtel Exemple",
   "Boiler check":
@@ -717,6 +705,100 @@ const fr: Record<string, string> = {
     "Indiquez-moi votre entreprise et le poste concerné. Je vous envoie le CV par e-mail.",
   "Hello, I would like to receive your CV.":
     "Bonjour, je souhaite recevoir votre CV.",
+  "Prefer a call? (optional)":
+    "Vous préférez un appel ? (facultatif)",
+  "Day":
+    "Jour",
+  "Time":
+    "Heure",
+  "No call":
+    "Pas d'appel",
+  "Any time":
+    "N'importe quelle heure",
+  "I build software for companies,":
+    "Je développe des logiciels pour les entreprises,",
+  "Write to me wherever suits you best":
+    "Écrivez-moi là où c'est le plus pratique pour vous",
+  "Three examples to try":
+    "Trois exemples à essayer",
+  "Three everyday situations in a company, and what software can change. They are simulations with invented data.":
+    "Trois situations quotidiennes en entreprise, et ce qu'un logiciel peut y changer. Ce sont des simulations, avec des données inventées.",
+  "Jobs and deadlines":
+    "Interventions et échéances",
+  "Orders entered once":
+    "Commandes saisies une seule fois",
+  "Emails read by AI":
+    "E-mails lus par l'IA",
+  "The same order often gets copied into the warehouse, the delivery note and the invoice. Here you write it once. Change the quantity and see what follows.":
+    "La même commande est souvent recopiée dans le stock, le bon de livraison et la facture. Ici, vous la saisissez une seule fois. Changez la quantité et regardez ce qui se met à jour.",
+  "New order":
+    "Nouvelle commande",
+  "Customer":
+    "Client",
+  "Example Garage":
+    "Garage Exemple",
+  "Item":
+    "Article",
+  "Air filter":
+    "Filtre à air",
+  "Quantity":
+    "Quantité",
+  "One less":
+    "Retirer une pièce",
+  "One more":
+    "Ajouter une pièce",
+  "Updated automatically":
+    "Mis à jour automatiquement",
+  "Pieces left in stock":
+    "Pièces restantes en stock",
+  "Pieces on the delivery note":
+    "Pièces sur le bon de livraison",
+  "Draft invoice, VAT excluded":
+    "Projet de facture, hors TVA",
+  "In a real project I start from the programs you already use, and check whether they can be connected.":
+    "Dans un vrai projet, je pars des logiciels que vous utilisez déjà et je vérifie s'ils peuvent être reliés.",
+  "AI reads the request and shows which words each piece of information comes from. Nothing starts until a person approves.":
+    "L'IA lit la demande et montre de quels mots vient chaque information. Rien ne démarre tant qu'une personne n'a pas approuvé.",
+  "An email from Demo Bakery":
+    "Un e-mail de Boulangerie Démo",
+  "Good morning, since yesterday":
+    "Bonjour, depuis hier",
+  "the cold room won't go below 8 degrees.":
+    "la chambre froide ne descend pas sous 8 degrés.",
+  "Could you come by":
+    "Pourriez-vous passer",
+  "on Thursday morning?":
+    "jeudi matin ?",
+  "What the AI understood":
+    "Ce que l'IA a compris",
+  "Problem":
+    "Problème",
+  "Cold room at 8 degrees":
+    "Chambre froide à 8 degrés",
+  "When":
+    "Quand",
+  "Thursday morning":
+    "Jeudi matin",
+  "Job":
+    "Intervention",
+  "Reply to the customer":
+    "Réponse au client",
+  "Waiting for your approval":
+    "En attente de votre accord",
+  "Created, technician notified":
+    "Créée, technicien prévenu",
+  "Draft ready to reread":
+    "Brouillon prêt à relire",
+  "Approve":
+    "Approuver",
+  "Start again":
+    "Recommencer",
+  "In this example the reading was prepared in advance. No AI model runs on this page and no email is sent.":
+    "Dans cet exemple, la lecture a été préparée à l'avance. Aucun modèle d'IA ne tourne sur cette page et aucun e-mail n'est envoyé.",
+  "See how I use AI in BCM":
+    "Voir comment j'utilise l'IA dans BCM",
+  "It takes about 30 minutes, Monday to Friday from 9 to 18, Italian time. I will confirm by email, with the link for the call.":
+    "Il dure environ 30 minutes, du lundi au vendredi de 9 h à 18 h, heure italienne. Je confirme par e-mail, avec le lien pour l'appel.",
 };
 
 export default fr;

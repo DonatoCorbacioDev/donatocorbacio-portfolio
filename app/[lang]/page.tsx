@@ -4,12 +4,15 @@ import Footer from "@/components/Footer";
 import Icon from "@/components/Icon";
 import { mailto } from "@/components/Social";
 import ContactForm from "@/components/ContactForm";
+import Examples from "@/components/Examples";
 import Hero from "@/components/Hero";
 import Jobs from "@/components/Jobs";
+import OrderExample from "@/components/OrderExample";
+import RequestExample from "@/components/RequestExample";
 import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
 import { getDictionary } from "@/content/dictionaries";
-import { about, contact, form, jobsExample, pillars, services, steps, tour, trace, type NodeId } from "@/content/home";
+import { about, contact, examples, form, jobsExample, orderExample, pillars, requestExample, services, steps, tour, trace, type NodeId } from "@/content/home";
 import { demoLanguageNote, demoUrl, education, experiences, site, type Period } from "@/content/profile";
 import { dateLocale, hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
@@ -115,9 +118,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <p>{t(services.intro, lang)}</p>
               <p>{t(services.method, lang)}</p>
               <p>{t(services.partners, lang)}</p>
-              <p className="srv-cta-text">{t(services.ctaText, lang)}</p>
-              <a className="btn b-ink" href="#contact" data-topic="project">{t(services.cta, lang)}</a>
-              <p className="srv-free">{t(services.free, lang)}</p>
             </div>
             <ul className="srv-list">
               {services.items.map((s, i) => (
@@ -131,17 +131,50 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
 
           <div className="wrap srv-more">
-            <h3>{t(jobsExample.title, lang)}</h3>
-            <p>{t(jobsExample.intro, lang)}</p>
-            <Jobs
-              phone={t(jobsExample.phone, lang)}
-              office={t(jobsExample.office, lang)}
-              done={t(jobsExample.done, lang)}
-              note={t(jobsExample.note, lang)}
-              jobs={jobsExample.jobs.map((j) => ({
-                id: j.id, customer: t(j.customer, lang), work: t(j.work, lang),
-                planned: `${t(jobsExample.planned, lang)} ${day(j.date)}`, next: `${t(jobsExample.next, lang)} ${day(j.next)}`,
-              }))}
+            <h3>{t(examples.title, lang)}</h3>
+            <p>{t(examples.intro, lang)}</p>
+            <Examples
+              label={t(examples.title, lang)}
+              items={[
+                {
+                  id: "jobs", name: t(examples.jobs, lang), intro: t(jobsExample.intro, lang),
+                  panel: (
+                    <Jobs
+                      phone={t(jobsExample.phone, lang)}
+                      office={t(jobsExample.office, lang)}
+                      done={t(jobsExample.done, lang)}
+                      jobs={jobsExample.jobs.map((j) => ({
+                        id: j.id, customer: t(j.customer, lang), work: t(j.work, lang),
+                        planned: `${t(jobsExample.planned, lang)} ${day(j.date)}`, next: `${t(jobsExample.next, lang)} ${day(j.next)}`,
+                      }))}
+                    />
+                  ),
+                },
+                {
+                  id: "order", name: t(examples.order, lang), intro: t(orderExample.intro, lang),
+                  panel: <OrderExample locale={dateLocale[lang]} priceCents={orderExample.priceCents} stock={orderExample.stock} text={{
+                    title: t(orderExample.title, lang), customerLabel: t(orderExample.customerLabel, lang), customer: t(orderExample.customer, lang),
+                    itemLabel: t(orderExample.itemLabel, lang), item: t(orderExample.item, lang), qtyLabel: t(orderExample.qtyLabel, lang),
+                    less: t(orderExample.less, lang), more: t(orderExample.more, lang), resultTitle: t(orderExample.resultTitle, lang),
+                    stockLabel: t(orderExample.stockLabel, lang), deliveryLabel: t(orderExample.deliveryLabel, lang),
+                    invoiceLabel: t(orderExample.invoiceLabel, lang), note: t(orderExample.note, lang),
+                  }} />,
+                },
+                {
+                  id: "request", name: t(examples.request, lang), intro: t(requestExample.intro, lang),
+                  panel: <RequestExample
+                    href={`/${lang}/bcm/`}
+                    message={requestExample.message.map((m) => ({ before: t(m.before, lang), marked: t(m.marked, lang) }))}
+                    facts={requestExample.facts.map((f) => ({ name: t(f.name, lang), value: t(f.value, lang) }))}
+                    text={{
+                      title: t(requestExample.title, lang), resultTitle: t(requestExample.resultTitle, lang), jobLabel: t(requestExample.jobLabel, lang),
+                      replyLabel: t(requestExample.replyLabel, lang), waiting: t(requestExample.waiting, lang), created: t(requestExample.created, lang),
+                      ready: t(requestExample.ready, lang), approve: t(requestExample.approve, lang), again: t(requestExample.again, lang),
+                      note: t(requestExample.note, lang), link: t(requestExample.link, lang),
+                    }}
+                  />,
+                },
+              ]}
             />
           </div>
 
@@ -156,6 +189,11 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 </li>
               ))}
             </ol>
+            <div className="srv-end">
+              <p>{t(services.ctaText, lang)}</p>
+              <a className="btn b-ink" href="#contact" data-topic="project">{t(services.cta, lang)}</a>
+              <p className="srv-free">{t(services.free, lang)}</p>
+            </div>
           </div>
         </section>
 
@@ -234,16 +272,18 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <div className="wrap contact-in">
             <h2 id="contact-t">{t(contact.title, lang)}</h2>
             <p>{t(contact.text, lang)}</p>
-            <ContactForm
-              text={Object.fromEntries(Object.entries(form).map(([k, v]) => [k, t(v, lang)])) as Record<keyof typeof form, string>}
-              privacyHref={`/${lang}/privacy/`}
-            />
             <p className="contact-more">
               <span>{t(contact.direct, lang)}</span>
               <a href={site.whatsapp}><Icon name="WhatsApp" />WhatsApp</a>
+              <a href={site.linkedin}><Icon name="LinkedIn" />LinkedIn</a>
               <a href={mailto(lang)}><Icon name="Email" />Email</a>
               {site.cv && <a href={site.cv}>{t(contact.cv, lang)}</a>}
             </p>
+            <ContactForm
+              locale={dateLocale[lang]}
+              text={Object.fromEntries(Object.entries(form).map(([k, v]) => [k, t(v, lang)])) as Record<keyof typeof form, string>}
+              privacyHref={`/${lang}/privacy/`}
+            />
           </div>
         </section>
       </main>

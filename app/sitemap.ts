@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 // Static sitemap: a fixed date keeps it prerendered at build time.
 // Update lastModified when the content changes.
-const lastModified = "2026-12-19";
+const lastModified = "2026-12-21";
 
 const pages = [
   { path: "", changeFrequency: "monthly", priority: 1 },

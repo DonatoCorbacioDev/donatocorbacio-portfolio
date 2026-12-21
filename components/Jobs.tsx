@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 type Job = { id: string; customer: string; work: string; planned: string; next: string };
-type Props = { phone: string; office: string; done: string; note: string; jobs: Job[] };
+type Props = { phone: string; office: string; done: string; jobs: Job[] };
 
 // The technician closes a job on the phone and the office sees it. Invented data.
-export default function Jobs({ phone, office, done, note, jobs }: Props) {
+export default function Jobs({ phone, office, done, jobs }: Props) {
   const [closed, setClosed] = useState<string[]>([]);
   const toggle = (id: string) => setClosed((c) => (c.includes(id) ? c.filter((d) => d !== id) : [...c, id]));
 
@@ -34,7 +34,6 @@ export default function Jobs({ phone, office, done, note, jobs }: Props) {
           ))}
         </dl>
       </div>
-      <p className="jobs-note">{note}</p>
     </div>
   );
 }
