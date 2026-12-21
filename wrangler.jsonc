@@ -1,12 +1,20 @@
-// Cloudflare Workers config: serves the static export in ./out, no server code.
+// Cloudflare Workers config: serves the static export in ./out, plus a small
+// Worker that only answers the contact form. It needs the secret BREVO_API_KEY,
+// set in the Cloudflare dashboard and never in this repository.
 {
   "name": "donatocorbacio-portfolio",
+  "main": "worker/index.mjs",
   "compatibility_date": "2026-12-16",
   "assets": {
     "directory": "./out",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
+  "ratelimits": [
+    { "name": "CONTACT_LIMIT", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } }
+  ],
   // Branch builds publish a preview URL with `wrangler preview`, which needs this block.
   "previews": {}
 }

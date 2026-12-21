@@ -16,4 +16,5 @@ npm run dev        # development server on http://localhost:3000
 npm run build      # static site in out/
 npm run lint
 npm run typecheck
+npm test             # contact form Worker
 ```
