@@ -5,10 +5,11 @@ import Icon from "@/components/Icon";
 import { mailto } from "@/components/Social";
 import ContactForm from "@/components/ContactForm";
 import Hero from "@/components/Hero";
+import Jobs from "@/components/Jobs";
 import Tour from "@/components/Tour";
 import Trace from "@/components/Trace";
 import { getDictionary } from "@/content/dictionaries";
-import { about, contact, form, pillars, services, tour, trace, type NodeId } from "@/content/home";
+import { about, contact, form, jobsExample, pillars, services, steps, tour, trace, type NodeId } from "@/content/home";
 import { demoLanguageNote, demoUrl, education, experiences, site, type Period } from "@/content/profile";
 import { dateLocale, hasLocale, t, type Locale } from "@/lib/i18n";
 import { jsonLd } from "@/content/seo";
@@ -69,6 +70,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     Object.entries(trace.nodes).map(([k, [a, b]]) => [k, [t(a, lang), t(b, lang)]]),
   ) as Record<NodeId, [string, string]>;
 
+  const day = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString(dateLocale[lang], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
   return (
     <>
       {/* Structured data for search engines and AI assistants. "<" is escaped so the JSON cannot close the script tag. */}
@@ -126,6 +129,34 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               ))}
             </ul>
           </div>
+
+          <div className="wrap srv-more">
+            <h3>{t(jobsExample.title, lang)}</h3>
+            <p>{t(jobsExample.intro, lang)}</p>
+            <Jobs
+              phone={t(jobsExample.phone, lang)}
+              office={t(jobsExample.office, lang)}
+              done={t(jobsExample.done, lang)}
+              note={t(jobsExample.note, lang)}
+              jobs={jobsExample.jobs.map((j) => ({
+                id: j.id, customer: t(j.customer, lang), work: t(j.work, lang),
+                planned: `${t(jobsExample.planned, lang)} ${day(j.date)}`, next: `${t(jobsExample.next, lang)} ${day(j.next)}`,
+              }))}
+            />
+          </div>
+
+          <div className="wrap srv-more">
+            <h3>{t(steps.title, lang)}</h3>
+            <p>{t(steps.intro, lang)}</p>
+            <ol className="phases">
+              {steps.items.map((s, i) => (
+                <li key={i}>
+                  <h4>{t(s.name, lang)}</h4>
+                  <p>{t(s.text, lang)}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </section>
 
         <section className="sec trace" data-glow id="how" aria-labelledby="how-t">
@@ -176,6 +207,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <h2 id="about-t">{t(about.title, lang)}</h2>
               {about.paragraphs.map((p, i) => <p key={i}>{t(p, lang)}</p>)}
               <div className="row-links">
+                <a className="btn b-ink" href="#contact" data-topic="cv">{t(about.cv, lang)}</a>
                 <a className="btn b-line" href={site.linkedin}><Icon name="LinkedIn" />LinkedIn</a>
                 <a className="btn b-line" href={site.github}><Icon name="GitHub" />GitHub</a>
               </div>

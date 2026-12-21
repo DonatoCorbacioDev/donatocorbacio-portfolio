@@ -293,6 +293,29 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .srv-list p{margin:0;color:var(--ink-2);max-width:56ch}
 .srv-list .srv-proof{margin-top:14px;padding-left:14px;border-left:2px solid var(--accent-on-white);font-size:15px}
 .srv-proof b{color:var(--accent-on-white);font-weight:600}
+.srv-more{margin-top:88px}
+.srv-more>h3{margin:0;font-size:clamp(26px,2.6vw,34px);font-weight:600;letter-spacing:-.02em;line-height:1.2;text-wrap:balance}
+.srv-more>p{margin:14px 0 0;max-width:62ch;font-size:18px;color:var(--ink-2)}
+.srv-more h4{margin:0;font-size:18px;font-weight:600;line-height:1.35;color:var(--hero)}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.jobs>div{padding:24px 26px;border:1px solid var(--line-2);border-radius:16px}
+.jobs-office{background:#F4F7FB}
+.jobs ul,.jobs dl{margin:10px 0 0;padding:0;list-style:none}
+.jobs li,.jobs dl>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;min-height:76px;padding:12px 0;border-top:1px solid var(--line-2)}
+.jobs li:first-child,.jobs dl>div:first-child{border-top:0}
+.jobs li p{margin:0;font-size:16px;line-height:1.4;color:var(--ink-2)}
+.jobs li b,.jobs dt{display:block;font-size:16px;font-weight:600;color:var(--ink)}
+.jobs dd{margin:0;font-size:16px;color:var(--ink-2)}
+.jobs [data-done] dd{font-weight:600;color:#0F6B40}
+.jobs button{min-height:44px;padding:8px 20px;border:1.5px solid var(--hero);border-radius:999px;background:#fff;color:var(--hero);font:600 16px var(--font)}
+.jobs button[aria-pressed=true]{border-color:#0F6B40;background:#0F6B40;color:#fff}
+.jobs-note{grid-column:1/-1;margin:0;font-size:15px;color:var(--ink-2)}
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:36px 0 0;padding:0;list-style:none;counter-reset:step}
+.phases li{counter-increment:step;padding-top:18px;border-top:2px solid var(--accent-on-white)}
+.phases li::before{content:counter(step);display:block;margin-bottom:6px;font-size:24px;font-weight:600;line-height:1.2;color:var(--accent-on-white)}
+.phases p{margin:8px 0 0;font-size:16px;color:var(--ink-2)}
+@media (max-width:1000px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.jobs,.phases{grid-template-columns:minmax(0,1fr)}.srv-more{margin-top:64px}.jobs>div{padding:20px}}
 @media (max-width:1100px){.srv-grid{grid-template-columns:1fr;gap:48px}}
 
 /* contact and footer */
@@ -323,6 +346,7 @@ h2{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.1;font-weight:600;let
 .contact-more a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--hero-ink);font-weight:500;text-decoration:underline;text-decoration-color:var(--b2-line);text-underline-offset:5px}
 .contact-more a:hover{text-decoration-color:currentColor}
 .about-text .row-links{margin-top:28px}
+.about-text .btn{padding-inline:18px}
 .contact-more .ico{width:17px;height:17px;flex:none}
 .foot{padding-bottom:env(safe-area-inset-bottom);background:var(--hero);color:var(--hero-ink-2);font-size:14px;border-top:1px solid var(--b2-line)}
 .foot-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px}

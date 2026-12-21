@@ -10,8 +10,8 @@ export const hero = {
   status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile per un ruolo in azienda o per singoli progetti, in sede, ibrido o da remoto"),
   lines: [L("Software that holds up in production,", "Software che regge in produzione,"), L("with AI a person can check.", "con un'AI controllata da una persona.")],
   lede: L(
-    "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
-    "Sono Donato Corbacio, sviluppatore software. Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
+    "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
+    "Sono Donato Corbacio, sviluppatore software a Monopoli (Bari). Costruisco backend in Java e Spring Boot, curando sicurezza e test. Con Python lavoro su machine learning e modelli linguistici locali, e li misuro prima che arrivino agli utenti.",
   ),
   ledeStrong: L("BCM, my contract manager, is live.", "BCM, il mio gestionale dei contratti, è online."),
   primary: L("What I can do for your company", "Cosa posso fare per la tua azienda"),
@@ -252,8 +252,8 @@ export const services = {
     {
       title: L("Programs that talk to each other", "Programmi che si parlano"),
       text: L(
-        "Data moves on its own between management software, electronic invoices and spreadsheets, instead of being copied by hand.",
-        "I dati passano da soli tra gestionale, fatture elettroniche e fogli di calcolo, invece di essere ricopiati a mano.",
+        "Data moves on its own between management software, electronic invoices and spreadsheets, instead of being copied by hand. If you already have a program, I start from there and check first whether it can be connected.",
+        "I dati passano da soli tra gestionale, fatture elettroniche e fogli di calcolo, invece di essere ricopiati a mano. Se hai già un gestionale parto da lì, e prima verifico se si può collegare.",
       ),
       label: L("In BCM", "In BCM"),
       proof: L(
@@ -292,19 +292,49 @@ export const services = {
   ),
 };
 
+// Invented example, shown under the services: the technician closes a job on
+// the phone and the office sees it. Dates are formatted for each language.
+export const jobsExample = {
+  title: L("An example for a maintenance company", "Un esempio per chi fa manutenzioni"),
+  intro: L("Instead of messages and spreadsheets, technicians and office look at the same list, and the next check is not forgotten. Mark a job as done and see what changes.", "Al posto di messaggi e fogli Excel, tecnici e ufficio guardano lo stesso elenco, e il prossimo controllo non si dimentica. Segna un intervento come fatto e guarda cosa cambia."),
+  phone: L("The technician's phone", "Il telefono del tecnico"),
+  office: L("The office screen", "Lo schermo dell'ufficio"),
+  done: L("Done", "Fatto"),
+  planned: L("To do on", "Da fare il"),
+  next: L("Done. Next one on", "Fatto. Prossimo il"),
+  note: L("This is a simulation with invented data.", "È una simulazione, con dati inventati."),
+  jobs: [
+    { id: "a", customer: L("Example Hotel", "Hotel Esempio"), work: L("Boiler check", "Controllo caldaia"), date: "2027-01-12", next: "2028-01-12" },
+    { id: "b", customer: L("Sample Apartments", "Condominio Prova"), work: L("Water pump service", "Revisione autoclave"), date: "2027-01-14", next: "2027-07-14" },
+    { id: "c", customer: L("Demo Bakery", "Panificio Demo"), work: L("Cold room check", "Controllo cella frigo"), date: "2027-01-15", next: "2027-04-15" },
+  ],
+};
+
+export const steps = {
+  title: L("How we work together", "Come lavoriamo insieme"),
+  intro: L("At the end of each step, you decide whether to go on.", "Alla fine di ogni fase decidi tu se continuare."),
+  items: [
+    { name: L("You explain the problem", "Mi spieghi il problema"), text: L("You write me a real case, such as the last piece of data lost or copied twice. This step is free.", "Mi scrivi un caso vero, per esempio l'ultimo dato perso o copiato due volte. Questa fase è gratuita.") },
+    { name: L("I check what is possible", "Verifico la fattibilità"), text: L("At a fixed price, agreed beforehand. You get a written summary with what can be connected and what is worth building first.", "A prezzo fisso, concordato prima. Ricevi un riepilogo scritto con cosa si può collegare e quale funzione conviene realizzare per prima.") },
+    { name: L("I build the first solution", "Sviluppo la prima soluzione"), text: L("One feature only, with price and timing written down first. You try it on your own work.", "Una sola funzione, con prezzo e tempi scritti prima. La provi sul tuo lavoro.") },
+    { name: L("You decide what comes next", "Decidi come proseguire"), text: L("You go on, ask for support or stop. The documentation lets another developer carry on the work too.", "Continui, chiedi assistenza o ti fermi. La documentazione permette anche a un altro tecnico di proseguire il lavoro.") },
+  ],
+};
+
 export const about = {
   title: L("About me", "Chi sono"),
   photoAlt: L("Donato Corbacio", "Donato Corbacio"),
   paragraphs: [
     L(
-      "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme. I live in Monopoli.",
-      "Sono laureato in Informatica e Tecnologie per la Produzione del Software all'Università di Bari. Dopo la laurea ho scelto di specializzarmi in Python e AI generativa con un percorso IFTS. Vivo a Monopoli.",
+      "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme.",
+      "Sono laureato in Informatica e Tecnologie per la Produzione del Software all'Università di Bari. Dopo la laurea ho scelto di specializzarmi in Python e AI generativa con un percorso IFTS.",
     ),
     L(
       "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where I learned to understand how a technical business really works, and to look for the cause of a fault before replacing parts. I still treat bugs the same way.",
       "Prima del software, dal 2011 al 2020, ho fatto il tecnico meccatronico, a contatto con i clienti ogni giorno. Lì ho imparato a capire come lavora davvero un'azienda tecnica e a cercare la causa di un guasto prima di cambiare i pezzi. Affronto i bug ancora così.",
     ),
   ],
+  cv: L("Request my CV", "Richiedi il CV"),
   timelineLabel: L("Work and study", "Lavoro e studio"),
   now: L("now", "oggi"),
   kinds: { project: L("Own project", "Progetto personale"), work: L("Work", "Lavoro"), internship: L("Internship", "Tirocinio"), study: L("Study", "Studio") },
@@ -317,10 +347,14 @@ export const about = {
 export const form = {
   label: L("Contact form", "Modulo di contatto"),
   projectHint: L("Which task takes up your time, and which tools do you use today? A few lines are enough.", "Quale attività vi porta via tempo, e con quali strumenti la fate oggi? Bastano poche righe."),
+  cvHint: L("Tell me which company you are writing from and for which role. I'll send you the CV by email.", "Dimmi da quale azienda scrivi e per quale ruolo. Ti mando il CV per email."),
+  cvMessage: L("Hello, I would like to receive your CV.", "Ciao, vorrei ricevere il tuo CV."),
   message: L("How can I help?", "Come posso aiutarti?"),
   hint: L("A task that takes up your time, a role to offer or a collaboration. A few lines are enough.", "Un lavoro che vi porta via tempo, un ruolo da proporre o una collaborazione. Bastano poche righe."),
   email: L("Your email", "La tua email"),
   name: L("Name (optional)", "Nome (facoltativo)"),
+  call: L("Prefer a call? Suggest a day and time (optional)", "Preferisci una chiamata? Proponi giorno e orario (facoltativo)"),
+  callHint: L("For example, Tuesday or Thursday after 5 pm. I'll confirm by email.", "Per esempio martedì o giovedì dopo le 17. Ti confermo io per email."),
   trap: L("Leave this field empty", "Non compilare"),
   privacy: L("I use this data only to reply to you. Please don't send documents or your customers' data for now.", "Uso questi dati solo per risponderti. Per ora non inviare documenti o dati dei tuoi clienti."),
   privacyLink: L("Read the privacy notice", "Leggi l'informativa"),

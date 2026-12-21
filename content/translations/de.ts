@@ -41,8 +41,8 @@ const de: Record<string, string> = {
     "Software, die im Produktivbetrieb zuverlässig läuft,",
   "with AI a person can check.":
     "mit KI-Ergebnissen, die ein Mensch prüft.",
-  "I'm Donato Corbacio, a software developer. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
-    "Ich bin Donato Corbacio, Softwareentwickler. Ich baue Backends mit Java und Spring Boot, mit Sicherheit und Tests von Anfang an. Mit Python arbeite ich an Machine Learning und lokalen Sprachmodellen und messe, wie gut sie funktionieren, bevor sie bei den Nutzern ankommen.",
+  "I'm Donato Corbacio, a software developer in Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":
+    "Ich bin Donato Corbacio, Softwareentwickler in Monopoli bei Bari. Ich baue Backends mit Java und Spring Boot, mit Sicherheit und Tests von Anfang an. Mit Python arbeite ich an Machine Learning und lokalen Sprachmodellen und messe, wie gut sie funktionieren, bevor sie bei den Nutzern ankommen.",
   "Open the live demo":
     "Live-Demo öffnen",
   "Screens from BCM":
@@ -253,8 +253,8 @@ const de: Record<string, string> = {
     "Der letzte Kündigungstag jedes Vertrags wird automatisch berechnet, und jede Rechnung wird mit ihrem Vertrag abgeglichen.",
   "Programs that talk to each other":
     "Programme, die miteinander sprechen",
-  "Data moves on its own between management software, electronic invoices and spreadsheets, instead of being copied by hand.":
-    "Daten fließen von selbst zwischen Warenwirtschaft, E-Rechnungen und Tabellen, statt von Hand übertragen zu werden.",
+  "Data moves on its own between management software, electronic invoices and spreadsheets, instead of being copied by hand. If you already have a program, I start from there and check first whether it can be connected.":
+    "Daten fließen von selbst zwischen Warenwirtschaft, E-Rechnungen und Tabellen, statt von Hand übertragen zu werden. Wenn Sie bereits ein Programm nutzen, setze ich dort an und prüfe zuerst, ob es sich verbinden lässt.",
   "FatturaPA e-invoices are read, validated and matched to the right contract without retyping anything.":
     "Italienische E-Rechnungen im Format FatturaPA werden gelesen, validiert und dem richtigen Vertrag zugeordnet, ohne etwas abzutippen.",
   "Documents read by AI, inside your company":
@@ -277,8 +277,8 @@ const de: Record<string, string> = {
     "Über mich",
   "Donato Corbacio":
     "Donato Corbacio",
-  "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme. I live in Monopoli.":
-    "Ich habe einen Abschluss in Informatik und Technologien der Softwareproduktion an der Universität Bari. Danach habe ich mich mit einer IFTS-Weiterbildung auf Python und generative KI spezialisiert. Ich lebe in Monopoli.",
+  "I have a degree in Computer Science and Software Production Technologies from the University of Bari. After graduating I chose to specialise in Python and generative AI with an IFTS programme.":
+    "Ich habe einen Abschluss in Informatik und Technologien der Softwareproduktion an der Universität Bari. Danach habe ich mich mit einer IFTS-Weiterbildung auf Python und generative KI spezialisiert.",
   "Before software, from 2011 to 2020, I worked as a mechatronics technician, dealing with customers every day. That is where I learned to understand how a technical business really works, and to look for the cause of a fault before replacing parts. I still treat bugs the same way.":
     "Vor der Software, von 2011 bis 2020, habe ich als Mechatroniker gearbeitet, jeden Tag im Kontakt mit Kunden. Dort habe ich gelernt zu verstehen, wie ein technischer Betrieb wirklich arbeitet, und die Ursache eines Fehlers zu suchen, bevor man Teile tauscht. So gehe ich bis heute mit Bugs um.",
   "Work and study":
@@ -611,8 +611,8 @@ const de: Record<string, string> = {
     "Keine Cookies, keine Statistik- oder Werbewerkzeuge und keine Social-Media-Widgets. Schriften und Bilder werden von dieser Website geliefert, Ihr Browser lädt beim Lesen also keine Inhalte von anderen Diensten.",
   "If you use the contact form":
     "Wenn Sie das Kontaktformular verwenden",
-  "I use them only to reply and to follow up on your request, on the same legal bases and with the same storage periods as emails. Your email address and message are needed for me to reply; your name is optional. If you prefer not to use the form, you can write me an email.":
-    "Ich verwende sie nur, um Ihnen zu antworten und Ihre Anfrage zu bearbeiten, auf denselben Rechtsgrundlagen und mit denselben Speicherfristen wie bei E-Mails. E-Mail-Adresse und Nachricht sind nötig, damit ich antworten kann, der Name ist freiwillig. Wenn Sie das Formular nicht nutzen möchten, können Sie mir eine E-Mail schreiben.",
+  "I use them only to reply and to follow up on your request, on the same legal bases and with the same storage periods as emails. Your email address and message are needed for me to reply; the other fields are optional. If you prefer not to use the form, you can write me an email.":
+    "Ich verwende sie nur, um Ihnen zu antworten und Ihre Anfrage zu bearbeiten, auf denselben Rechtsgrundlagen und mit denselben Speicherfristen wie bei E-Mails. E-Mail-Adresse und Nachricht sind nötig, damit ich antworten kann, die anderen Felder sind freiwillig. Wenn Sie das Formular nicht nutzen möchten, können Sie mir eine E-Mail schreiben.",
   "Brevo is a service of Sendinblue SAS, a French company. It may keep the delivery data and a copy of the message for some time, as described in its privacy policy.":
     "Brevo ist ein Dienst der französischen Gesellschaft Sendinblue SAS. Er kann die Versanddaten und eine Kopie der Nachricht für eine gewisse Zeit speichern, wie in seiner Datenschutzerklärung beschrieben.",
   "If you write to me on WhatsApp":
@@ -647,8 +647,8 @@ const de: Record<string, string> = {
     "Welche Aufgabe kostet Sie Zeit, und mit welchen Werkzeugen erledigen Sie sie heute? Ein paar Zeilen genügen.",
   "I use this data only to reply to you. Please don't send documents or your customers' data for now.":
     "Ich verwende diese Daten nur, um Ihnen zu antworten. Bitte senden Sie vorerst keine Dokumente oder Daten Ihrer Kunden.",
-  "The form sends me your email address, your message and, if you give it, your name. The data passes through Cloudflare, which hosts the site, and Brevo, which delivers the message to my mailbox. The site does not store it.":
-    "Das Formular sendet mir Ihre E-Mail-Adresse, Ihre Nachricht und, falls angegeben, Ihren Namen. Die Daten laufen über Cloudflare, das die Website hostet, und über Brevo, das die Nachricht an mein Postfach zustellt. Die Website speichert sie nicht.",
+  "The form sends me your email address, your message and, if you give them, your name and the times you suggest for a call. The data passes through Cloudflare, which hosts the site, and Brevo, which delivers the message to my mailbox. The site does not store it.":
+    "Das Formular sendet mir Ihre E-Mail-Adresse, Ihre Nachricht und, falls angegeben, Ihren Namen und Ihre Terminvorschläge für ein Telefonat. Die Daten laufen über Cloudflare, das die Website hostet, und über Brevo, das die Nachricht an mein Postfach zustellt. Die Website speichert sie nicht.",
   "The first conversation is free, even just in writing.":
     "Das erste Gespräch ist kostenlos, auch nur schriftlich.",
   "I worked in a garage for over eight years, looking for the cause before replacing parts. I do the same with software: first I understand the problem, then I write the code.":
@@ -659,6 +659,64 @@ const de: Record<string, string> = {
     "Demo ausprobieren",
   "Experience and studies":
     "Erfahrung und Ausbildung",
+  "Prefer a call? Suggest a day and time (optional)":
+    "Lieber telefonieren? Schlagen Sie Tag und Uhrzeit vor (optional)",
+  "For example, Tuesday or Thursday after 5 pm. I'll confirm by email.":
+    "Zum Beispiel Dienstag oder Donnerstag nach 17 Uhr. Ich bestätige per E-Mail.",
+  "An example for a maintenance company":
+    "Ein Beispiel für einen Wartungsbetrieb",
+  "Instead of messages and spreadsheets, technicians and office look at the same list, and the next check is not forgotten. Mark a job as done and see what changes.":
+    "Statt Nachrichten und Tabellen sehen Techniker und Büro dieselbe Liste, und die nächste Wartung wird nicht vergessen. Markieren Sie einen Einsatz als erledigt und sehen Sie, was sich ändert.",
+  "The technician's phone":
+    "Das Telefon des Technikers",
+  "The office screen":
+    "Der Bildschirm im Büro",
+  "Done":
+    "Erledigt",
+  "To do on":
+    "Fällig am",
+  "Done. Next one on":
+    "Erledigt. Nächster Termin am",
+  "This is a simulation with invented data.":
+    "Dies ist eine Simulation mit erfundenen Daten.",
+  "Example Hotel":
+    "Hotel Beispiel",
+  "Boiler check":
+    "Heizkesselprüfung",
+  "Sample Apartments":
+    "Wohnanlage Muster",
+  "Water pump service":
+    "Wartung der Druckerhöhungsanlage",
+  "Demo Bakery":
+    "Bäckerei Demo",
+  "Cold room check":
+    "Prüfung der Kühlzelle",
+  "How we work together":
+    "So arbeiten wir zusammen",
+  "At the end of each step, you decide whether to go on.":
+    "Am Ende jeder Phase entscheiden Sie, ob es weitergeht.",
+  "You explain the problem":
+    "Sie erklären mir das Problem",
+  "You write me a real case, such as the last piece of data lost or copied twice. This step is free.":
+    "Sie schreiben mir einen echten Fall, zum Beispiel die letzte Angabe, die verloren ging oder doppelt kopiert wurde. Diese Phase ist kostenlos.",
+  "I check what is possible":
+    "Ich prüfe die Machbarkeit",
+  "At a fixed price, agreed beforehand. You get a written summary with what can be connected and what is worth building first.":
+    "Zu einem vorher vereinbarten Festpreis. Sie erhalten eine schriftliche Zusammenfassung: was sich verbinden lässt und welche Funktion zuerst sinnvoll ist.",
+  "I build the first solution":
+    "Ich entwickle die erste Lösung",
+  "One feature only, with price and timing written down first. You try it on your own work.":
+    "Nur eine Funktion, Preis und Zeitplan stehen vorher schriftlich fest. Sie testen sie in Ihrem Arbeitsalltag.",
+  "You decide what comes next":
+    "Sie entscheiden, wie es weitergeht",
+  "You go on, ask for support or stop. The documentation lets another developer carry on the work too.":
+    "Sie machen weiter, wünschen Betreuung oder hören auf. Mit der Dokumentation kann auch jemand anderes die Arbeit fortführen.",
+  "Request my CV":
+    "Lebenslauf anfordern",
+  "Tell me which company you are writing from and for which role. I'll send you the CV by email.":
+    "Schreiben Sie mir, für welches Unternehmen und für welche Stelle. Ich sende Ihnen den Lebenslauf per E-Mail.",
+  "Hello, I would like to receive your CV.":
+    "Guten Tag, ich möchte gern Ihren Lebenslauf erhalten.",
 };
 
 export default de;

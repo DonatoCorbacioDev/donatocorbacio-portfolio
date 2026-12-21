@@ -42,6 +42,13 @@ test("the name is optional", async () => {
   assert.equal(calls[0].body.subject, `Richiesta dal sito: ${good.email}`);
 });
 
+test("a suggested call time is optional and stays on one line", async () => {
+  await send(good);
+  assert.doesNotMatch(calls[0].body.textContent, /Chiamata/);
+  await send({ ...good, call: "martedì\ndopo le 17" });
+  assert.match(calls[1].body.textContent, /^Chiamata proposta: martedì dopo le 17$/m);
+});
+
 test("the visitor cannot change the recipient or add HTML and lines", async () => {
   await send({ ...good, name: "Anna\r\nBcc: x@example.com", message: "<img src=x onerror=alert(1)>", to: "x@example.com" });
   assert.equal(calls[0].body.to.length, 1);
@@ -51,6 +58,7 @@ test("the visitor cannot change the recipient or add HTML and lines", async () =
 });
 
 for (const [what, change] of Object.entries({
+  "long call time": { call: "a".repeat(121) },
   "long name": { name: "a".repeat(71) },
   "wrong email": { email: "anna" },
   "two emails": { email: "a@example.com,b@example.com" },

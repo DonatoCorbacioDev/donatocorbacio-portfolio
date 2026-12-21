@@ -5,7 +5,7 @@
 
 const TO = { email: "dc@donatocorbacio.dev", name: "Donato Corbacio" };
 const FROM = { email: "sito@donatocorbacio.dev", name: "Modulo del sito" };
-export const LIMITS = { name: 70, email: 254, message: 3000 };
+export const LIMITS = { name: 70, email: 254, call: 120, message: 3000 };
 const MAX_BODY = 16_000;
 
 const reply = (status, code) =>
@@ -20,12 +20,14 @@ const escapeHtml = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 export function readForm(data) {
   const name = oneLine(data?.name);
   const email = oneLine(data?.email);
+  const call = oneLine(data?.call);
   const message = typeof data?.message === "string" ? data.message.trim() : "";
   const valid =
     name.length <= LIMITS.name &&
+    call.length <= LIMITS.call &&
     email.length <= LIMITS.email && /^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(email) &&
     message && message.length <= LIMITS.message;
-  return valid ? { name, email, message } : null;
+  return valid ? { name, email, call, message } : null;
 }
 
 async function contact(request, env) {
@@ -53,7 +55,7 @@ async function contact(request, env) {
   if (env.CONTACT_LIMIT && !(await env.CONTACT_LIMIT.limit({ key: "contact" })).success) return reply(429, "busy");
   if (!env.BREVO_API_KEY) return reply(503, "unavailable");
 
-  const text = `Nome: ${form.name || "non indicato"}\nEmail: ${form.email}\n\n${form.message}`;
+  const text = `Nome: ${form.name || "non indicato"}\nEmail: ${form.email}${form.call ? `\nChiamata proposta: ${form.call}` : ""}\n\n${form.message}`;
   try {
     const sent = await fetch("https://api.brevo.com/v3/smtp/email", {
       method: "POST",
