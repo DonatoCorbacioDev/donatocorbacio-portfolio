@@ -35,8 +35,8 @@ const de: Record<string, string> = {
     "Abschluss als staatlich geprüfter Techniker für Industrieelektronik (Fachoberschule)",
   "ReadyForIT programme, AI & Business Automation":
     "ReadyForIT-Programm, AI & Business Automation",
-  "Open to employment or freelance work, on-site, hybrid or remote":
-    "Offen für eine Festanstellung oder freie Mitarbeit, vor Ort, hybrid oder remote",
+  "Looking for a software developer role, on-site, hybrid or remote. Also open to individual projects.":
+    "Ich suche eine Stelle als Softwareentwickler, vor Ort, hybrid oder remote. Offen auch für einzelne Projekte.",
   "Java, Python and applied AI":
     "Java, Python und angewandte KI",
   "I'm Donato Corbacio, from Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.":

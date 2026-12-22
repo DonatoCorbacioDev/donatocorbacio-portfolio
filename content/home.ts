@@ -7,7 +7,7 @@ import { L } from "@/content/l10n";
 
 
 export const hero = {
-  status: L("Open to employment or freelance work, on-site, hybrid or remote", "Disponibile per un ruolo in azienda o per singoli progetti, in sede, ibrido o da remoto"),
+  status: L("Looking for a software developer role, on-site, hybrid or remote. Also open to individual projects.", "Cerco un ruolo come sviluppatore software, in sede, ibrido o da remoto. Valuto anche singoli progetti."),
   lines: [L("Software developer for", "Sviluppatore software"), L("Java, Python and applied AI", "Java, Python e AI applicata")],
   lede: L(
     "I'm Donato Corbacio, from Monopoli, near Bari. I build Java and Spring Boot backends with security and testing built in. With Python I work on machine learning and local language models, and I measure how they perform before they reach users.",
