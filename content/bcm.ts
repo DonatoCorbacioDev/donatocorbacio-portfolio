@@ -23,7 +23,7 @@ export const intro = {
     "A web app for small Italian companies that works out when each contract must be cancelled, sends a reminder in time, checks supplier e-invoices against the contract and keeps an invoice out of the payment file when its IBAN has changed.",
     "Un'applicazione web per piccole aziende italiane che calcola entro quando va disdetto ogni contratto, avvisa in tempo, confronta le fatture elettroniche dei fornitori con il contratto e tiene fuori dal file dei pagamenti una fattura il cui IBAN è cambiato.",
   ),
-  demo: L("Try the live demo", "Prova la demo"),
+  demo: L("Try the live demo (in Italian)", "Prova la demo"),
   code: L("Source on GitHub", "Codice su GitHub"),
   facts: [
     { k: L("Role", "Ruolo"), v: L("Product design, backend, frontend, AI research and running the server", "Progettazione, backend, frontend, ricerca sull'AI e gestione del server") },

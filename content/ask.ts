@@ -61,7 +61,7 @@ export const questions: { id: string; q: Localized; a: Localized; link?: { label
       "Yes. BCM manages contracts and supplier invoices, and I designed and built it myself. The demo is online, with data from a fictional company.",
       "Sì. BCM gestisce contratti e fatture dei fornitori, e l'ho progettato e sviluppato io. La demo è online, con i dati di un'azienda inventata.",
     ),
-    link: { label: L("Try the demo", "Prova la demo"), href: "demo" },
+    link: { label: L("Try the demo (in Italian)", "Prova la demo"), href: "demo" },
   },
   {
     id: "role",

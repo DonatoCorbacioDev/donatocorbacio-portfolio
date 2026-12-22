@@ -309,8 +309,8 @@ const fr: Record<string, string> = {
     "BCM vous indique le dernier jour pour résilier, avant que le contrat ne se renouvelle tout seul",
   "A web app for small Italian companies that works out when each contract must be cancelled, sends a reminder in time, checks supplier e-invoices against the contract and keeps an invoice out of the payment file when its IBAN has changed.":
     "Une application web pour les petites entreprises italiennes qui calcule jusqu'à quand chaque contrat doit être résilié, prévient à temps, compare les factures électroniques des fournisseurs au contrat et écarte du fichier de paiement une facture dont l'IBAN a changé.",
-  "Try the live demo":
-    "Essayer la démo",
+  "Try the live demo (in Italian)":
+    "Essayer la démo (en italien)",
   "Source on GitHub":
     "Code sur GitHub",
   "Role":
@@ -651,8 +651,8 @@ const fr: Record<string, string> = {
     "J'ai travaillé plus de huit ans dans un garage, en cherchant la cause avant de remplacer les pièces. Avec le logiciel, je fais de même : je comprends d'abord le problème, puis j'écris le code.",
   "BCM, my contract manager, is live.":
     "BCM, mon logiciel de gestion des contrats, est en ligne.",
-  "Try the demo":
-    "Essayer la démo",
+  "Try the demo (in Italian)":
+    "Essayer la démo (en italien)",
   "Experience and studies":
     "Expérience et formation",
   "Instead of messages and spreadsheets, technicians and office look at the same list, and the next check is not forgotten. Mark a job as done and see what changes.":

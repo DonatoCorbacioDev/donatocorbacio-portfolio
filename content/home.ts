@@ -16,7 +16,7 @@ export const hero = {
   ledeStrong: L("BCM, my contract manager, is live.", "BCM, il mio gestionale dei contratti, è online."),
   primary: L("See my projects", "Guarda i progetti"),
   cv: L("Request my CV", "Richiedi il CV"),
-  demo: L("Try the demo", "Prova la demo"),
+  demo: L("Try the demo (in Italian)", "Prova la demo"),
   stageLabel: L("Screens from BCM", "Schermate di BCM"),
   alts: {
     home: L(
