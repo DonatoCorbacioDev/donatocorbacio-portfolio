@@ -3,15 +3,18 @@
 import { useEffect, useRef, useState } from "react";
 import type { AskText } from "@/content/ask";
 import Icon from "@/components/Icon";
+import { inReplyHours } from "@/lib/callDays";
 
 type Question = { id: string; q: string; a: string; link?: { label: string; href: string } };
 type Props = { text: AskText<string>; questions: Question[]; whatsapp: string; contactHref: string };
 
 // Panel in the corner with answers written in advance. What the visitor picks
-// stays in the page: nothing is sent or stored.
+// stays in the page: nothing is sent or stored. In working hours the footer
+// says a reply usually comes the same day.
 export default function Ask({ text: t, questions, whatsapp, contactHref }: Props) {
   const [open, setOpen] = useState(false);
   const [asked, setAsked] = useState<string[]>([]);
+  const [soon, setSoon] = useState(false);
   const [covered, setCovered] = useState(false);
   const opener = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
@@ -65,7 +68,7 @@ export default function Ask({ text: t, questions, whatsapp, contactHref }: Props
 
   if (!open) {
     return (
-      <button type="button" ref={opener} className="ask-open" data-covered={covered || undefined} aria-expanded={false} onClick={() => setOpen(true)}>
+      <button type="button" ref={opener} className="ask-open" data-covered={covered || undefined} aria-expanded={false} onClick={() => { setSoon(inReplyHours(new Date())); setOpen(true); }}>
         <Icon name="Chat" />
         <span>{t.open}</span>
       </button>
@@ -105,7 +108,7 @@ export default function Ask({ text: t, questions, whatsapp, contactHref }: Props
         )}
       </div>
       <div className="ask-foot">
-        <p><b>{t.write}</b> {t.writeText}</p>
+        <p><b>{t.write}</b> {soon ? t.writeSoon : t.writeText}</p>
         <div>
           <a className="btn" href={whatsapp}><Icon name="WhatsApp" />WhatsApp</a>
           <a className="btn" href={contactHref} onClick={follow}><Icon name="Email" />{t.message}</a>

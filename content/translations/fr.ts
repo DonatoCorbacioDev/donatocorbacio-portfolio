@@ -857,6 +857,8 @@ const fr: Record<string, string> = {
     "Votre question :",
   "See my projects":
     "Voir les projets",
+  "At this time of day I usually reply the same day, on WhatsApp too.":
+    "À cette heure-ci, je réponds en général dans la journée, aussi sur WhatsApp.",
 };
 
 export default fr;

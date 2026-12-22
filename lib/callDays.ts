@@ -35,5 +35,12 @@ export function callDays(today: string, count = 10, closedUntil = CLOSED_UNTIL):
   return days.slice(skip);
 }
 
+// True on working days in Italy from 9:00 to 18:00, outside the closed period.
+export function inReplyHours(now: Date, closedUntil = CLOSED_UNTIL): boolean {
+  const [day, time] = now.toLocaleString("sv-SE", { timeZone: "Europe/Rome", hourCycle: "h23" }).split(" ");
+  const hour = Number(time.slice(0, 2));
+  return day > closedUntil && isWorkingDay(new Date(`${day}T00:00:00Z`)) && hour >= 9 && hour < 18;
+}
+
 // On the hour, without the lunch break.
 export const callTimes = ["09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00"];

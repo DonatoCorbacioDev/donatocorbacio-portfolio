@@ -6,7 +6,7 @@ import type { Localized } from "@/content/profile";
 
 export type AskText<T> = {
   open: T; title: T; intro: T; close: T; list: T; log: T; you: T;
-  write: T; writeText: T; message: T;
+  write: T; writeText: T; writeSoon: T; message: T;
 };
 
 export const askText: AskText<Localized> = {
@@ -19,6 +19,8 @@ export const askText: AskText<Localized> = {
   you: L("You asked:", "Hai chiesto:"),
   write: L("Would you rather write to me?", "Preferisci scrivermi?"),
   writeText: L("I'll reply within two working days.", "Ti rispondo entro due giorni lavorativi."),
+  // Monday to Friday, 9:00 to 18:00 in Italy (lib/callDays.ts).
+  writeSoon: L("At this time of day I usually reply the same day, on WhatsApp too.", "In questo orario di solito rispondo in giornata, anche su WhatsApp."),
   message: L("Send a message", "Lascia un messaggio"),
 };
 
