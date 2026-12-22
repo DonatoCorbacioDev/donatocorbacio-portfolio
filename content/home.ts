@@ -264,8 +264,8 @@ export const services = {
     {
       title: L("Generative AI on your documents", "AI generativa sui tuoi documenti"),
       text: L(
-        "A language model, the same kind of technology behind ChatGPT, runs on your own server. It reads PDFs, pulls out the information you need and can prepare a draft to review. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Documents are not sent to outside AI services, and a person confirms every value.",
-        "Un modello linguistico, la stessa tecnologia alla base di ChatGPT, gira su un server della tua azienda. Legge i PDF, ne estrae le informazioni che ti servono e può preparare una bozza da rivedere. Lo stesso metodo si può provare anche su foto e messaggi vocali, per esempio una bolla o la nota di un tecnico. I documenti non vengono inviati a servizi AI esterni e una persona conferma ogni dato.",
+        "A language model, the same kind of technology behind ChatGPT, reads PDFs, pulls out the information you need and can prepare a draft to review. It can run on your company's own server, so documents never leave it, or use a cloud service such as Google Gemini or OpenAI, which is quicker to start. We choose together, based on how confidential the data is and on cost. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Either way, a person confirms every value.",
+        "Un modello linguistico, la stessa tecnologia alla base di ChatGPT, legge i PDF, ne estrae le informazioni che ti servono e può preparare una bozza da rivedere. Può girare su un server della tua azienda, così i documenti non escono, oppure usare un servizio in cloud come Google Gemini o OpenAI, più rapido da avviare. Scegliamo insieme in base a quanto sono riservati i dati e ai costi. Lo stesso metodo si può provare anche su foto e messaggi vocali, per esempio una bolla o la nota di un tecnico. In ogni caso una persona conferma ogni dato.",
       ),
       label: L("In BCM", "In BCM"),
       proof: L(

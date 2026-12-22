@@ -49,7 +49,7 @@ function timeline(lang: Locale) {
     id: e.id, period: e.period, title: t(e.role, lang), points: e.highlights.map((h) => t(h, lang)), kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
   }));
   const study = education.filter((e) => e.verified && e.id !== "diploma" && e.period).map((e) => ({
-    id: e.id, period: e.period as Period, title: t(e.title, lang), points: [] as string[], kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
+    id: e.id, period: e.period as Period, title: t(e.title, lang), points: (e.highlights ?? []).map((h) => t(h, lang)), kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
   }));
   const rows = [...work, ...study].sort((a, b) => (b.period.end ?? "9999").localeCompare(a.period.end ?? "9999"));
   return [

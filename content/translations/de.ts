@@ -33,8 +33,8 @@ const de: Record<string, string> = {
     "Bachelor in Informatik und Technologien der Softwareproduktion",
   "Technical high school diploma in industrial electronics":
     "Abschluss als staatlich geprüfter Techniker für Industrieelektronik (Fachoberschule)",
-  "ReadyForIT programme: AI & Business Automation":
-    "ReadyForIT-Programm: AI & Business Automation",
+  "ReadyForIT programme, AI & Business Automation":
+    "ReadyForIT-Programm, AI & Business Automation",
   "Open to employment or freelance work, on-site, hybrid or remote":
     "Offen für eine Festanstellung oder freie Mitarbeit, vor Ort, hybrid oder remote",
   "Java, Python and applied AI":
@@ -257,8 +257,8 @@ const de: Record<string, string> = {
     "Italienische E-Rechnungen im Format FatturaPA werden gelesen, validiert und dem richtigen Vertrag zugeordnet, ohne etwas abzutippen.",
   "Generative AI on your documents":
     "Generative KI für Ihre Dokumente",
-  "A language model, the same kind of technology behind ChatGPT, runs on your own server. It reads PDFs, pulls out the information you need and can prepare a draft to review. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Documents are not sent to outside AI services, and a person confirms every value.":
-    "Ein Sprachmodell, die gleiche Art von Technologie wie hinter ChatGPT, läuft auf einem Server in Ihrem Unternehmen. Es liest PDFs, entnimmt die Informationen, die Sie brauchen, und kann einen Entwurf zum Prüfen vorbereiten. Dieselbe Methode lässt sich auch mit Fotos und Sprachnachrichten erproben, zum Beispiel mit einem Lieferschein oder der Notiz eines Technikers. Die Dokumente gehen nicht an externe KI-Dienste, und ein Mensch bestätigt jede Angabe.",
+  "A language model, the same kind of technology behind ChatGPT, reads PDFs, pulls out the information you need and can prepare a draft to review. It can run on your company's own server, so documents never leave it, or use a cloud service such as Google Gemini or OpenAI, which is quicker to start. We choose together, based on how confidential the data is and on cost. The same method can be tried on photos and voice messages, for example a delivery note or a note from a technician. Either way, a person confirms every value.":
+    "Ein Sprachmodell, dieselbe Art von Technologie wie hinter ChatGPT, liest PDFs, entnimmt die Informationen, die Sie brauchen, und kann einen Entwurf zur Prüfung vorbereiten. Es kann auf einem Server Ihres Unternehmens laufen, sodass die Dokumente das Haus nicht verlassen, oder einen Cloud-Dienst wie Google Gemini oder OpenAI nutzen, der schneller startklar ist. Wir entscheiden gemeinsam, je nachdem, wie vertraulich die Daten sind und was es kostet. Dieselbe Methode lässt sich auch mit Fotos und Sprachnachrichten testen, zum Beispiel mit einem Lieferschein oder der Notiz eines Technikers. In jedem Fall bestätigt ein Mensch jeden Wert.",
   "a local model reads each contract and proposes its dates; nothing is saved until the administrator approves.":
     "Ein lokales Modell liest jeden Vertrag und schlägt seine Daten vor; nichts wird gespeichert, bevor der Administrator zustimmt.",
   "Forecasts from the data you already have":
@@ -859,6 +859,8 @@ const de: Record<string, string> = {
     "Projekte ansehen",
   "At this time of day I usually reply the same day, on WhatsApp too.":
     "Zu dieser Zeit antworte ich meist noch am selben Tag, auch auf WhatsApp.",
+  "Business process automation with n8n and Google Gemini, including a chatbot that answers from PDFs (RAG). Certificate of completion, February 2026.":
+    "Automatisierung von Geschäftsprozessen mit n8n und Google Gemini, darunter ein Chatbot, der auf Grundlage von PDFs antwortet (RAG). Abschlusszertifikat, Februar 2026.",
 };
 
 export default de;

@@ -33,6 +33,7 @@ export type Education = {
   institution: string;
   title: Localized;
   period: Period | null; // null = dates not confirmed yet
+  highlights?: Localized[];
   verified: boolean;
 };
 
@@ -136,11 +137,12 @@ export const education: Education[] = [
   {
     id: "academyrapido",
     institution: "AcademyRapido",
-    title: L("ReadyForIT programme: AI & Business Automation", "Percorso ReadyForIT: AI & Business Automation"),
-    // Lessons ended 2025-12, certificate issued 2026-02 (confirmed 2026-12-16).
-    // Kept off the site timeline on purpose.
-    period: { start: "2025-09", end: "2026-02" },
-    verified: false,
+    title: L("ReadyForIT programme, AI & Business Automation", "Percorso ReadyForIT, AI & Business Automation"),
+    // Lessons 2025-09 to 2025-12, certificate of completion dated 2026-02-04
+    // (seen 2026-12-22). Workflows: github.com/DonatoCorbacioDev/n8n-business-automation
+    period: { start: "2025-09", end: "2025-12" },
+    highlights: [L("Business process automation with n8n and Google Gemini, including a chatbot that answers from PDFs (RAG). Certificate of completion, February 2026.", "Automazioni di processi aziendali con n8n e Google Gemini, tra cui un chatbot che risponde leggendo dei PDF (RAG). Attestato di completamento, febbraio 2026.")],
+    verified: true,
   },
 ];
 
