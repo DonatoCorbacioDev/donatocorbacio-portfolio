@@ -32,6 +32,13 @@ const flags: Record<Locale, React.ReactNode> = {
       <rect y="26.66" width="60" height="13.34" fill="#FFCE00" />
     </>
   ),
+  es: (
+    <>
+      <rect width="60" height="10" fill="#AA151B" />
+      <rect y="10" width="60" height="20" fill="#F1BF00" />
+      <rect y="30" width="60" height="10" fill="#AA151B" />
+    </>
+  ),
   en: (
     <g transform="translate(0 5)">
       <rect width="60" height="30" fill="#012169" />

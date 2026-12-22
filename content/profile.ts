@@ -7,7 +7,7 @@ import type { Locale } from "@/lib/i18n";
 
 // One string in every language of the site. Write it with L(en, it): German
 // and French come from content/translations, keyed by the English text.
-export type Localized = { en: string; it: string; de: string; fr: string };
+export type Localized = { en: string; it: string; de: string; fr: string; es: string };
 
 // "YYYY-MM": we only need month precision, and a string sorts correctly.
 export type YearMonth = `${number}-${string}`;

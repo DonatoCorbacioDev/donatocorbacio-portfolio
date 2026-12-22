@@ -13,16 +13,18 @@ export const description: Localized = {
   it: "Donato Corbacio, sviluppatore software a Monopoli (Bari). Backend in Java e Spring Boot con sicurezza e test, e AI applicata in Python. Ha creato BCM, un gestionale dei contratti online con un'AI locale.",
   de: "Donato Corbacio, Softwareentwickler in Monopoli (Bari), Italien. Backends mit Java und Spring Boot, mit Sicherheit und Tests, und angewandte KI mit Python. Er hat BCM entwickelt, eine Vertragsverwaltung, die online mit einer lokalen KI läuft.",
   fr: "Donato Corbacio, développeur logiciel à Monopoli (Bari), Italie. Backends Java et Spring Boot avec sécurité et tests, et IA appliquée en Python. Il a créé BCM, un logiciel de gestion des contrats en ligne avec une IA locale.",
+  es: "Donato Corbacio, desarrollador de software en Monopoli (Bari), Italia. Backends con Java y Spring Boot, con seguridad y pruebas, e IA aplicada con Python. Ha creado BCM, un software de gestión de contratos que funciona en línea con una IA local.",
 };
 
-// German and French reuse the English card: its headline is part of the image.
-export const ogImage: Record<Locale, string> = { en: "/og-en.jpg", it: "/og-it.jpg", de: "/og-en.jpg", fr: "/og-en.jpg" };
+// German, French and Spanish reuse the English card: its headline is part of the image.
+export const ogImage: Record<Locale, string> = { en: "/og-en.jpg", it: "/og-it.jpg", de: "/og-en.jpg", fr: "/og-en.jpg", es: "/og-en.jpg" };
 
 const bcmDescription: Record<Locale, string> = {
   en: "Web app for small companies' contracts, deadlines and supplier invoices, with contract reading by a local language model and human confirmation.",
   it: "Gestionale web per contratti, scadenze e fatture dei fornitori delle piccole aziende, con lettura dei contratti tramite un modello linguistico locale e conferma umana.",
   de: "Webanwendung für Verträge, Fristen und Lieferantenrechnungen kleiner Unternehmen, mit Vertragslektüre durch ein lokales Sprachmodell und menschlicher Bestätigung.",
   fr: "Application web pour les contrats, les échéances et les factures fournisseurs des petites entreprises, avec lecture des contrats par un modèle de langage local et confirmation humaine.",
+  es: "Aplicación web para los contratos, los plazos y las facturas de proveedores de las pequeñas empresas, con lectura de los contratos mediante un modelo de lenguaje local y confirmación humana.",
 };
 
 // schema.org data for the homepage: the person, the site and BCM.

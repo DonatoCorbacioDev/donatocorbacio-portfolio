@@ -2,9 +2,9 @@ import type { Localized } from "@/content/profile";
 
 // The only languages the site is built in. Adding one here makes TypeScript
 // point at every dictionary and text that is missing it.
-export const locales = ["en", "it", "de", "fr"] as const;
+export const locales = ["en", "it", "de", "fr", "es"] as const;
 
-export type Locale = (typeof locales)[number]; // "en" | "it" | "de" | "fr"
+export type Locale = (typeof locales)[number]; // "en" | "it" | "de" | "fr" | "es"
 
 export const defaultLocale: Locale = "en";
 
@@ -19,14 +19,14 @@ export function t(text: Localized, locale: Locale): string {
 }
 
 // Order of the flags in the language switch: Italian first.
-export const switcherOrder: readonly Locale[] = ["it", "en", "de", "fr"];
+export const switcherOrder: readonly Locale[] = ["it", "en", "de", "fr", "es"];
 
 // Each language named in itself, for screen readers and tooltips.
-export const languageNames: Record<Locale, string> = { it: "Italiano", en: "English", de: "Deutsch", fr: "Français" };
+export const languageNames: Record<Locale, string> = { it: "Italiano", en: "English", de: "Deutsch", fr: "Français", es: "Español" };
 
 // Open Graph locale and date format of each language.
-export const ogLocale: Record<Locale, string> = { en: "en_US", it: "it_IT", de: "de_DE", fr: "fr_FR" };
-export const dateLocale: Record<Locale, string> = { en: "en-GB", it: "it-IT", de: "de-DE", fr: "fr-FR" };
+export const ogLocale: Record<Locale, string> = { en: "en_US", it: "it_IT", de: "de_DE", fr: "fr_FR", es: "es_ES" };
+export const dateLocale: Record<Locale, string> = { en: "en-GB", it: "it-IT", de: "de-DE", fr: "fr-FR", es: "es-ES" };
 
 // The same page in every language, for hreflang links: { en: "/en/bcm/", ... }.
 export function alternates(path = ""): Record<Locale | "x-default", string> {

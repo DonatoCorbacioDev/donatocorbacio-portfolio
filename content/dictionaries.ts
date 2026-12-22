@@ -65,7 +65,22 @@ const fr: Dictionary = {
   cv: "Télécharger le CV",
 };
 
-const dictionaries: Record<Locale, Dictionary> = { en, it, de, fr };
+const es: Dictionary = {
+  skipToContent: "Ir al contenido",
+  mainNav: "Principal",
+  menu: "Menú",
+  nav: {
+    work: "Proyectos",
+    how: "Cómo funciona",
+    services: "Empresas",
+    about: "Sobre mí",
+    contact: "Contacto",
+    write: "Contactar",
+  },
+  cv: "Descargar el CV",
+};
+
+const dictionaries: Record<Locale, Dictionary> = { en, it, de, fr, es };
 
 export function getDictionary(locale: Locale): Dictionary {
   return dictionaries[locale];

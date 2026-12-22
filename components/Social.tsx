@@ -12,6 +12,7 @@ const newTabLabel: Record<Locale, string> = {
   it: "si apre in una nuova scheda",
   de: "öffnet in einem neuen Tab",
   fr: "s'ouvre dans un nouvel onglet",
+  es: "se abre en una pestaña nueva",
 };
 
 // Email, WhatsApp, LinkedIn and GitHub as icon links.
