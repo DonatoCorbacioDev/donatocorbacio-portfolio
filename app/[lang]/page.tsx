@@ -46,15 +46,15 @@ const PillarIcon = ({ kind }: { kind: "server" | "nodes" }) =>
 function timeline(lang: Locale) {
   const now = t(about.now, lang);
   const work = experiences.filter((e) => e.verified).map((e) => ({
-    id: e.id, period: e.period, title: t(e.role, lang), points: e.highlights.map((h) => t(h, lang)), kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, past: e.id === "japan-car",
+    id: e.id, period: e.period, title: t(e.role, lang), points: e.highlights.map((h) => t(h, lang)), kind: `${t(e.role.en.includes("Intern") ? about.kinds.internship : about.kinds.work, lang)}, ${e.organization}`, link: undefined as { label: string; href: string } | undefined, past: e.id === "japan-car",
   }));
   const study = education.filter((e) => e.verified && e.id !== "diploma" && e.period).map((e) => ({
-    id: e.id, period: e.period as Period, title: t(e.title, lang), points: (e.highlights ?? []).map((h) => t(h, lang)), kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
+    id: e.id, period: e.period as Period, title: t(e.title, lang), points: (e.highlights ?? []).map((h) => t(h, lang)), link: e.link ? { label: t(e.link.label, lang), href: e.link.href } : undefined, kind: `${t(about.kinds.study, lang)}, ${e.institution}`, past: false,
   }));
   const rows = [...work, ...study].sort((a, b) => (b.period.end ?? "9999").localeCompare(a.period.end ?? "9999"));
   return [
-    { id: "bcm", when: span({ start: "2025-10", end: "2026-12" }, now, lang), title: t(about.bcm.title, lang), kind: t(about.kinds.project, lang), points: [t(about.bcm.text, lang)], past: false },
-    ...rows.map((r) => ({ id: r.id, when: span(r.period, now, lang), title: r.title, kind: r.kind, points: r.points, past: r.past })),
+    { id: "bcm", when: span({ start: "2025-10", end: "2026-12" }, now, lang), title: t(about.bcm.title, lang), kind: t(about.kinds.project, lang), points: [t(about.bcm.text, lang)], link: undefined, past: false },
+    ...rows.map((r) => ({ id: r.id, when: span(r.period, now, lang), title: r.title, kind: r.kind, points: r.points, link: r.link, past: r.past })),
   ];
 }
 
@@ -254,6 +254,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                     <span className="kind">{r.kind}</span>
                     {r.points.length === 1 && <p>{r.points[0]}</p>}
                     {r.points.length > 1 && <ul>{r.points.map((p, i) => <li key={i}>{p}</li>)}</ul>}
+                    {r.link && <a className="tl-link" href={r.link.href}>{r.link.label}</a>}
                   </div>
                 </li>
               ))}

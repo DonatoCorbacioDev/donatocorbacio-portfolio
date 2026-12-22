@@ -861,6 +861,8 @@ const de: Record<string, string> = {
     "Zu dieser Zeit antworte ich meist noch am selben Tag, auch auf WhatsApp.",
   "Business process automation with n8n and Google Gemini, including a chatbot that answers from PDFs (RAG). Certificate of completion, February 2026.":
     "Automatisierung von Geschäftsprozessen mit n8n und Google Gemini, darunter ein Chatbot, der auf Grundlage von PDFs antwortet (RAG). Abschlusszertifikat, Februar 2026.",
+  "See the course workflows on GitHub":
+    "Die Workflows des Kurses auf GitHub ansehen",
 };
 
 export default de;

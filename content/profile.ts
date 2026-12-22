@@ -34,6 +34,7 @@ export type Education = {
   title: Localized;
   period: Period | null; // null = dates not confirmed yet
   highlights?: Localized[];
+  link?: { label: Localized; href: string }; // something the reader can open
   verified: boolean;
 };
 
@@ -142,6 +143,7 @@ export const education: Education[] = [
     // (seen 2026-12-22). Workflows: github.com/DonatoCorbacioDev/n8n-business-automation
     period: { start: "2025-09", end: "2025-12" },
     highlights: [L("Business process automation with n8n and Google Gemini, including a chatbot that answers from PDFs (RAG). Certificate of completion, February 2026.", "Automazioni di processi aziendali con n8n e Google Gemini, tra cui un chatbot che risponde leggendo dei PDF (RAG). Attestato di completamento, febbraio 2026.")],
+    link: { label: L("See the course workflows on GitHub", "Guarda i workflow del corso su GitHub"), href: "https://github.com/DonatoCorbacioDev/n8n-business-automation" },
     verified: true,
   },
 ];
