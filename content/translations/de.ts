@@ -609,8 +609,8 @@ const de: Record<string, string> = {
     "Wenn Sie das Kontaktformular verwenden",
   "I use them only to reply and to follow up on your request, on the same legal bases and with the same storage periods as emails. Your email address and message are needed for me to reply; the other fields are optional. If you prefer not to use the form, you can write me an email.":
     "Ich verwende sie nur, um Ihnen zu antworten und Ihre Anfrage zu bearbeiten, auf denselben Rechtsgrundlagen und mit denselben Speicherfristen wie bei E-Mails. E-Mail-Adresse und Nachricht sind nötig, damit ich antworten kann, die anderen Felder sind freiwillig. Wenn Sie das Formular nicht nutzen möchten, können Sie mir eine E-Mail schreiben.",
-  "Brevo is a service of Sendinblue SAS, a French company. It may keep the delivery data and a copy of the message for some time, as described in its privacy policy.":
-    "Brevo ist ein Dienst der französischen Gesellschaft Sendinblue SAS. Er kann die Versanddaten und eine Kopie der Nachricht für eine gewisse Zeit speichern, wie in seiner Datenschutzerklärung beschrieben.",
+  "Brevo is a service of Sendinblue SAS, a French company. It keeps only the delivery data (date, addresses and outcome) for 3 months, not the text of the message.":
+    "Brevo ist ein Dienst der französischen Gesellschaft Sendinblue SAS. Er speichert 3 Monate lang nur die Versanddaten (Datum, Adressen und Ergebnis), nicht den Text der Nachricht.",
   "If you write to me on WhatsApp":
     "Wenn Sie mir auf WhatsApp schreiben",
   "The button is a plain link, so the site sends nothing to WhatsApp until you open it. If you write to me, I receive your number, your profile name and photo if you have made them visible, and whatever you put in the message. I use them only to reply and to follow up on your request, on the same legal bases as emails.":

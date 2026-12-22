@@ -3,10 +3,11 @@ import { L } from "@/content/l10n";
 // Privacy notice (GDPR art. 13). Facts checked 2026-12-16 against the live
 // site: no cookies, no analytics, no third-party requests (fonts are
 // self-hosted). Hosting and DNS: Cloudflare. Mailbox: Zoho Mail, EU region
-// (checked 2026-12-18). Contact form: sent through Brevo by worker/index.mjs. Update `updated` on any change.
+// (checked 2026-12-18). Contact form: sent through Brevo by worker/index.mjs.
+// Brevo retention (set 2026-12-22): logs 3 months, no email previews. Update `updated` on any change.
 
 
-export const updated = "2026-12-21";
+export const updated = "2026-12-22";
 
 export const privacy = {
   metaTitle: L("Privacy notice", "Informativa sulla privacy"),
@@ -73,7 +74,7 @@ export const privacy = {
       body: [
         L("The form sends me your email address, your message and, if you give them, your name and the times you suggest for a call. The data passes through Cloudflare, which hosts the site, and Brevo, which delivers the message to my mailbox. The site does not store it.", "Il modulo mi invia l'email, il messaggio e, se li scrivi, il nome e gli orari che proponi per una chiamata. I dati passano da Cloudflare, che ospita il sito, e da Brevo, che consegna il messaggio alla mia casella. Il sito non li salva."),
         L("I use them only to reply and to follow up on your request, on the same legal bases and with the same storage periods as emails. Your email address and message are needed for me to reply; the other fields are optional. If you prefer not to use the form, you can write me an email.", "Li uso solo per risponderti e per seguire la tua richiesta, con le stesse basi giuridiche e gli stessi tempi di conservazione delle email. Email e messaggio sono necessari per poterti rispondere, gli altri campi sono facoltativi. Se preferisci non usare il modulo, puoi scrivermi per email."),
-        L("Brevo is a service of Sendinblue SAS, a French company. It may keep the delivery data and a copy of the message for some time, as described in its privacy policy.", "Brevo è un servizio di Sendinblue SAS, società francese. Può conservare per un certo periodo i dati dell'invio e una copia del messaggio, come descritto nella sua informativa."),
+        L("Brevo is a service of Sendinblue SAS, a French company. It keeps only the delivery data (date, addresses and outcome) for 3 months, not the text of the message.", "Brevo è un servizio di Sendinblue SAS, società francese. Conserva per 3 mesi solo i dati dell'invio (data, indirizzi ed esito), non il testo del messaggio."),
       ],
       brevo: true,
     },
