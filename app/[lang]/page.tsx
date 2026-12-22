@@ -278,6 +278,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               locale={dateLocale[lang]}
               text={Object.fromEntries(Object.entries(form).map(([k, v]) => [k, t(v, lang)])) as Record<keyof typeof form, string>}
               privacyHref={`/${lang}/privacy/`}
+              email={site.email}
+              emailHref={mailto(lang)}
             />
           </div>
         </section>

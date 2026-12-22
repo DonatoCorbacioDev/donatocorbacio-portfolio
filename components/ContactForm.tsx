@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { form } from "@/content/home";
 import { callDays, callTimes } from "@/lib/callDays";
 
-type Props = { text: Record<keyof typeof form, string>; privacyHref: string; locale: string };
+type Props = { text: Record<keyof typeof form, string>; privacyHref: string; locale: string; email: string; emailHref: string };
 
 const never = () => () => {};
 const todayInItaly = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
@@ -12,7 +12,7 @@ const longDay = (d: Date, locale: string) => d.toLocaleDateString(locale, { week
 
 // Sends the message to worker/index.mjs. If it fails, the text stays in the
 // fields and the visitor is told to use email instead.
-export default function ContactForm({ text: t, privacyHref, locale }: Props) {
+export default function ContactForm({ text: t, privacyHref, locale, email, emailHref }: Props) {
   const [state, setState] = useState<"idle" | "sending" | "sent" | "failed">("idle");
   const [hint, setHint] = useState<"hint" | "projectHint" | "cvHint">("hint");
   const message = useRef<HTMLTextAreaElement>(null);
@@ -68,7 +68,11 @@ export default function ContactForm({ text: t, privacyHref, locale }: Props) {
 
   return (
     <form className="form-card" method="post" action="/api/contact" aria-label={t.label} onSubmit={submit}>
-      <noscript><p>{t.noScript}</p></noscript>
+      {/* Without JavaScript the message cannot be sent: show only the email address. */}
+      <noscript>
+        <style>{".form-card>:not(noscript){display:none}"}</style>
+        <p>{t.noScript} <a href={emailHref}>{email}</a>.</p>
+      </noscript>
       <label htmlFor="f-message">{t.message}</label>
       <p id="f-hint">{t[hint]}</p>
       <textarea ref={message} id="f-message" name="message" rows={4} maxLength={3000} aria-describedby="f-hint" required />

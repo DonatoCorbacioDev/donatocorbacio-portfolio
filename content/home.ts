@@ -417,7 +417,7 @@ export const form = {
   sentTitle: L("Message sent", "Messaggio inviato"),
   sentText: L("Thank you. I'll reply within two working days, to the email address you gave.", "Grazie. Ti rispondo entro due giorni lavorativi, all'indirizzo email che hai indicato."),
   failed: L("The message was not sent. Your text is still here: you can try again or write me an email.", "Il messaggio non è partito. Il testo è ancora qui, puoi riprovare o scrivermi per email."),
-  noScript: L("The form needs JavaScript. You can also write me an email.", "Per usare il modulo serve JavaScript. In alternativa scrivimi per email."),
+  noScript: L("The form only works with JavaScript turned on. You can write to me directly at", "Il modulo funziona solo con JavaScript attivo. Puoi scrivermi direttamente a"),
 };
 
 export const contact = {

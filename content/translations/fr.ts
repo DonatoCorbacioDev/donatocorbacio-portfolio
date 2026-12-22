@@ -597,8 +597,8 @@ const fr: Record<string, string> = {
     "Message envoyé",
   "The message was not sent. Your text is still here: you can try again or write me an email.":
     "Le message n'est pas parti. Votre texte est toujours là : vous pouvez réessayer ou m'écrire par e-mail.",
-  "The form needs JavaScript. You can also write me an email.":
-    "Le formulaire nécessite JavaScript. Vous pouvez aussi m'écrire par e-mail.",
+  "The form only works with JavaScript turned on. You can write to me directly at":
+    "Le formulaire ne fonctionne qu'avec JavaScript activé. Vous pouvez m'écrire directement à",
   "How donatocorbacio.dev handles personal data: no cookies, no tracking or analytics tools, only the hosting provider's technical logs and the messages you choose to send me.":
     "Comment donatocorbacio.dev traite les données personnelles : aucun cookie, aucun outil de suivi ou de statistiques, seulement les journaux techniques de l'hébergeur et les messages que vous choisissez de m'envoyer.",
   "This site does not use cookies and does not track visitors. Here is which technical data is needed to show you the pages, and what happens if you write to me.":
