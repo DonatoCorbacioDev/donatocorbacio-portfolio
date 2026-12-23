@@ -128,6 +128,7 @@ export default function Header({ dict, lang, path = "" }: Props) {
           <a href={site.whatsapp} title="WhatsApp"><Icon name="WhatsApp" /><span className="sr-only">WhatsApp</span></a>
           <a href={site.linkedin} title="LinkedIn"><Icon name="LinkedIn" /><span className="sr-only">LinkedIn</span></a>
           <a href={site.github} title="GitHub"><Icon name="GitHub" /><span className="sr-only">GitHub</span></a>
+          <a href={site.instagram} title="Instagram"><Icon name="Instagram" /><span className="sr-only">Instagram</span></a>
         </span>
         <a className="top-cta" href={`/${lang}/#contact`}>{dict.nav.write}</a>
         <button

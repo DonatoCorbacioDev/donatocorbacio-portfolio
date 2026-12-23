@@ -58,6 +58,7 @@ export const site = {
   whatsapp: "https://wa.me/message/MIA6BKE5AMZPF1",
   linkedin: "https://www.linkedin.com/in/donato-corbacio",
   github: "https://github.com/DonatoCorbacioDev",
+  instagram: "https://www.instagram.com/donatocorbacio.dev/",
   cv: null as string | null, // the CV is never committed; how it is served is still open
   // Plain file in public/, tracked in the repo.
   photo: "/img/donato.webp" as string | null,

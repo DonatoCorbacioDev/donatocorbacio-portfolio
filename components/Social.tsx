@@ -15,13 +15,14 @@ const newTabLabel: Record<Locale, string> = {
   es: "se abre en una pestaña nueva",
 };
 
-// Email, WhatsApp, LinkedIn and GitHub as icon links.
+// Email, WhatsApp, LinkedIn, GitHub and Instagram as icon links.
 export default function Social({ lang, className = "social" }: { lang: Locale; className?: string }) {
   const newTab = newTabLabel[lang];
   const items = [
     { name: "WhatsApp" as const, href: site.whatsapp },
     { name: "LinkedIn" as const, href: site.linkedin },
     { name: "GitHub" as const, href: site.github },
+    { name: "Instagram" as const, href: site.instagram },
   ];
   return (
     <span className={className}>
