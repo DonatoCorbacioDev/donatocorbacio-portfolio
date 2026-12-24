@@ -3,7 +3,7 @@ import { IBM_Plex_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { askText, questions, type AskText } from "@/content/ask";
 import { demoUrl, person, site } from "@/content/profile";
-import { description, ogImage, siteUrl } from "@/content/seo";
+import { description, googleVerification, ogImage, siteUrl } from "@/content/seo";
 import { alternates, hasLocale, locales, ogLocale, t } from "@/lib/i18n";
 import Ask from "@/components/Ask";
 import GridGlow from "@/components/GridGlow";
@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const title = `${person.name} | ${t(person.headline, lang)}`;
   return {
     metadataBase: new URL(siteUrl),
+    verification: { google: googleVerification },
     title,
     description: t(description, lang),
     // Canonical URL, and every language declared as a translation of the others.

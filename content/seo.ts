@@ -7,6 +7,7 @@ import { locales, type Locale } from "@/lib/i18n";
 // the profiles that confirm it. Only verified facts go here.
 
 export const siteUrl = "https://donatocorbacio.dev";
+export const googleVerification = "CWMVWGVZehFOdZuElgzJYsytqB3a0BCCOP3VFAPdCLY";
 
 export const description: Localized = {
   en: "Donato Corbacio, software developer in Monopoli (Bari), Italy. Java and Spring Boot backends with security and tests, and applied AI in Python. Creator of BCM, a contract manager running online with a local AI.",

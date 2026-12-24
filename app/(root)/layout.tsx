@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { person } from "@/content/profile";
-import { description as siteDescription, ogImage, siteUrl } from "@/content/seo";
+import { description as siteDescription, googleVerification, ogImage, siteUrl } from "@/content/seo";
 import { alternates } from "@/lib/i18n";
 import "../globals.css";
 
@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: person.name,
   description: siteDescription.it,
   metadataBase: new URL(siteUrl),
+  verification: { google: googleVerification },
   alternates: {
     languages: alternates(),
   },
